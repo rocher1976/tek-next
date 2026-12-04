@@ -16,7 +16,7 @@ const initialFormState = {
   company: "",
   service: "",
   message: "",
-  website: "", // honeypot: hidden from people, bots tend to fill it
+  "bot-field": "", // honeypot: hidden from people, bots tend to fill it
 };
 
 const ContactForm = ({ services = defaultServices }) => {
@@ -94,7 +94,7 @@ const ContactForm = ({ services = defaultServices }) => {
       company: formData.company.trim(),
       service: formData.service,
       message: formData.message.trim(),
-      website: formData.website,
+      "bot-field": formData["bot-field"],
     };
 
     // Validate all fields
@@ -149,19 +149,22 @@ const ContactForm = ({ services = defaultServices }) => {
     setFieldErrors({});
 
     try {
-      const response = await fetch("/api/contact", {
+      // Netlify Forms: the form is declared in public/__forms.html and
+      // Netlify emails each submission (Forms > Form notifications).
+      const response = await fetch("/__forms.html", {
         method: "POST",
         headers: {
-          "Content-Type": "application/json",
+          "Content-Type": "application/x-www-form-urlencoded",
         },
-        body: JSON.stringify(trimmedData),
+        body: new URLSearchParams({
+          "form-name": "contact",
+          ...trimmedData,
+        }).toString(),
       });
 
       if (!response.ok) {
-        const data = await response.json().catch(() => null);
         throw new Error(
-          data?.error ??
-            "Impossible d'envoyer votre message. Veuillez réessayer."
+          "Impossible d'envoyer votre message. Veuillez réessayer."
         );
       }
 
@@ -203,14 +206,14 @@ const ContactForm = ({ services = defaultServices }) => {
         noValidate
       >
       <div className="form-honeypot" aria-hidden="true" style={{ position: "absolute", left: "-10000px", width: 1, height: 1, overflow: "hidden" }}>
-        <label htmlFor="website">Ne pas remplir ce champ</label>
+        <label htmlFor="bot-field">Ne pas remplir ce champ</label>
         <input
           type="text"
-          id="website"
-          name="website"
+          id="bot-field"
+          name="bot-field"
           tabIndex={-1}
           autoComplete="off"
-          value={formData.website}
+          value={formData["bot-field"]}
           onChange={handleChange}
         />
       </div>

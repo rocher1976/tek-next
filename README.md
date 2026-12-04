@@ -35,7 +35,7 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 
-## Contact form email (Tek Communication)
+## Contact form (Tek Communication)
 
-The form on `/contact` posts to `src/app/api/contact/route.js`, which sends the message through your mail host's SMTP server.
-Set these in Netlify under **Site configuration > Environment variables**, then redeploy: `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `CONTACT_RECIPIENT` (optional: `SMTP_FROM`, `SMTP_SECURE`). See `.env.example`.
+The form on `/contact` uses **Netlify Forms**. It is declared in `public/__forms.html` (keep its fields in sync with `src/components/ContactForm.jsx`) and the component posts to `/__forms.html`.
+Submissions appear in Netlify under **Forms > contact**. Email alerts are set in **Project configuration > Notifications > Emails and webhooks > Form submission notifications**.
