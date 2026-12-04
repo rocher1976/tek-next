@@ -17,6 +17,7 @@ const initialFormState = {
   company: "",
   service: "",
   message: "",
+  website: "", // honeypot: hidden from people, bots tend to fill it
 };
 
 const ContactForm = ({ services = defaultServices }) => {
@@ -106,6 +107,7 @@ const ContactForm = ({ services = defaultServices }) => {
       company: formData.company.trim(),
       service: formData.service,
       message: formData.message.trim(),
+      website: formData.website,
     };
 
     // Validate all fields
@@ -216,6 +218,18 @@ const ContactForm = ({ services = defaultServices }) => {
         aria-label="Formulaire de contact"
         noValidate
       >
+      <div className="form-honeypot" aria-hidden="true" style={{ position: "absolute", left: "-10000px", width: 1, height: 1, overflow: "hidden" }}>
+        <label htmlFor="website">Ne pas remplir ce champ</label>
+        <input
+          type="text"
+          id="website"
+          name="website"
+          tabIndex={-1}
+          autoComplete="off"
+          value={formData.website}
+          onChange={handleChange}
+        />
+      </div>
 
       <div className="form-group">
         <label htmlFor="name">
