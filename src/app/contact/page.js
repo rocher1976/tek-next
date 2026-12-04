@@ -86,7 +86,7 @@ const ContactPage = () => {
                       <span>Numéro RCCM :</span> CD/LSH/RCCM/24-B-00471
                     </p>
                     <p>
-                      <span>Numéro TVA :</span> xxxxx
+                      <span>Numéro TVA :</span> A2405018G
                     </p>
                   </div>
                 </div>

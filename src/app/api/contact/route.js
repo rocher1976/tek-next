@@ -16,7 +16,7 @@ const requiredEnvVars = [
   "CONTACT_RECIPIENT",
 ];
 
-const LIMITS = { name: 100, email: 254, phone: 40, company: 120, service: 60, message: 5000 };
+const LIMITS = { name: 100, email: 254, company: 120, service: 60, message: 5000 };
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function ensureEnv() {
@@ -70,7 +70,6 @@ function buildMailOptions(data) {
 
   const textBody = `Nom: ${field(data.name)}
 Email: ${field(data.email)}
-Téléphone: ${field(data.phone)}
 Entreprise: ${field(data.company)}
 Service: ${field(data.service)}
 
@@ -83,7 +82,6 @@ ${field(data.message)}
     <h2>Nouvelle demande de contact</h2>
     <p><strong>Nom:</strong> ${h(data.name)}</p>
     <p><strong>Email:</strong> ${h(data.email)}</p>
-    <p><strong>Téléphone:</strong> ${h(data.phone)}</p>
     <p><strong>Entreprise:</strong> ${h(data.company)}</p>
     <p><strong>Service:</strong> ${h(data.service)}</p>
     <hr />
@@ -148,10 +146,16 @@ export async function POST(request) {
     );
   } catch (error) {
     console.error("[contact-api] send error:", error);
+    // Short, non-secret error code (e.g. EAUTH, ECONNECTION, ETIMEDOUT,
+    // ENV_MISSING) to help diagnose delivery problems from the browser.
+    const code = String(error?.message ?? "").startsWith("Missing environment")
+      ? "ENV_MISSING"
+      : error?.code ?? "UNKNOWN";
     return NextResponse.json(
       {
         error:
           "Une erreur est survenue lors de l'envoi du message. Veuillez réessayer plus tard.",
+        code,
       },
       { status: 500 }
     );

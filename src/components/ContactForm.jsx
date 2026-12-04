@@ -13,7 +13,6 @@ const defaultServices = [
 const initialFormState = {
   name: "",
   email: "",
-  phone: "",
   company: "",
   service: "",
   message: "",
@@ -47,9 +46,6 @@ const ContactForm = ({ services = defaultServices }) => {
 
   const validateField = (name, value) => {
     switch (name) {
-      case "phone":
-        // Numbers only (allow spaces, dashes, parentheses, plus sign for international)
-        return !value || /^[\d\s\-\+\(\)]+$/.test(value);
       case "email":
         // Valid email format
         if (!value) return true; // Email is optional
@@ -67,14 +63,6 @@ const ContactForm = ({ services = defaultServices }) => {
 
   const handleChange = (event) => {
     const { name, value } = event.target;
-    
-    // For phone field, only allow numbers and common phone characters
-    if (name === "phone") {
-      // Allow only numbers, spaces, dashes, parentheses, and plus sign
-      if (value && !/^[\d\s\-\+\(\)]*$/.test(value)) {
-        return; // Don't update if invalid character
-      }
-    }
     
     // Enforce max length
     const maxLengths = {
@@ -103,7 +91,6 @@ const ContactForm = ({ services = defaultServices }) => {
     const trimmedData = {
       name: formData.name.trim(),
       email: formData.email.trim(),
-      phone: formData.phone.trim(),
       company: formData.company.trim(),
       service: formData.service,
       message: formData.message.trim(),
@@ -135,9 +122,6 @@ const ContactForm = ({ services = defaultServices }) => {
     }
     
     // Optional fields validation
-    if (trimmedData.phone && !/^[\d\s\-\+\(\)]+$/.test(trimmedData.phone)) {
-      newErrors.phone = true;
-    }
     
     if (trimmedData.company && trimmedData.company.length > 40) {
       newErrors.company = true;
@@ -267,22 +251,6 @@ const ContactForm = ({ services = defaultServices }) => {
           onChange={handleChange}
           aria-invalid={fieldErrors.email ? "true" : undefined}
           className={fieldErrors.email ? "error" : undefined}
-          disabled={isLoading}
-        />
-      </div>
-
-      <div className="form-group">
-        <label htmlFor="phone">Téléphone</label>
-        <input
-          type="tel"
-          id="phone"
-          name="phone"
-          autoComplete="tel"
-          pattern="[\d\s\-\+\(\)]+"
-          value={formData.phone}
-          onChange={handleChange}
-          aria-invalid={fieldErrors.phone ? "true" : undefined}
-          className={fieldErrors.phone ? "error" : undefined}
           disabled={isLoading}
         />
       </div>
