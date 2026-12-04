@@ -55,7 +55,7 @@ export default function LegalPage() {
                 info@tekcommunication.com
               </a>
             </li>
-            <li>Directeur de la publication : [NOM ET FONCTION À COMPLÉTER]</li>
+            <li>Directeur de la publication : Rocky Kabeya</li>
           </ul>
 
           <h2>Hébergement</h2>
