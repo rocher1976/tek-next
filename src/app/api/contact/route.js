@@ -156,6 +156,8 @@ export async function POST(request) {
         error:
           "Une erreur est survenue lors de l'envoi du message. Veuillez réessayer plus tard.",
         code,
+        // SMTP reply code from the mail server (e.g. 535), no secrets.
+        smtp: error?.responseCode ?? null,
       },
       { status: 500 }
     );

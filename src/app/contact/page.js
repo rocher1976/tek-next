@@ -49,15 +49,6 @@ const ContactPage = () => {
                   </address>
 
                   <div className="contact-info-item">
-                    <h3>📞 Téléphone</h3>
-                    <p>
-                      <a href="tel:+2437340225807">
-                        +243 844 777 979
-                      </a>
-                    </p>
-                  </div>
-
-                  <div className="contact-info-item">
                     <h3>✉️ Email</h3>
                     <p>
                       <a href="mailto:info@tekcommunication.com">
