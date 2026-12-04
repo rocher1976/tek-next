@@ -1175,3 +1175,31 @@ body {
   justify-content: center;
   gap: 16px;
 }
+
+/* FR | EN language switch in the menu */
+.nav-lang a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9em;
+  letter-spacing: 0.04em;
+}
+
+.nav-lang span {
+  opacity: 0.65;
+}
+
+.nav-lang .lang-current {
+  opacity: 1;
+  font-weight: 700;
+}
+
+.nav-lang .lang-sep {
+  opacity: 0.4;
+}
+
+@media (max-width: 768px) {
+  .nav-lang a {
+    justify-content: center;
+  }
+}

@@ -33,6 +33,11 @@ const securityHeaders = [
 
 const nextConfig = {
   poweredByHeader: false,
+  // One 404 page for addresses with no page (the French and English sites
+  // each have their own layout, so there is no single layout to build it from).
+  experimental: {
+    globalNotFound: true,
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },
