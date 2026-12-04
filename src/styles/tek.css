@@ -1058,6 +1058,30 @@ body {
 
 
 /* ========================================
+   FOOTER CONTACT
+   ======================================== */
+.footer-contact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 24px;
+  margin-bottom: 16px;
+  font-style: normal;
+  font-size: 14px;
+  color: var(--white);
+  text-align: center;
+}
+
+.footer-contact a {
+  color: var(--white);
+}
+
+.footer-contact a:hover,
+.footer-contact a:focus-visible {
+  color: var(--blue-light);
+}
+
+/* ========================================
    FOOTER LINKS
    ======================================== */
 .footer-links {
