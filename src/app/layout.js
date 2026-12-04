@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: "Tek Communication",
-  description: "Connecter les marchés mondiaux aux opportunités locales en République Démocratique du Congo dans le secteur minier, ainsi que dand les nouvelles technologies.",
+  description: "Connecter les marchés mondiaux aux opportunités locales en République Démocratique du Congo dans le secteur minier, ainsi que dans les nouvelles technologies.",
   icons: {
     icon: "/tek-favicon.ico",
   },
@@ -24,7 +24,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="fr">
       <body
         className={`${geistSans.variable} ${geistMono.variable}`}
       >

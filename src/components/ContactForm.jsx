@@ -13,10 +13,10 @@ const defaultServices = [
 const initialFormState = {
   name: "",
   email: "",
-  phone: "",
   company: "",
   service: "",
   message: "",
+  website: "", // honeypot: hidden from people, bots tend to fill it
 };
 
 const ContactForm = ({ services = defaultServices }) => {
@@ -46,9 +46,6 @@ const ContactForm = ({ services = defaultServices }) => {
 
   const validateField = (name, value) => {
     switch (name) {
-      case "phone":
-        // Numbers only (allow spaces, dashes, parentheses, plus sign for international)
-        return !value || /^[\d\s\-\+\(\)]+$/.test(value);
       case "email":
         // Valid email format
         if (!value) return true; // Email is optional
@@ -66,14 +63,6 @@ const ContactForm = ({ services = defaultServices }) => {
 
   const handleChange = (event) => {
     const { name, value } = event.target;
-    
-    // For phone field, only allow numbers and common phone characters
-    if (name === "phone") {
-      // Allow only numbers, spaces, dashes, parentheses, and plus sign
-      if (value && !/^[\d\s\-\+\(\)]*$/.test(value)) {
-        return; // Don't update if invalid character
-      }
-    }
     
     // Enforce max length
     const maxLengths = {
@@ -102,10 +91,10 @@ const ContactForm = ({ services = defaultServices }) => {
     const trimmedData = {
       name: formData.name.trim(),
       email: formData.email.trim(),
-      phone: formData.phone.trim(),
       company: formData.company.trim(),
       service: formData.service,
       message: formData.message.trim(),
+      website: formData.website,
     };
 
     // Validate all fields
@@ -133,9 +122,6 @@ const ContactForm = ({ services = defaultServices }) => {
     }
     
     // Optional fields validation
-    if (trimmedData.phone && !/^[\d\s\-\+\(\)]+$/.test(trimmedData.phone)) {
-      newErrors.phone = true;
-    }
     
     if (trimmedData.company && trimmedData.company.length > 40) {
       newErrors.company = true;
@@ -216,6 +202,18 @@ const ContactForm = ({ services = defaultServices }) => {
         aria-label="Formulaire de contact"
         noValidate
       >
+      <div className="form-honeypot" aria-hidden="true" style={{ position: "absolute", left: "-10000px", width: 1, height: 1, overflow: "hidden" }}>
+        <label htmlFor="website">Ne pas remplir ce champ</label>
+        <input
+          type="text"
+          id="website"
+          name="website"
+          tabIndex={-1}
+          autoComplete="off"
+          value={formData.website}
+          onChange={handleChange}
+        />
+      </div>
 
       <div className="form-group">
         <label htmlFor="name">
@@ -253,22 +251,6 @@ const ContactForm = ({ services = defaultServices }) => {
           onChange={handleChange}
           aria-invalid={fieldErrors.email ? "true" : undefined}
           className={fieldErrors.email ? "error" : undefined}
-          disabled={isLoading}
-        />
-      </div>
-
-      <div className="form-group">
-        <label htmlFor="phone">Téléphone</label>
-        <input
-          type="tel"
-          id="phone"
-          name="phone"
-          autoComplete="tel"
-          pattern="[\d\s\-\+\(\)]+"
-          value={formData.phone}
-          onChange={handleChange}
-          aria-invalid={fieldErrors.phone ? "true" : undefined}
-          className={fieldErrors.phone ? "error" : undefined}
           disabled={isLoading}
         />
       </div>
