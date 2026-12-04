@@ -1,4 +1,5 @@
 import { Geist, Geist_Mono } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import "@/styles/tek.css";
 import Navbar from "@/components/Navbar";
@@ -56,6 +57,12 @@ export default function RootLayout({ children }) {
         <ParallaxHero />
         {children}
         <Footer />
+        {/* Cloudflare Web Analytics: cookie-free visitor statistics */}
+        <Script
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon='{"token": "34b842dd293e459c883ba59275001b3b"}'
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

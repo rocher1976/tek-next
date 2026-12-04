@@ -119,10 +119,15 @@ export default function LegalPage() {
             . Nous vous répondrons dans les meilleurs délais.
           </p>
 
-          <h3>Cookies</h3>
+          <h3>Statistiques de visite et cookies</h3>
           <p>
-            Ce site n&apos;utilise pas de cookies publicitaires ni de cookies de
-            suivi. Aucun bandeau de consentement n&apos;est donc nécessaire.
+            Pour savoir combien de personnes visitent le site et quelles pages
+            les intéressent, nous utilisons Cloudflare Web Analytics. Cet outil
+            ne dépose aucun cookie et ne permet pas de vous identifier : il
+            mesure seulement des données anonymes (pages vues, pays, type
+            d&apos;appareil). Ce site n&apos;utilise pas de cookies publicitaires
+            ni de cookies de suivi. Aucun bandeau de consentement n&apos;est donc
+            nécessaire.
           </p>
         </div>
       </section>
