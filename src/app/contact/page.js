@@ -1,10 +1,21 @@
+import { openGraphDefaults } from "@/app/seo";
 import ContactForm from "@/components/ContactForm";
 
 const heroImage = "/images/contact-us-2993000_1280.jpg";
 
+const description =
+  "Contactez Tek Communication - Nous sommes à votre écoute.";
+
 export const metadata = {
-  title: "Tek - Contact",
-  description: "Contactez Tek Communication - Nous sommes à votre écoute.",
+  title: "Contact : Lubumbashi, Haut-Katanga",
+  description,
+  alternates: { canonical: "/contact" },
+  openGraph: {
+    ...openGraphDefaults,
+    title: "Contact : Lubumbashi, Haut-Katanga | Tek Communication",
+    description,
+    url: "/contact",
+  },
 };
 
 const ContactPage = () => {

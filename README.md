@@ -1,41 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Tek Communication website
 
-## Getting Started
+Source code for [tekcommunication.com](https://tekcommunication.com), the website of Tek Communication Sarl (Lubumbashi, RDC). Built with [Next.js](https://nextjs.org) and hosted on Netlify. Every push to `main` deploys the live site; every pull request gets a Netlify deploy preview.
 
-First, run the development server:
+## Pages
+
+| URL | File |
+| --- | --- |
+| `/` | `src/app/page.js` |
+| `/a-propos` | `src/app/a-propos/page.js` |
+| `/services` | `src/app/services/page.js` |
+| `/contact` | `src/app/contact/page.js` |
+| `/mentions-legales` | `src/app/mentions-legales/page.js` (legal notice + privacy policy) |
+
+Shared pieces: `src/app/layout.js` (site title, description, share preview), `src/components/` (menu, footer, contact form), `src/styles/tek.css` (styles). Images live in `public/images/`; keep photos under about 1920 px wide and 500 KB.
+
+`sitemap.xml` and `robots.txt` are generated from `src/app/sitemap.js` and `src/app/robots.js`. Add any new page to the sitemap list. Security headers are set in `next.config.mjs`.
+
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-
-## Contact form email (Tek Communication)
+## Contact form email
 
 The form on `/contact` posts to `src/app/api/contact/route.js`, which sends the message through your mail host's SMTP server.
 Set these in Netlify under **Site configuration > Environment variables**, then redeploy: `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `CONTACT_RECIPIENT` (optional: `SMTP_FROM`, `SMTP_SECURE`). See `.env.example`.
