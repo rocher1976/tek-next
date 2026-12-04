@@ -3,6 +3,7 @@ import "./globals.css";
 import "@/styles/tek.css";
 import Navbar from "@/components/Navbar";
 import ParallaxHero from "@/components/ParallaxHero";
+import Footer from "@/components/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -24,7 +25,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="fr">
+    <html lang="fr" data-scroll-behavior="smooth">
       <body
         className={`${geistSans.variable} ${geistMono.variable}`}
       >
@@ -34,6 +35,7 @@ export default function RootLayout({ children }) {
         <Navbar />
         <ParallaxHero />
         {children}
+        <Footer />
       </body>
     </html>
   );
