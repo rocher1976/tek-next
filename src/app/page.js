@@ -26,8 +26,6 @@ const services = [
 ];
 
 export default function HomePage() {
-  const currentYear = new Date().getFullYear();
-
   return (
     <>
       <main id="main-content">
@@ -114,15 +112,6 @@ export default function HomePage() {
           </div>
         </section>
       </main>
-
-      <footer className="footer" role="contentinfo">
-        <div className="container">
-          <p className="copyright">
-            © <span className="copyright-year">{currentYear}</span> Tek
-            Communication Sarl. Tous droits réservés.
-          </p>
-        </div>
-      </footer>
     </>
   );
 }

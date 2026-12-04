@@ -8,7 +8,6 @@ export const metadata = {
 };
 
 const ContactPage = () => {
-  const currentYear = new Date().getFullYear();
 
   return (
     <>
@@ -86,15 +85,6 @@ const ContactPage = () => {
           </div>
         </section>
       </main>
-
-      <footer className="footer" role="contentinfo">
-        <div className="container">
-          <p className="copyright">
-            © <span className="copyright-year">{currentYear}</span> Tek
-            Communication Sarl. Tous droits réservés.
-          </p>
-        </div>
-      </footer>
     </>
   );
 };

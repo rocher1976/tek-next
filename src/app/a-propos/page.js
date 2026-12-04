@@ -9,8 +9,6 @@ export const metadata = {
 };
 
 export default function AboutPage() {
-  const currentYear = new Date().getFullYear();
-
   return (
     <>
       <main id="main-content">
@@ -138,15 +136,6 @@ export default function AboutPage() {
           </div>
         </section>
       </main>
-
-      <footer className="footer" role="contentinfo">
-        <div className="container">
-          <p className="copyright">
-            © <span className="copyright-year">{currentYear}</span> Tek
-            Communication Sarl. Tous droits réservés.
-          </p>
-        </div>
-      </footer>
     </>
   );
 }
