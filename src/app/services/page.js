@@ -21,7 +21,7 @@ const serviceSections = [
     image: "/images/sous-traitance.jpg",
     alt: "Services de sous-traitance dans le secteur minier",
     description:
-      "Sous-traitance dans le secteur minier, ainsi que partenariats d'évacuation de remblais sur nos propres sites. Nous offrons des services complets de sous-traitance avec une expertise reconnue dans le secteur minier congolais.",
+      "Sous-traitance dans le secteur minier, ainsi que partenariats d'évacuation de remblais des sites identifiés. Nous offrons des services complets de sous-traitance avec une expertise reconnue dans le secteur minier congolais.",
     items: [
       "Services de terrassement et d'excavation",
       "Évacuation et gestion de remblais miniers",
