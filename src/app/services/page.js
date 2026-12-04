@@ -1,3 +1,4 @@
+import { openGraphDefaults } from "@/app/seo";
 const heroImage = "/images/business-handshake-7768170_1280.jpg";
 
 const serviceSections = [
@@ -58,10 +59,19 @@ const serviceSections = [
   },
 ];
 
+const description =
+  "Découvrez les services Tek Communication : numérisation, solutions minières, sous-traitance et cybersécurité.";
+
 export const metadata = {
-  title: "Tek - Services",
-  description:
-    "Découvrez les services Tek Communication : numérisation, solutions minières, sous-traitance et cybersécurité.",
+  title: "Services miniers, conseil et numérisation en RDC",
+  description,
+  alternates: { canonical: "/services" },
+  openGraph: {
+    ...openGraphDefaults,
+    title: "Services miniers, conseil et numérisation en RDC | Tek Communication",
+    description,
+    url: "/services",
+  },
 };
 
 export default function ServicesPage() {

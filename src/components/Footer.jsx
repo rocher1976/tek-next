@@ -4,6 +4,10 @@ export default function Footer() {
   return (
     <footer className="footer" role="contentinfo">
       <div className="container">
+        <nav className="footer-links" aria-label="Liens du pied de page">
+          <a href="/contact">Contact</a>
+          <a href="/mentions-legales">Mentions légales et confidentialité</a>
+        </nav>
         <p className="copyright">
           © <span className="copyright-year">{currentYear}</span> Tek
           Communication Sarl. Tous droits réservés.

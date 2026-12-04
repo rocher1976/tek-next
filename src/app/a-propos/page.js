@@ -1,11 +1,21 @@
+import { openGraphDefaults } from "@/app/seo";
 const heroImage = "/images/excavator-5069835_1280.jpg";
 const subcontractingImage = "/images/excavator-7703097_1280.jpg";
 const expertiseImage = "/images/peggy-anke-MPnn435Dr9w-unsplash.jpg";
 
+const description =
+  "À propos de Tek Communication, votre partenaire stratégique en RDC.";
+
 export const metadata = {
-  title: "Tek - À Propos",
-  description:
-    "À propos de Tek Communication, votre partenaire stratégique en RDC.",
+  title: "À propos : votre partenaire stratégique en RDC",
+  description,
+  alternates: { canonical: "/a-propos" },
+  openGraph: {
+    ...openGraphDefaults,
+    title: "À propos : votre partenaire stratégique en RDC | Tek Communication",
+    description,
+    url: "/a-propos",
+  },
 };
 
 export default function AboutPage() {
