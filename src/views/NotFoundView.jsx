@@ -1,33 +1,26 @@
 import Link from "next/link";
+import { path } from "@/i18n/routes";
 
-export const metadata = {
-  title: "Page introuvable",
-  robots: { index: false },
-};
-
-export default function NotFound() {
+export default function NotFoundView({ lang, t }) {
   return (
     <main id="main-content">
       <section className="page-hero" aria-labelledby="page-title">
         <div className="container">
           <h1 className="page-title" id="page-title">
-            PAGE INTROUVABLE
+            {t.pageTitle}
           </h1>
         </div>
       </section>
 
       <section className="not-found-section">
         <div className="container">
-          <p className="not-found-text">
-            Erreur 404 : la page que vous cherchez n&apos;existe pas ou a été
-            déplacée.
-          </p>
+          <p className="not-found-text">{t.text}</p>
           <div className="not-found-actions">
-            <Link href="/" className="service-button">
-              Retour à l&apos;accueil
+            <Link href={path("home", lang)} className="service-button">
+              {t.home}
             </Link>
-            <a href="/contact" className="service-button">
-              Nous contacter
+            <a href={path("contact", lang)} className="service-button">
+              {t.contact}
             </a>
           </div>
         </div>

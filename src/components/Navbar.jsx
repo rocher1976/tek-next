@@ -4,13 +4,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { usePathname } from "next/navigation";
+import { ui } from "@/i18n/ui";
+import { counterpartPath, path } from "@/i18n/routes";
 
-const navLinks = [
-  { href: "/", label: "Accueil" },
-  { href: "/a-propos", label: "À Propos" },
-  { href: "/services", label: "Services" },
-  { href: "/contact", label: "Contact" },
-];
+const navKeys = ["home", "about", "services", "contact"];
 
 const normalizePath = (path) => {
   if (!path) return "/";
@@ -25,8 +22,14 @@ const normalizePath = (path) => {
   return normalized || "/";
 };
 
-const Navbar = () => {
+const Navbar = ({ lang = "fr" }) => {
   const pathname = usePathname();
+  const t = ui[lang];
+  const otherLang = lang === "fr" ? "en" : "fr";
+  const navLinks = navKeys.map((key) => ({
+    href: path(key, lang),
+    label: t.nav[key],
+  }));
   const [isMobileNavOpen, setIsMobileNavOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
@@ -93,10 +96,10 @@ const Navbar = () => {
       <div className="container">
         <div className="header-content">
           <div className="logo">
-            <Link href="/" aria-label="Retour à l'accueil - Tek Communication">
+            <Link href={path("home", lang)} aria-label={t.logoLabel}>
               <Image
                 src="/images/logo2.png"
-                alt="Tek Communication Logo"
+                alt={t.logoAlt}
                 width={60}
                 height={60}
                 className="logo-img"
@@ -110,7 +113,7 @@ const Navbar = () => {
             className={`nav${isMobileNavOpen ? " active" : ""}`}
             id="nav"
             role="navigation"
-            aria-label="Menu principal"
+            aria-label={t.navLabel}
           >
             <ul className="nav-list">
               {navLinks.map(({ href, label }) => {
@@ -131,6 +134,20 @@ const Navbar = () => {
                   </li>
                 );
               })}
+              <li className="nav-item nav-lang">
+                {/* Full page load on purpose: each language has its own layout */}
+                <a
+                  href={counterpartPath(currentPath, otherLang)}
+                  hrefLang={otherLang}
+                  lang={otherLang}
+                  title={t.langSwitchTo}
+                  aria-label={t.langSwitchTo}
+                >
+                  <span className={lang === "fr" ? "lang-current" : undefined}>FR</span>
+                  <span className="lang-sep" aria-hidden="true">|</span>
+                  <span className={lang === "en" ? "lang-current" : undefined}>EN</span>
+                </a>
+              </li>
             </ul>
           </nav>
 
@@ -140,9 +157,7 @@ const Navbar = () => {
             }`}
             id="mobile-menu-toggle"
             aria-label={
-              isMobileNavOpen
-                ? "Fermer le menu de navigation"
-                : "Ouvrir le menu de navigation"
+              isMobileNavOpen ? t.closeMenu : t.openMenu
             }
             aria-expanded={isMobileNavOpen}
             aria-controls="nav"

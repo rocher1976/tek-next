@@ -1,14 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-
-const defaultServices = [
-  { value: "", label: "Sélectionnez un service" },
-  { value: "numerisation", label: "Numérisation" },
-  { value: "conseil", label: "Conseil" },
-  { value: "sous-traitance", label: "Sous-traitance" },
-  { value: "autre", label: "Autre" },
-];
+import { ui } from "@/i18n/ui";
 
 const initialFormState = {
   name: "",
@@ -19,7 +12,9 @@ const initialFormState = {
   website: "", // honeypot: hidden from people, bots tend to fill it
 };
 
-const ContactForm = ({ services = defaultServices }) => {
+const ContactForm = ({ lang = "fr" }) => {
+  const t = ui[lang].form;
+  const services = t.services;
   const [formData, setFormData] = useState(initialFormState);
   const [status, setStatus] = useState("idle");
   const [errorMessage, setErrorMessage] = useState("");
@@ -95,6 +90,7 @@ const ContactForm = ({ services = defaultServices }) => {
       service: formData.service,
       message: formData.message.trim(),
       website: formData.website,
+      lang,
     };
 
     // Validate all fields
@@ -131,14 +127,12 @@ const ContactForm = ({ services = defaultServices }) => {
     if (Object.keys(newErrors).length > 0) {
       setFieldErrors(newErrors);
       setStatus("error");
-      setErrorMessage(
-        "Veuillez vérifier les champs du formulaire. Certains champs contiennent des erreurs."
-      );
+      setErrorMessage(t.checkFields);
       // Show toast for email validation error specifically
       if (newErrors.email) {
         setToast({
           type: "error",
-          message: "Veuillez entrer une adresse email valide.",
+          message: t.invalidEmail,
         });
       }
       return; // Stop form submission
@@ -160,8 +154,7 @@ const ContactForm = ({ services = defaultServices }) => {
       if (!response.ok) {
         const data = await response.json().catch(() => null);
         throw new Error(
-          data?.error ??
-            "Impossible d'envoyer votre message. Veuillez réessayer."
+          data?.error ?? t.sendFailed
         );
       }
 
@@ -169,13 +162,11 @@ const ContactForm = ({ services = defaultServices }) => {
       setFormData(initialFormState);
       setToast({
         type: "success",
-        message: "Merci pour votre message ! Nous vous répondrons dans les plus brefs délais.",
+        message: t.success,
       });
     } catch (error) {
       setStatus("error");
-      const errorMsg =
-        error?.message ??
-        "Une erreur inattendue est survenue. Veuillez réessayer.";
+      const errorMsg = error?.message ?? t.unexpected;
       setErrorMessage(errorMsg);
       setToast({
         type: "error",
@@ -199,11 +190,11 @@ const ContactForm = ({ services = defaultServices }) => {
         onSubmit={handleSubmit}
         className="contact-form"
         id="contact-form"
-        aria-label="Formulaire de contact"
+        aria-label={t.ariaLabel}
         noValidate
       >
       <div className="form-honeypot" aria-hidden="true" style={{ position: "absolute", left: "-10000px", width: 1, height: 1, overflow: "hidden" }}>
-        <label htmlFor="website">Ne pas remplir ce champ</label>
+        <label htmlFor="website">{t.honeypot}</label>
         <input
           type="text"
           id="website"
@@ -217,7 +208,7 @@ const ContactForm = ({ services = defaultServices }) => {
 
       <div className="form-group">
         <label htmlFor="name">
-          Nom complet <span aria-label="requis">*</span>
+          {t.name} <span aria-label={t.required}>*</span>
         </label>
         <input
           type="text"
@@ -237,7 +228,7 @@ const ContactForm = ({ services = defaultServices }) => {
 
       <div className="form-group">
         <label htmlFor="email">
-          Email <span aria-label="requis">*</span>
+          {t.email} <span aria-label={t.required}>*</span>
         </label>
         <input
           type="email"
@@ -256,7 +247,7 @@ const ContactForm = ({ services = defaultServices }) => {
       </div>
 
       <div className="form-group">
-        <label htmlFor="company">Entreprise</label>
+        <label htmlFor="company">{t.company}</label>
         <input
           type="text"
           id="company"
@@ -272,7 +263,7 @@ const ContactForm = ({ services = defaultServices }) => {
       </div>
 
       <div className="form-group">
-        <label htmlFor="service">Service concerné</label>
+        <label htmlFor="service">{t.service}</label>
         <select
           id="service"
           name="service"
@@ -290,7 +281,7 @@ const ContactForm = ({ services = defaultServices }) => {
 
       <div className="form-group">
         <label htmlFor="message">
-          Message <span aria-label="requis">*</span> <span className="char-limit">(200 caractères)</span>
+          {t.message} <span aria-label={t.required}>*</span> <span className="char-limit">{t.charLimit}</span>
         </label>
         <textarea
           id="message"
@@ -316,7 +307,7 @@ const ContactForm = ({ services = defaultServices }) => {
         disabled={isLoading}
         style={{ marginTop: "10px" }}
       >
-        {isLoading ? "Envoi en cours..." : "ENVOYER"}
+        {isLoading ? t.sending : t.send}
       </button>
     </form>
     </>

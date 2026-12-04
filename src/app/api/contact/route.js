@@ -19,6 +19,28 @@ const requiredEnvVars = [
 const LIMITS = { name: 100, email: 254, company: 120, service: 60, message: 5000 };
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+// Replies shown to the visitor, in the language of the page they used.
+const MESSAGES = {
+  fr: {
+    badRequest: "Requête invalide.",
+    missing:
+      "Les champs nom, email et message sont obligatoires. Veuillez vérifier le formulaire.",
+    invalidEmail: "Veuillez entrer une adresse email valide.",
+    sent: "Votre message a été envoyé avec succès.",
+    failed:
+      "Une erreur est survenue lors de l'envoi du message. Veuillez réessayer plus tard.",
+  },
+  en: {
+    badRequest: "Invalid request.",
+    missing:
+      "Name, email and message are required. Please check the form.",
+    invalidEmail: "Please enter a valid email address.",
+    sent: "Your message has been sent.",
+    failed:
+      "Something went wrong while sending your message. Please try again later.",
+  },
+};
+
 function ensureEnv() {
   const missing = requiredEnvVars.filter((key) => !process.env[key]);
   if (missing.length > 0) {
@@ -72,6 +94,7 @@ function buildMailOptions(data) {
 Email: ${field(data.email)}
 Entreprise: ${field(data.company)}
 Service: ${field(data.service)}
+Langue du site: ${data.lang.toUpperCase()}
 
 Message:
 ${field(data.message)}
@@ -84,6 +107,7 @@ ${field(data.message)}
     <p><strong>Email:</strong> ${h(data.email)}</p>
     <p><strong>Entreprise:</strong> ${h(data.company)}</p>
     <p><strong>Service:</strong> ${h(data.service)}</p>
+    <p><strong>Langue du site:</strong> ${data.lang.toUpperCase()}</p>
     <hr />
     <p><strong>Message:</strong></p>
     <p>${escapeHtml(data.message).replace(/\n/g, "<br />")}</p>
@@ -107,8 +131,14 @@ export async function POST(request) {
   try {
     payload = await request.json();
   } catch {
-    return NextResponse.json({ error: "Requête invalide." }, { status: 400 });
+    return NextResponse.json(
+      { error: MESSAGES.fr.badRequest },
+      { status: 400 }
+    );
   }
+
+  const lang = payload?.lang === "en" ? "en" : "fr";
+  const msg = MESSAGES[lang];
 
   // Honeypot: real visitors never see this field. Pretend success for bots.
   if (typeof payload?.website === "string" && payload.website.trim() !== "") {
@@ -118,20 +148,18 @@ export async function POST(request) {
   const data = Object.fromEntries(
     Object.entries(LIMITS).map(([key, max]) => [key, clean(payload?.[key], max)])
   );
+  data.lang = lang;
 
   if (!data.name || !data.email || !data.message) {
     return NextResponse.json(
-      {
-        error:
-          "Les champs nom, email et message sont obligatoires. Veuillez vérifier le formulaire.",
-      },
+      { error: msg.missing },
       { status: 400 }
     );
   }
 
   if (!EMAIL_RE.test(data.email)) {
     return NextResponse.json(
-      { error: "Veuillez entrer une adresse email valide." },
+      { error: msg.invalidEmail },
       { status: 400 }
     );
   }
@@ -141,7 +169,7 @@ export async function POST(request) {
     await transporter.sendMail(buildMailOptions(data));
 
     return NextResponse.json(
-      { success: true, message: "Votre message a été envoyé avec succès." },
+      { success: true, message: msg.sent },
       { status: 200 }
     );
   } catch (error) {
@@ -153,8 +181,7 @@ export async function POST(request) {
       : error?.code ?? "UNKNOWN";
     return NextResponse.json(
       {
-        error:
-          "Une erreur est survenue lors de l'envoi du message. Veuillez réessayer plus tard.",
+        error: msg.failed,
         code,
         // SMTP reply code from the mail server (e.g. 535), no secrets.
         smtp: error?.responseCode ?? null,

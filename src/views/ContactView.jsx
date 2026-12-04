@@ -1,25 +1,8 @@
-import { openGraphDefaults } from "@/app/seo";
 import ContactForm from "@/components/ContactForm";
 
 const heroImage = "/images/contact-us-2993000_1280.jpg";
 
-const description =
-  "Contactez Tek Communication - Nous sommes à votre écoute.";
-
-export const metadata = {
-  title: "Contact : Lubumbashi, Haut-Katanga",
-  description,
-  alternates: { canonical: "/contact" },
-  openGraph: {
-    ...openGraphDefaults,
-    title: "Contact : Lubumbashi, Haut-Katanga | Tek Communication",
-    description,
-    url: "/contact",
-  },
-};
-
-const ContactPage = () => {
-
+export default function ContactView({ lang, t }) {
   return (
     <>
       <main id="main-content">
@@ -30,13 +13,13 @@ const ContactPage = () => {
         >
           <div className="container">
             <h1 className="page-title" id="page-title">
-              CONTACTEZ-NOUS
+              {t.pageTitle}
             </h1>
           </div>
         </section>
 
         <section className="tagline-section">
-          <h2 className="tagline">Commençons la conversation</h2>
+          <h2 className="tagline">{t.tagline}</h2>
         </section>
 
         <section className="contact-section" aria-labelledby="contact-heading">
@@ -44,18 +27,18 @@ const ContactPage = () => {
             <div className="contact-grid">
               <div className="contact-form-wrapper">
                 <h2 id="contact-heading" className="section-heading">
-                  ENVOYEZ-NOUS UN MESSAGE
+                  {t.formHeading}
                 </h2>
-                <ContactForm />
+                <ContactForm lang={lang} />
               </div>
 
               <div className="contact-info-wrapper">
-                <h2 className="section-heading">Nos coordonnées</h2>
+                <h2 className="section-heading">{t.infoHeading}</h2>
                 <div className="contact-info">
                   <address className="contact-info-item">
-                    <h3>📍 Adresse</h3>
+                    <h3>📍 {t.addressTitle}</h3>
                     <p>64 AV Méthodiste, Lubumbashi, Haut-Katanga</p>
-                    <p>République Démocratique du Congo</p>
+                    <p>{t.country}</p>
                   </address>
 
                   <div className="contact-info-item">
@@ -68,27 +51,23 @@ const ContactPage = () => {
                   </div>
 
                   <div className="contact-info-item">
-                    <h3>🕐 Horaires</h3>
+                    <h3>🕐 {t.hoursTitle}</h3>
                     <p>
-                      Lundi - Vendredi: 8h00 - 17h00
+                      {t.hours[0]}
                       <br />
-                      Samedi: 9h00 - 13h00
+                      {t.hours[1]}
                       <br />
-                      Dimanche: Fermé
+                      {t.hours[2]}
                     </p>
                   </div>
 
                   <div className="contact-info-item">
-                    <h3>📖 Documents</h3>
-                    <p>
-                      <span>Numéro ARSP :</span> 4629324964
-                    </p>
-                    <p>
-                      <span>Numéro RCCM :</span> CD/LSH/RCCM/24-B-00471
-                    </p>
-                    <p>
-                      <span>Numéro TVA :</span> A2405018G
-                    </p>
+                    <h3>📖 {t.documentsTitle}</h3>
+                    {t.documents.map(([label, value]) => (
+                      <p key={label}>
+                        <span>{label}</span> {value}
+                      </p>
+                    ))}
                   </div>
                 </div>
               </div>
@@ -98,7 +77,4 @@ const ContactPage = () => {
       </main>
     </>
   );
-};
-
-export default ContactPage;
-
+}

@@ -1,0 +1,275 @@
+// English page texts. Keep these in step with the French texts in fr.jsx.
+
+export const home = {
+  tagline: "Connecting global markets to local opportunities",
+  intro: [
+    "Tek Communication acts as a strategic bridge between international organisations and the dynamic Congolese mining sector, as well as other sectors of national interest. With deep local expertise and a detailed understanding of conditions on the ground, we support our partners' growth, navigating a complex and constantly changing environment with rigour and agility.",
+    "Our approach is built on a thorough understanding of the economic, regulatory and cultural issues specific to the Democratic Republic of the Congo. By offering tailored solutions and building lasting partnerships, Tek Communication actively contributes to the competitiveness, responsible growth and success of its partners.",
+  ],
+  learnMore: "Learn more",
+  cardButton: "LEARN MORE",
+  services: [
+    {
+      anchor: "numerisation",
+      title: "DIGITALISATION",
+      description:
+        "Custom digital solutions designed around our clients' specific needs to improve their services.",
+      image: "/images/matrix-2953869_1280.jpg",
+      alt: "Digital solutions and technology",
+    },
+    {
+      anchor: "conseil",
+      title: "CONSULTING",
+      description:
+        "Expert guidance through the complexities of Congolese administration, backed by strategic local partnerships.",
+      image: "/images/signature-962359_1280.jpg",
+      alt: "Consulting and strategic support services",
+    },
+    {
+      anchor: "sous-traitance",
+      title: "SUBCONTRACTING",
+      description:
+        "Subcontracting in the mining sector, and partnerships for removing waste rock from identified sites.",
+      image: "/images/mining-equipments-440743_1280.jpg",
+      alt: "Subcontracting services in the mining sector",
+    },
+  ],
+  officeAlt: "Modern, professional office space",
+  cta: "LET'S START THE CONVERSATION",
+};
+
+export const about = {
+  meta: {
+    title: "About us: your strategic partner in the DRC",
+    description:
+      "About Tek Communication, your strategic partner in the Democratic Republic of the Congo.",
+  },
+  pageTitle: "ABOUT US",
+  tagline: "Your strategic bridge to success",
+  logoAlt: "Tek Communication logo",
+  identity: {
+    title: "Who We Are",
+    paragraphs: [
+      "TEK COMMUNICATION SARL is a company registered in the Democratic Republic of the Congo. Founded in the spirit of Congolese entrepreneurship, our company embodies the President's vision of fostering a new generation of businesswomen and businessmen serving the national economy.",
+      "Based in Lubumbashi, Haut-Katanga, we operate mainly in the Greater Katanga region for our mining-related activities. We also provide our services nationwide in other sectors such as education, new telecommunications technologies and energy. Our international presence is strengthened by a sister company of the same name in London, registered under UK law, which supports our strategic partnerships and global expansion.",
+    ],
+  },
+  subcontracting: {
+    title: "Strategic Subcontracting",
+    text: "As a key bridge between international suppliers and major mining companies, TEK COMMUNICATION facilitates complex transactions and optimises supply chains. Our range of services, as broad as the ever-changing needs of the mining sector, makes us the ideal partner for any company, local or international, looking to operate effectively in the Democratic Republic of the Congo.",
+    alt: "Strategic partnership in the mining sector",
+  },
+  expertise: {
+    title: "Local Expertise",
+    text: "Our main strength lies in our deep understanding and command of the Congolese business environment. This local expertise is essential to successfully navigate a complex and demanding market. We offer our partners not only high-quality services, but also assurance and stability, thanks to our in-depth knowledge of the ground and our established network.",
+    alt: "Local expertise and understanding of the Congolese market",
+  },
+  banner: "READY TO WORK WITH US?",
+  bannerButton: "CONTACT US",
+};
+
+export const services = {
+  meta: {
+    title: "Mining services, consulting and digitalisation in the DRC",
+    description:
+      "Discover Tek Communication's services: digitalisation, mining solutions, subcontracting and cybersecurity.",
+  },
+  pageTitle: "OUR SERVICES",
+  tagline: "Solutions tailored to your needs",
+  intro:
+    "At TEK COMMUNICATION, we go beyond mining subcontracting to offer a full range of solutions tailored to your needs. Our mission is to improve the efficiency and strengthen the security of your operations, whatever the size of your business.",
+  sections: [
+    {
+      id: "conseil",
+      title: "CONSULTING",
+      image: "/images/analysis-1841158_1280.jpg",
+      alt: "Consulting and strategic support services",
+      description:
+        "We connect international investors with reliable, high-potential projects in the mining, oil and gas, and energy sectors. Our role is to build trust and create lasting, mutually beneficial partnerships founded on shared long-term value.",
+      items: [
+        "Strategic investment advice: identifying and assessing projects aligned with our clients' long-term goals, drawing on our in-depth knowledge of the ground and of local regulations",
+        "Partnership structuring: designing and setting up balanced collaborations between international investors and local players, ensuring mutual benefits and a shared vision",
+      ],
+      reverse: true,
+    },
+    {
+      id: "sous-traitance",
+      title: "SUBCONTRACTING",
+      image: "/images/sous-traitance.jpg",
+      alt: "Subcontracting services in the mining sector",
+      description:
+        "Subcontracting in the mining sector, and partnerships for removing waste rock from identified sites. We offer comprehensive subcontracting services backed by recognised expertise in the Congolese mining sector.",
+      items: [
+        "Earthworks and excavation services",
+        "Removal and management of mining waste rock",
+        "Heavy equipment rental",
+        "Logistics support for mining operations",
+      ],
+      reverse: false,
+    },
+    {
+      id: "numerisation",
+      title: "DIGITAL TRANSFORMATION",
+      image: "/images/matrix-2953869_1280.jpg",
+      alt: "Digital solutions and technology",
+      description:
+        "We guide your business into the future by modernising your processes with innovative technologies.",
+      items: [
+        "Document digitisation: we scan your paper archives for instant access, easier searching and better data security",
+        "Web application development: we design and build custom applications that are intuitive and efficient, to meet your specific needs (internal management, communication, e-commerce, etc.)",
+        "SaaS (Software as a Service) solutions: we offer hosted software solutions that give you the latest technological innovations without heavy infrastructure investment",
+      ],
+      reverse: true,
+    },
+    {
+      id: "cybersecurite",
+      title: "CYBERSECURITY AND ACCESS CONTROL",
+      image: "/images/albert-stoynov-dyUp7WPu5q4-unsplash.jpg",
+      alt: "Cybersecurity and access control",
+      description:
+        "The security of your data is our top priority. We put robust systems in place to protect your sensitive information.",
+      items: [
+        "Role-based access control (RBAC): we design and implement precise authentication and authorisation systems, ensuring that each user can access only the information their role requires",
+        "Secure infrastructure: we advise you on the best practices and technologies to protect your networks and databases against threats",
+      ],
+      reverse: false,
+    },
+  ],
+  banner: "LET'S DISCUSS YOUR PROJECT",
+  bannerButton: "REQUEST A QUOTE",
+};
+
+export const contact = {
+  meta: {
+    title: "Contact: Lubumbashi, Haut-Katanga",
+    description: "Contact Tek Communication. We are here to help.",
+  },
+  pageTitle: "CONTACT US",
+  tagline: "Let's start the conversation",
+  formHeading: "SEND US A MESSAGE",
+  infoHeading: "Our details",
+  addressTitle: "Address",
+  country: "Democratic Republic of the Congo",
+  hoursTitle: "Opening hours",
+  hours: [
+    "Monday - Friday: 8:00 am - 5:00 pm",
+    "Saturday: 9:00 am - 1:00 pm",
+    "Sunday: Closed",
+  ],
+  documentsTitle: "Company details",
+  documents: [
+    ["ARSP number:", "4629324964"],
+    ["RCCM number:", "CD/LSH/RCCM/24-B-00471"],
+    ["VAT number:", "A2405018G"],
+  ],
+};
+
+export const notFound = {
+  meta: { title: "Page not found" },
+  pageTitle: "PAGE NOT FOUND",
+  text: "Error 404: the page you are looking for does not exist or has been moved.",
+  home: "Back to home page",
+  contact: "Contact us",
+};
+
+export const legal = {
+  meta: {
+    title: "Legal notice and privacy",
+    description:
+      "Legal notice and privacy policy for the Tek Communication website.",
+  },
+  pageTitle: "LEGAL NOTICE",
+  // Update when this page's content changes.
+  updated: "Last updated: 4 December 2026",
+  body: (
+    <>
+      <h2>Website publisher</h2>
+      <p>
+        The website tekcommunication.com is published by{" "}
+        <strong>Tek Communication Sarl</strong>, a limited liability company
+        (société à responsabilité limitée) incorporated under Congolese law.
+      </p>
+      <ul>
+        <li>Registered office: 64 AV Méthodiste, Lubumbashi, Haut-Katanga, Democratic Republic of the Congo</li>
+        <li>RCCM: CD/LSH/RCCM/24-B-00471</li>
+        <li>ARSP number: 4629324964</li>
+        <li>VAT number: A2405018G</li>
+        <li>
+          Email:{" "}
+          <a href="mailto:info@tekcommunication.com">
+            info@tekcommunication.com
+          </a>
+        </li>
+        <li>Publication director: Rocky Kabeya</li>
+      </ul>
+
+      <h2>Hosting</h2>
+      <p>
+        The website is hosted by Netlify, Inc., San Francisco (California),
+        United States, <a href="https://www.netlify.com">www.netlify.com</a>.
+      </p>
+
+      <h2>Intellectual property</h2>
+      <p>
+        The text, logo and design of this website are the property of Tek
+        Communication Sarl. Any reproduction, even partial, without prior
+        written permission is prohibited. The photographs come from the
+        Pixabay and Unsplash image libraries and are used in accordance with
+        their licences.
+      </p>
+
+      <h2 id="confidentialite">Privacy policy</h2>
+      <p>
+        Tek Communication respects your privacy. This section explains what
+        data we collect on this website and what we do with it.
+      </p>
+
+      <h3>Data we collect</h3>
+      <p>
+        We only collect personal data when you write to us through the
+        contact form: your name, your email address, your company name and
+        the service you are interested in (if you provide them), and your
+        message.
+      </p>
+
+      <h3>How we use your data</h3>
+      <p>
+        This data is used only to reply to your request and follow up on our
+        exchanges. It is never sold, rented or used for advertising.
+      </p>
+
+      <h3>Who receives it</h3>
+      <p>
+        Your message reaches us by email through our email provider. Only the
+        Tek Communication team has access to it. The website is hosted by
+        Netlify, whose servers may be located outside the Democratic Republic
+        of the Congo.
+      </p>
+
+      <h3>How long we keep it</h3>
+      <p>
+        We keep your messages for as long as needed to handle your request,
+        and for no more than three years after our last exchange.
+      </p>
+
+      <h3>Your rights</h3>
+      <p>
+        You can ask at any time to access, correct or delete your data by
+        writing to{" "}
+        <a href="mailto:info@tekcommunication.com">
+          info@tekcommunication.com
+        </a>
+        . We will reply as soon as possible.
+      </p>
+
+      <h3>Visitor statistics and cookies</h3>
+      <p>
+        To find out how many people visit the website and which pages
+        interest them, we use Cloudflare Web Analytics. This tool sets no
+        cookies and cannot identify you: it only measures anonymous data
+        (page views, country, device type). This website uses no advertising
+        or tracking cookies, so no consent banner is needed.
+      </p>
+    </>
+  ),
+};
