@@ -7,7 +7,7 @@ import { usePathname } from "next/navigation";
 import { ui } from "@/i18n/ui";
 import { counterpartPath, path } from "@/i18n/routes";
 
-const navKeys = ["home", "about", "services", "contact"];
+const navKeys = ["home", "about", "team", "services", "contact"];
 
 const normalizePath = (path) => {
   if (!path) return "/";

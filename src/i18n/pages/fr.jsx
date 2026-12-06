@@ -278,3 +278,92 @@ export const legal = {
     </>
   ),
 };
+
+export const team = {
+  meta: {
+    title: "Équipe de direction et partenaires",
+    description:
+      "Découvrez la direction fondatrice de Tek Communication SARL et ses partenaires stratégiques, en RDC et à l'international.",
+  },
+  pageTitle: "ÉQUIPE & PARTENAIRES",
+  tagline: "Quatre parcours complémentaires, une vision entrepreneuriale commune",
+  leadership: {
+    title: "Équipe de direction",
+    intro:
+      "Quatre dirigeants fondateurs aux parcours professionnels complémentaires.",
+  },
+  partners: {
+    title: "Partenariats stratégiques",
+    intro:
+      "Des partenariats locaux et internationaux : une expertise commerciale complémentaire à celle de la direction fondatrice.",
+    regions: "Europe · Afrique · Opportunités commerciales",
+  },
+  quote:
+    "« Des relations durables au service du développement international. »",
+  photoAlt: (name) => `Portrait de ${name}`,
+  banner: "PRÊT À COLLABORER AVEC NOUS?",
+  bannerButton: "CONTACTEZ-NOUS",
+};
+
+// Biographies tirées du profil d'entreprise (brochure).
+export const teamMembers = [
+  {
+    name: "Jean-Luc Bokindo Iyolo",
+    role: "Directeur Général",
+    photo: "/images/team/jean-luc-iyolo.webp",
+    bio: [
+      "Fort de plus de 19 ans d'expérience professionnelle au Royaume-Uni, Jean-Luc a exercé des responsabilités dans la gestion du service à la clientèle, la supervision d'équipes, la santé et la sécurité au travail ainsi que la gestion de projets. Diplômé de Middlesex University, où il a obtenu un Bachelor of Arts en gestion des affaires, il possède également un Higher National Diploma en gestion des affaires et en TIC.",
+      "Il a travaillé chez San Amvrosia Health Foods, First Capital Connect et Govia Thameslink Railway, où il a occupé le poste de chef de projet de 2018 à 2023. Il définit les orientations stratégiques et accompagne le développement de TEK Communication SARL.",
+    ],
+  },
+  {
+    name: "Nick Kabeya Kaniki",
+    role: "Directeur des Opérations",
+    photo: "/images/team/nick-kabeya.webp",
+    bio: [
+      "Nick a débuté dans la promotion immobilière, en facilitant l'approvisionnement de projets résidentiels en matériaux de construction de qualité à des prix compétitifs, notamment grâce aux achats internationaux. Cette expérience lui a permis d'approfondir sa connaissance des relations fournisseurs, des exigences liées à l'importation et de la gestion de la chaîne d'approvisionnement.",
+      "Il met ces compétences au service de la coordination opérationnelle, de la gestion des ressources et des processus d'achat de TEK Communication SARL.",
+    ],
+  },
+  {
+    name: "Alain Mbiola Kabeya",
+    role: "Directeur du Développement Commercial",
+    photo: "/images/team/alain-mbiola.webp",
+    bio: [
+      "Entrepreneur et investisseur, Alain Mbiola Kabeya possède une solide expérience dans les télécommunications et le développement commercial international. Son parcours, notamment auprès de Vodacom et d'Altech, ainsi que la création d'une entreprise de solutions de télécommunications à Londres, témoigne de son esprit d'initiative et de sa capacité à identifier et développer de nouvelles opportunités d'affaires.",
+      "Membre de la London Chamber of Commerce, il associe vision stratégique et réseau d'affaires international pour contribuer au développement des partenariats et à la croissance de TEK Communication SARL.",
+    ],
+  },
+  {
+    name: "Rocky Mbaya Kabeya",
+    role: "Directeur Technologique",
+    photo: "/images/team/rocky-kabeya.webp",
+    bio: [
+      "Rocky a développé son expérience professionnelle en Afrique du Sud, notamment dans les fonctions commerciales, la communication d'entreprise et les technologies de l'information. Il a collaboré avec Cape Media, éditeur de Leadership Magazine, puis avec Ikapa Media dans l'organisation de rencontres internationales consacrées aux TIC, réunissant des représentants institutionnels et des dirigeants du secteur technologique.",
+      "Entrepreneur, il a mené des projets d'édition et de création de contenus numériques pour des entreprises. Développeur web expérimenté et passionné de Linux, il contribue à la stratégie numérique et au développement des systèmes d'information de TEK Communication SARL.",
+    ],
+  },
+];
+
+export const teamPartners = [
+  {
+    name: "Christian Mushayuma Murula",
+    role: "Partenaire stratégique",
+    location: "Pays-Bas",
+    photo: "/images/team/christian-mushayuma.webp",
+    bio: [
+      "Basé aux Pays-Bas, Christian est consultant en affaires internationales et entrepreneur. Titulaire d'un master en sciences de l'environnement de l'Université de Liège, il possède une expérience dans le conseil aux entreprises et le développement de partenariats entre l'Europe et l'Afrique. Il a notamment exercé une activité de conseil auprès de Warsteiner Brauerei Haus Cramer KG et cofondé African Food Solution aux Pays-Bas.",
+      "Depuis 2026, il collabore avec TEK Communication SARL en qualité de partenaire stratégique, en contribuant à l'identification de fournisseurs, aux relations commerciales internationales et à l'exploration d'opportunités dans le secteur minier et les fournitures industrielles.",
+    ],
+  },
+  {
+    name: "Madame Kanku Mbombo Diane",
+    role: "Partenaire stratégique locale",
+    location: "Lubumbashi, RDC",
+    photo: "/images/team/mamy-kanku.webp",
+    bio: [
+      "Partie prenante de TEK Communication, Madame Kanku Mbombo Diane est spécialisée dans les processus d'achat et d'approvisionnement du secteur minier local.",
+      "Elle met son expertise au service de TEK Communication en l'accompagnant dans la compréhension des exigences des opérateurs miniers et dans la préparation de réponses adaptées à leurs consultations et appels d'offres.",
+    ],
+  },
+];

@@ -8,6 +8,7 @@ export const DEFAULT_LANG = "fr";
 export const routes = {
   home: { fr: "/", en: "/en" },
   about: { fr: "/a-propos", en: "/en/about" },
+  team: { fr: "/equipe", en: "/en/team" },
   services: { fr: "/services", en: "/en/services" },
   contact: { fr: "/contact", en: "/en/contact" },
   legal: { fr: "/mentions-legales", en: "/en/legal" },
