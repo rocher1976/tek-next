@@ -6,6 +6,7 @@ export const ui = {
     nav: {
       home: "Accueil",
       about: "À Propos",
+      team: "Équipe & Partenaires",
       services: "Services",
       contact: "Contact",
     },
@@ -55,6 +56,7 @@ export const ui = {
     nav: {
       home: "Home",
       about: "About",
+      team: "Team & Partners",
       services: "Services",
       contact: "Contact",
     },

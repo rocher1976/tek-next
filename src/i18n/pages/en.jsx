@@ -273,3 +273,91 @@ export const legal = {
     </>
   ),
 };
+
+export const team = {
+  meta: {
+    title: "Leadership team and partners",
+    description:
+      "Meet the founding leadership of Tek Communication SARL and its strategic partners in the DRC and abroad.",
+  },
+  pageTitle: "TEAM & PARTNERS",
+  tagline: "Four complementary backgrounds, one shared entrepreneurial vision",
+  leadership: {
+    title: "Leadership team",
+    intro:
+      "Four founding directors with complementary professional backgrounds.",
+  },
+  partners: {
+    title: "Strategic partnerships",
+    intro:
+      "Local and international partnerships that add commercial expertise to that of the founding directors.",
+    regions: "Europe · Africa · Business opportunities",
+  },
+  quote: "“Lasting relationships in support of international development.”",
+  photoAlt: (name) => `Portrait of ${name}`,
+  banner: "READY TO WORK WITH US?",
+  bannerButton: "CONTACT US",
+};
+
+// Biographies translated from the company profile (brochure, in French).
+export const teamMembers = [
+  {
+    name: "Jean-Luc Bokindo Iyolo",
+    role: "Managing Director",
+    photo: "/images/team/jean-luc-iyolo.webp",
+    bio: [
+      "With more than 19 years of professional experience in the United Kingdom, Jean-Luc has held responsibilities in customer service management, team supervision, health and safety at work, and project management. A graduate of Middlesex University, where he earned a Bachelor of Arts in Business Management, he also holds a Higher National Diploma in Business Management and ICT.",
+      "He has worked for San Amvrosia Health Foods, First Capital Connect and Govia Thameslink Railway, where he was a project manager from 2018 to 2023. He sets the strategic direction of TEK Communication SARL and guides its development.",
+    ],
+  },
+  {
+    name: "Nick Kabeya Kaniki",
+    role: "Chief Operating Officer",
+    photo: "/images/team/nick-kabeya.webp",
+    bio: [
+      "Nick started out in property development, sourcing quality building materials at competitive prices for residential projects, much of it through international purchasing. This experience deepened his knowledge of supplier relations, import requirements and supply chain management.",
+      "He brings these skills to the operational coordination, resource management and purchasing processes of TEK Communication SARL.",
+    ],
+  },
+  {
+    name: "Alain Mbiola Kabeya",
+    role: "Business Development Director",
+    photo: "/images/team/alain-mbiola.webp",
+    bio: [
+      "An entrepreneur and investor, Alain Mbiola Kabeya has solid experience in telecommunications and international business development. His career, including roles with Vodacom and Altech, and the telecommunications solutions company he founded in London, reflect his initiative and his ability to spot and develop new business opportunities.",
+      "A member of the London Chamber of Commerce, he combines strategic vision with an international business network to help build partnerships and grow TEK Communication SARL.",
+    ],
+  },
+  {
+    name: "Rocky Mbaya Kabeya",
+    role: "Chief Technology Officer",
+    photo: "/images/team/rocky-kabeya.webp",
+    bio: [
+      "Rocky built his professional experience in South Africa, in sales, corporate communications and information technology. He worked with Cape Media, publisher of Leadership Magazine, and then with Ikapa Media organising international ICT events that brought together government representatives and technology industry leaders.",
+      "As an entrepreneur, he has led publishing and digital content projects for businesses. An experienced web developer and Linux enthusiast, he contributes to the digital strategy and information systems of TEK Communication SARL.",
+    ],
+  },
+];
+
+export const teamPartners = [
+  {
+    name: "Christian Mushayuma Murula",
+    role: "Strategic partner",
+    location: "Netherlands",
+    photo: "/images/team/christian-mushayuma.webp",
+    bio: [
+      "Based in the Netherlands, Christian is an international business consultant and entrepreneur. He holds a master's degree in environmental science from the University of Liège and has experience in business consulting and in developing partnerships between Europe and Africa. He has notably consulted for Warsteiner Brauerei Haus Cramer KG and co-founded African Food Solution in the Netherlands.",
+      "Since 2026 he has worked with TEK Communication SARL as a strategic partner, helping to identify suppliers, build international business relationships and explore opportunities in mining and industrial supplies.",
+    ],
+  },
+  {
+    name: "Mrs Kanku Mbombo Diane",
+    role: "Local strategic partner",
+    location: "Lubumbashi, DRC",
+    photo: "/images/team/mamy-kanku.webp",
+    bio: [
+      "A stakeholder in TEK Communication, Mrs Kanku Mbombo Diane specialises in purchasing and procurement processes in the local mining sector.",
+      "She helps TEK Communication understand the requirements of mining operators and prepare well-suited responses to their requests for quotation and tenders.",
+    ],
+  },
+];

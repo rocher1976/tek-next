@@ -3,6 +3,7 @@ import { SITE_URL, LANGS, routes } from "@/i18n/routes";
 const priorities = {
   home: 1,
   about: 0.8,
+  team: 0.7,
   services: 0.8,
   contact: 0.7,
   legal: 0.2,
