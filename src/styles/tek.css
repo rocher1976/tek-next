@@ -1231,11 +1231,10 @@ body {
   gap: clamp(24px, 4vw, 40px);
 }
 
+/* The photo floats left so that, once the bio runs past the bottom of the
+   photo, the text uses the full width of the card (magazine-style wrap). */
 .team-card {
-  display: grid;
-  grid-template-columns: minmax(140px, 38%) minmax(0, 1fr);
-  gap: clamp(20px, 3vw, 28px);
-  align-items: start;
+  display: flow-root;
   background-color: var(--white);
   border-radius: 12px;
   padding: clamp(20px, 3vw, 28px);
@@ -1249,7 +1248,10 @@ body {
 }
 
 .team-card-photo {
-  margin: 0;
+  float: left;
+  width: 38%;
+  min-width: 140px;
+  margin: 0 clamp(20px, 3vw, 28px) 12px 0;
 }
 
 .team-card-photo img {
@@ -1323,8 +1325,10 @@ body {
 }
 
 @media (max-width: 560px) {
-  .team-card {
-    grid-template-columns: 1fr;
+  .team-card-photo {
+    float: none;
+    width: auto;
+    margin: 0 0 20px;
   }
 
   .team-card-photo img {
