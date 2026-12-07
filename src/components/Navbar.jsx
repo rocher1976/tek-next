@@ -37,8 +37,23 @@ const Navbar = ({ lang = "fr" }) => {
   const currentPath = useMemo(() => normalizePath(pathname), [pathname]);
 
   useEffect(() => {
+    // The frosted background fades in gradually over the first
+    // FADE_DISTANCE pixels of scroll (--header-p goes 0 to 1), instead of
+    // switching on at once. Text and logo colours swap about a third of the way in, while
+    // the background is still light enough for white text.
+    const FADE_DISTANCE = 160;
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const progress = Math.min(Math.max(window.scrollY / FADE_DISTANCE, 0), 1);
+      const header = document.getElementById("header");
+      if (header) {
+        header.style.setProperty("--header-p", progress.toFixed(3));
+      }
+      setIsScrolled(progress > 0.35);
+    };
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 24);
+      if (!frame) frame = window.requestAnimationFrame(update);
     };
 
     const handleResize = () => {
@@ -53,6 +68,7 @@ const Navbar = ({ lang = "fr" }) => {
     window.addEventListener("resize", handleResize, { passive: true });
 
     return () => {
+      if (frame) window.cancelAnimationFrame(frame);
       window.removeEventListener("scroll", handleScroll);
       window.removeEventListener("resize", handleResize);
     };
