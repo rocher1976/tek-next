@@ -3,53 +3,51 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 
+// Slow drift of hero photos while scrolling. Moves a separate image layer
+// with a GPU transform, so the photo never leaves a gap under the hero.
 export default function ParallaxHero() {
   const pathname = usePathname();
 
   useEffect(() => {
-    // Parallax effect for hero backgrounds (home + other pages)
-    const parallaxSections = Array.from(
-      document.querySelectorAll(".hero-mining, .page-hero")
-    );
+    const layers = Array.from(document.querySelectorAll(".hero-media"));
     const prefersReducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     ).matches;
 
-    if (parallaxSections.length && !prefersReducedMotion) {
-      let ticking = false;
+    if (!layers.length || prefersReducedMotion) return undefined;
 
-      function updateParallax() {
-        const y = window.scrollY * 0.3; // smaller factor = slower movement
-        parallaxSections.forEach((el) => {
-          // Position center of image at one-third from bottom (66.67%)
-          if (y === 0) {
-            el.style.backgroundPosition = "center 66.67%";
-          } else {
-            el.style.backgroundPosition = `center calc(66.67% ${
-              y > 0 ? `- ${y}px` : `+ ${Math.abs(y)}px`
-            })`;
-          }
-        });
-        ticking = false;
-      }
+    let ticking = false;
 
-      function onScroll() {
-        if (!ticking) {
-          window.requestAnimationFrame(updateParallax);
-          ticking = true;
-        }
-      }
-
-      // Initial position and listener
-      updateParallax();
-      window.addEventListener("scroll", onScroll, { passive: true });
-
-      return () => {
-        window.removeEventListener("scroll", onScroll);
-      };
+    function update() {
+      const viewport = window.innerHeight;
+      layers.forEach((el) => {
+        const box = el.parentElement.getBoundingClientRect();
+        if (box.bottom < 0 || box.top > viewport) return;
+        // The layer is taller than its section (see .hero-media), so a
+        // shift of up to 10% of the section height never shows an edge.
+        const limit = box.height * 0.1;
+        const raw = (viewport / 2 - (box.top + box.height / 2)) * 0.18;
+        const offset = Math.max(-limit, Math.min(limit, raw));
+        el.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0)`;
+      });
+      ticking = false;
     }
+
+    function onScroll() {
+      if (!ticking) {
+        window.requestAnimationFrame(update);
+        ticking = true;
+      }
+    }
+
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
   }, [pathname]);
 
   return null;
 }
-

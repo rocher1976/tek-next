@@ -27,6 +27,7 @@ const Navbar = ({ lang = "fr" }) => {
   const t = ui[lang];
   const otherLang = lang === "fr" ? "en" : "fr";
   const navLinks = navKeys.map((key) => ({
+    key,
     href: path(key, lang),
     label: t.nav[key],
   }));
@@ -37,16 +38,11 @@ const Navbar = ({ lang = "fr" }) => {
 
   useEffect(() => {
     const handleScroll = () => {
-      const isDesktop = window.innerWidth > 768;
-      if (isDesktop && window.scrollY > 40) {
-        setIsScrolled(true);
-      } else {
-        setIsScrolled(false);
-      }
+      setIsScrolled(window.scrollY > 24);
     };
 
     const handleResize = () => {
-      if (window.innerWidth > 768) {
+      if (window.innerWidth > 900) {
         setIsMobileNavOpen(false);
       }
       handleScroll();
@@ -65,6 +61,12 @@ const Navbar = ({ lang = "fr" }) => {
   useEffect(() => {
     setIsMobileNavOpen(false);
   }, [currentPath]);
+
+  // Keep the page behind the open mobile menu from scrolling.
+  useEffect(() => {
+    document.body.classList.toggle("nav-open", isMobileNavOpen);
+    return () => document.body.classList.remove("nav-open");
+  }, [isMobileNavOpen]);
 
   useEffect(() => {
     const handleKeyDown = (event) => {
@@ -92,7 +94,12 @@ const Navbar = ({ lang = "fr" }) => {
   };
 
   return (
-    <header className={`header${isScrolled ? " scrolled" : ""}`} id="header">
+    <header
+      className={`header${isScrolled ? " scrolled" : ""}${
+        isMobileNavOpen ? " menu-open" : ""
+      }`}
+      id="header"
+    >
       <div className="container">
         <div className="header-content">
           <div className="logo">
@@ -100,8 +107,8 @@ const Navbar = ({ lang = "fr" }) => {
               <Image
                 src="/images/logo2.png"
                 alt={t.logoAlt}
-                width={60}
-                height={60}
+                width={44}
+                height={44}
                 className="logo-img"
                 priority
               />
@@ -116,13 +123,15 @@ const Navbar = ({ lang = "fr" }) => {
             aria-label={t.navLabel}
           >
             <ul className="nav-list">
-              {navLinks.map(({ href, label }) => {
+              {navLinks.map(({ key, href, label }) => {
                 const normalizedHref = normalizePath(href);
                 const isActive = normalizedHref === currentPath;
                 return (
                   <li
                     key={href}
-                    className={`nav-item${isActive ? " active" : ""}`}
+                    className={`nav-item${isActive ? " active" : ""}${
+                      key === "contact" ? " nav-item-cta" : ""
+                    }`}
                   >
                     <Link
                       href={href}

@@ -7,12 +7,27 @@ export const home = {
     "Tek Communication agit comme un pont stratégique entre les entités internationales et le dynamisme du secteur minier congolais, ainsi que d'autres secteurs d'intérêt nationaux. Grâce à une expertise locale approfondie et une connaissance fine des réalités du terrain, nous accompagnons nos partenaires dans leur développement en naviguant avec rigueur et agilité dans un environnement complexe et en constante évolution.",
     "Notre approche repose sur une compréhension globale des enjeux économiques, réglementaires et culturels propres à la République Démocratique du Congo. En proposant des solutions sur mesure et en favorisant des partenariats durables, Tek Communication contribue activement à la compétitivité, à la croissance responsable et à la réussite de ses partenaires.",
   ],
+  hero: {
+    eyebrow: "Tek Communication · Lubumbashi & Londres",
+    lead: "Conseil, sous-traitance minière et solutions numériques en République Démocratique du Congo.",
+    primary: "Découvrir nos services",
+    secondary: "Nous contacter",
+  },
+  facts: [
+    { label: "Siège", value: "Lubumbashi, Haut-Katanga" },
+    { label: "International", value: "Société sœur à Londres" },
+    { label: "Secteurs", value: "Mines · Énergie · Technologies" },
+  ],
+  introEyebrow: "À propos",
+  introTitle: "Votre pont stratégique vers le succès",
+  servicesEyebrow: "Nos services",
+  servicesTitle: "Des solutions adaptées à vos besoins",
   learnMore: "En savoir plus",
-  cardButton: "EN SAVOIR PLUS",
+  cardButton: "En savoir plus",
   services: [
     {
       anchor: "numerisation",
-      title: "NUMÉRISATION",
+      title: "Numérisation",
       description:
         "Solutions numériques taillées sur mesure pour répondre aux besoins spécifiques de nos clients et améliorer leurs services.",
       image: "/images/matrix-2953869_1280.jpg",
@@ -20,7 +35,7 @@ export const home = {
     },
     {
       anchor: "conseil",
-      title: "CONSEIL",
+      title: "Conseil",
       description:
         "Accompagnement expert dans les méandres de l'administration congolaise via des partenariats locaux stratégiques.",
       image: "/images/signature-962359_1280.jpg",
@@ -28,7 +43,7 @@ export const home = {
     },
     {
       anchor: "sous-traitance",
-      title: "SOUS-TRAITANCE",
+      title: "Sous-traitance",
       description:
         "Sous-traitance dans le secteur minier, ainsi que partenariats d'évacuation de remblais des sites identifiés.",
       image: "/images/mining-equipments-440743_1280.jpg",
@@ -36,7 +51,10 @@ export const home = {
     },
   ],
   officeAlt: "Espace de bureau moderne et professionnel",
-  cta: "COMMENÇONS LA CONVERSATION",
+  ctaEyebrow: "Contact",
+  cta: "Commençons la conversation",
+  ctaText: "Un projet minier, un besoin de conseil ou de transformation numérique en RDC ? Parlons-en.",
+  ctaButton: "Nous contacter",
 };
 
 export const about = {
@@ -45,28 +63,28 @@ export const about = {
     description:
       "À propos de Tek Communication, votre partenaire stratégique en RDC.",
   },
-  pageTitle: "À PROPOS",
+  pageTitle: "À propos",
   tagline: "Votre pont stratégique vers le succès",
   logoAlt: "Tek Communication Logo",
   identity: {
-    title: "Notre Identité",
+    title: "Notre identité",
     paragraphs: [
       "TEK COMMUNICATION SARL est une société enregistrée en République Démocratique du Congo. Fondée dans l'esprit de l'entrepreneuriat congolais, notre entreprise incarne la vision présidentielle de favoriser l'émergence d'une nouvelle génération de femmes et d'hommes d'affaires au service de l'économie nationale.",
       "Basée à Lubumbashi, dans le Haut-Katanga, nous opérons principalement dans la région du Grand Katanga pour nos activités liées au secteur minier. Nous déployons aussi nos services à l'échelle nationale dans d'autres secteurs tels que l'éducation, les nouvelles technologies de télécommunications, et l'énergie. Notre présence internationale est renforcée par une société soeur du même nom à Londres, enregistré conformément à la loi britannique, qui facilite nos partenariats stratégiques et notre expansion globale.",
     ],
   },
   subcontracting: {
-    title: "Sous-Traitance Stratégique",
+    title: "Sous-traitance stratégique",
     text: "En tant que pont essentiel entre les fournisseurs internationaux et les grandes sociétés minières, TEK COMMUNICATION facilite les transactions complexes et optimise les chaînes d'approvisionnement. Notre portée de services, aussi vaste que les besoins du secteur minier en constante évolution, fait de nous le partenaire idéal pour toute entreprise, locale ou internationale, cherchant à opérer efficacement en République Démocratique du Congo.",
     alt: "Partenariat stratégique dans le secteur minier",
   },
   expertise: {
-    title: "Expertise Locale",
+    title: "Expertise locale",
     text: "Notre atout principal réside dans notre compréhension profonde et notre maîtrise de l'environnement d'affaires congolais. Cette expertise locale est essentielle pour naviguer avec succès dans les méandres d'un marché complexe et exigeant. Nous offrons à nos partenaires non seulement des services de qualité, mais aussi une assurance et une stabilité, grâce à notre connaissance approfondie du terrain et notre réseau établi.",
     alt: "Expertise locale et compréhension du marché congolais",
   },
-  banner: "PRÊT À COLLABORER AVEC NOUS?",
-  bannerButton: "CONTACTEZ-NOUS",
+  banner: "Prêt à collaborer avec nous ?",
+  bannerButton: "Contactez-nous",
 };
 
 export const services = {
@@ -75,14 +93,14 @@ export const services = {
     description:
       "Découvrez les services Tek Communication : numérisation, solutions minières, sous-traitance et cybersécurité.",
   },
-  pageTitle: "NOS SERVICES",
+  pageTitle: "Nos services",
   tagline: "Des solutions adaptées à vos besoins",
   intro:
     "Chez TEK COMMUNICATION, nous allons au-delà de la simple sous-traitance minière pour offrir une gamme complète de solutions adaptées à vos besoins. Notre mission est d'optimiser l'efficacité et de renforcer la sécurité de vos opérations, quelle que soit la taille de votre entreprise.",
   sections: [
     {
       id: "conseil",
-      title: "CONSEIL",
+      title: "Conseil",
       image: "/images/analysis-1841158_1280.jpg",
       alt: "Services de conseil et accompagnement stratégique",
       description:
@@ -95,7 +113,7 @@ export const services = {
     },
     {
       id: "sous-traitance",
-      title: "SOUS-TRAITANCE",
+      title: "Sous-traitance",
       image: "/images/sous-traitance.jpg",
       alt: "Services de sous-traitance dans le secteur minier",
       description:
@@ -110,7 +128,7 @@ export const services = {
     },
     {
       id: "numerisation",
-      title: "TRANSFORMATION NUMÉRIQUE",
+      title: "Transformation numérique",
       image: "/images/matrix-2953869_1280.jpg",
       alt: "Solutions numériques et technologies",
       description:
@@ -124,7 +142,7 @@ export const services = {
     },
     {
       id: "cybersecurite",
-      title: "CYBERSÉCURITÉ ET CONTRÔLE D'ACCÈS",
+      title: "Cybersécurité et contrôle d'accès",
       image: "/images/albert-stoynov-dyUp7WPu5q4-unsplash.jpg",
       alt: "Cybersécurité et contrôle d'accès",
       description:
@@ -136,8 +154,8 @@ export const services = {
       reverse: false,
     },
   ],
-  banner: "DISCUTONS DE VOTRE PROJET",
-  bannerButton: "DEMANDER UN DEVIS",
+  banner: "Discutons de votre projet",
+  bannerButton: "Demander un devis",
 };
 
 export const contact = {
@@ -145,9 +163,9 @@ export const contact = {
     title: "Contact : Lubumbashi, Haut-Katanga",
     description: "Contactez Tek Communication - Nous sommes à votre écoute.",
   },
-  pageTitle: "CONTACTEZ-NOUS",
+  pageTitle: "Contactez-nous",
   tagline: "Commençons la conversation",
-  formHeading: "ENVOYEZ-NOUS UN MESSAGE",
+  formHeading: "Envoyez-nous un message",
   infoHeading: "Nos coordonnées",
   addressTitle: "Adresse",
   country: "République Démocratique du Congo",
@@ -167,7 +185,7 @@ export const contact = {
 
 export const notFound = {
   meta: { title: "Page introuvable" },
-  pageTitle: "PAGE INTROUVABLE",
+  pageTitle: "Page introuvable",
   text: "Erreur 404 : la page que vous cherchez n'existe pas ou a été déplacée.",
   home: "Retour à l'accueil",
   contact: "Nous contacter",
@@ -179,7 +197,7 @@ export const legal = {
     description:
       "Mentions légales et politique de confidentialité du site Tek Communication.",
   },
-  pageTitle: "MENTIONS LÉGALES",
+  pageTitle: "Mentions légales",
   // À mettre à jour quand le contenu de cette page change.
   updated: "Dernière mise à jour : 4 décembre 2026",
   body: (
@@ -285,7 +303,7 @@ export const team = {
     description:
       "Découvrez la direction fondatrice de Tek Communication SARL et ses partenaires stratégiques, en RDC et à l'international.",
   },
-  pageTitle: "ÉQUIPE & PARTENAIRES",
+  pageTitle: "Équipe & partenaires",
   tagline: "Quatre parcours complémentaires, une vision entrepreneuriale commune",
   leadership: {
     title: "Équipe de direction",
@@ -301,8 +319,8 @@ export const team = {
   quote:
     "« Des relations durables au service du développement international. »",
   photoAlt: (name) => `Portrait de ${name}`,
-  banner: "PRÊT À COLLABORER AVEC NOUS?",
-  bannerButton: "CONTACTEZ-NOUS",
+  banner: "Prêt à collaborer avec nous ?",
+  bannerButton: "Contactez-nous",
 };
 
 // Biographies tirées du profil d'entreprise (brochure).

@@ -1,10 +1,12 @@
-import { path } from "@/i18n/routes";
+import PageHero from "@/components/PageHero";
+import CtaBanner from "@/components/CtaBanner";
 
 const heroImage = "/images/business-handshake-7768170_1280.jpg";
 
-function ServiceText({ id, title, description, items }) {
+function ServiceText({ id, title, description, items, index }) {
   return (
     <div className="service-detail-content">
+      <p className="eyebrow">{String(index + 1).padStart(2, "0")}</p>
       <h2 className="service-detail-title" id={`${id}-title`}>
         {title}
       </h2>
@@ -20,83 +22,59 @@ function ServiceText({ id, title, description, items }) {
 
 export default function ServicesView({ lang, t }) {
   return (
-    <>
-      <main id="main-content">
-        <section
-          className="page-hero"
-          aria-labelledby="page-title"
-          style={{ backgroundImage: `url('${heroImage}')` }}
-        >
-          <div className="container">
-            <h1 className="page-title" id="page-title">
-              {t.pageTitle}
-            </h1>
-          </div>
-        </section>
+    <main id="main-content">
+      <PageHero
+        lang={lang}
+        title={t.pageTitle}
+        subtitle={t.tagline}
+        image={heroImage}
+      />
 
-        <section className="tagline-section">
-          <h2 className="tagline">{t.tagline}</h2>
-        </section>
+      <section className="section intro-section">
+        <div className="container">
+          <p className="intro-statement">{t.intro}</p>
+        </div>
+      </section>
 
-        <section className="about-intro-section">
-          <div className="container">
-            <div className="about-content">
-              <p className="about-text">{t.intro}</p>
-            </div>
-          </div>
-        </section>
-
-        {t.sections.map((section, index) => {
-          const { id, image, alt, reverse } = section;
-          const isAlternate = index % 2 === 0;
-          const figure = (
-            <figure className="service-detail-image">
-              <img src={image} alt={alt} loading="lazy" />
-            </figure>
-          );
-          return (
-            <article
-              className={
-                isAlternate
-                  ? "services-detail-section alternate"
-                  : "services-detail-section"
-              }
-              id={id}
-              aria-labelledby={`${id}-title`}
-              key={id}
-            >
-              <div className="container">
-                <div className="service-detail">
-                  {reverse ? (
-                    <>
-                      <ServiceText {...section} />
-                      {figure}
-                    </>
-                  ) : (
-                    <>
-                      {figure}
-                      <ServiceText {...section} />
-                    </>
-                  )}
-                </div>
+      {t.sections.map((section, index) => {
+        const { id, image, alt, reverse } = section;
+        const isAlternate = index % 2 === 0;
+        const figure = (
+          <figure className="service-detail-image">
+            <img src={image} alt={alt} loading="lazy" />
+          </figure>
+        );
+        return (
+          <article
+            className={
+              isAlternate
+                ? "services-detail-section alternate"
+                : "services-detail-section"
+            }
+            id={id}
+            aria-labelledby={`${id}-title`}
+            key={id}
+          >
+            <div className="container">
+              <div className="service-detail">
+                {reverse ? (
+                  <>
+                    <ServiceText {...section} index={index} />
+                    {figure}
+                  </>
+                ) : (
+                  <>
+                    {figure}
+                    <ServiceText {...section} index={index} />
+                  </>
+                )}
               </div>
-            </article>
-          );
-        })}
+            </div>
+          </article>
+        );
+      })}
 
-        <section className="red-banner">
-          <div className="container">
-            <h2 className="banner-text">{t.banner}</h2>
-            <a
-              href={path("contact", lang)}
-              className="cta-button"
-              style={{ marginTop: "30px", display: "inline-block" }}
-            >
-              {t.bannerButton}
-            </a>
-          </div>
-        </section>
-      </main>
-    </>
+      <CtaBanner lang={lang} title={t.banner} button={t.bannerButton} />
+    </main>
   );
 }

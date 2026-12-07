@@ -303,9 +303,8 @@ const ContactForm = ({ lang = "fr" }) => {
 
       <button
         type="submit"
-        className="service-button"
+        className="btn btn-primary btn-block"
         disabled={isLoading}
-        style={{ marginTop: "10px" }}
       >
         {isLoading ? t.sending : t.send}
       </button>

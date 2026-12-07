@@ -19,10 +19,10 @@ export default function GlobalNotFound() {
         <div className="container">
           <p className="not-found-text">{en.text}</p>
           <div className="not-found-actions">
-            <a href={path("home", "en")} className="service-button">
+            <a href={path("home", "en")} className="btn btn-primary">
               {en.home}
             </a>
-            <a href={path("contact", "en")} className="service-button">
+            <a href={path("contact", "en")} className="btn btn-outline">
               {en.contact}
             </a>
           </div>
