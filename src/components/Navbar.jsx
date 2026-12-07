@@ -1,9 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { usePathname } from "next/navigation";
+import TekMark from "@/components/TekMark";
 import { ui } from "@/i18n/ui";
 import { counterpartPath, path } from "@/i18n/routes";
 
@@ -27,6 +27,7 @@ const Navbar = ({ lang = "fr" }) => {
   const t = ui[lang];
   const otherLang = lang === "fr" ? "en" : "fr";
   const navLinks = navKeys.map((key) => ({
+    key,
     href: path(key, lang),
     label: t.nav[key],
   }));
@@ -36,17 +37,27 @@ const Navbar = ({ lang = "fr" }) => {
   const currentPath = useMemo(() => normalizePath(pathname), [pathname]);
 
   useEffect(() => {
-    const handleScroll = () => {
-      const isDesktop = window.innerWidth > 768;
-      if (isDesktop && window.scrollY > 40) {
-        setIsScrolled(true);
-      } else {
-        setIsScrolled(false);
+    // The frosted background fades in gradually over the first
+    // FADE_DISTANCE pixels of scroll (--header-p goes 0 to 1), instead of
+    // switching on at once. Text and logo colours swap about a third of the way in, while
+    // the background is still light enough for white text.
+    const FADE_DISTANCE = 160;
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const progress = Math.min(Math.max(window.scrollY / FADE_DISTANCE, 0), 1);
+      const header = document.getElementById("header");
+      if (header) {
+        header.style.setProperty("--header-p", progress.toFixed(3));
       }
+      setIsScrolled(progress > 0.35);
+    };
+    const handleScroll = () => {
+      if (!frame) frame = window.requestAnimationFrame(update);
     };
 
     const handleResize = () => {
-      if (window.innerWidth > 768) {
+      if (window.innerWidth > 900) {
         setIsMobileNavOpen(false);
       }
       handleScroll();
@@ -57,6 +68,7 @@ const Navbar = ({ lang = "fr" }) => {
     window.addEventListener("resize", handleResize, { passive: true });
 
     return () => {
+      if (frame) window.cancelAnimationFrame(frame);
       window.removeEventListener("scroll", handleScroll);
       window.removeEventListener("resize", handleResize);
     };
@@ -65,6 +77,12 @@ const Navbar = ({ lang = "fr" }) => {
   useEffect(() => {
     setIsMobileNavOpen(false);
   }, [currentPath]);
+
+  // Keep the page behind the open mobile menu from scrolling.
+  useEffect(() => {
+    document.body.classList.toggle("nav-open", isMobileNavOpen);
+    return () => document.body.classList.remove("nav-open");
+  }, [isMobileNavOpen]);
 
   useEffect(() => {
     const handleKeyDown = (event) => {
@@ -92,20 +110,18 @@ const Navbar = ({ lang = "fr" }) => {
   };
 
   return (
-    <header className={`header${isScrolled ? " scrolled" : ""}`} id="header">
+    <header
+      className={`header${isScrolled ? " scrolled" : ""}${
+        isMobileNavOpen ? " menu-open" : ""
+      }`}
+      id="header"
+    >
       <div className="container">
         <div className="header-content">
           <div className="logo">
             <Link href={path("home", lang)} aria-label={t.logoLabel}>
-              <Image
-                src="/images/logo2.png"
-                alt={t.logoAlt}
-                width={60}
-                height={60}
-                className="logo-img"
-                priority
-              />
-              <span className="logo-text">Tek Communication</span>
+              <TekMark className="logo-mark" id="tek-header" />
+              <span className="logo-text">Communication</span>
             </Link>
           </div>
 
@@ -116,13 +132,15 @@ const Navbar = ({ lang = "fr" }) => {
             aria-label={t.navLabel}
           >
             <ul className="nav-list">
-              {navLinks.map(({ href, label }) => {
+              {navLinks.map(({ key, href, label }) => {
                 const normalizedHref = normalizePath(href);
                 const isActive = normalizedHref === currentPath;
                 return (
                   <li
                     key={href}
-                    className={`nav-item${isActive ? " active" : ""}`}
+                    className={`nav-item${isActive ? " active" : ""}${
+                      key === "contact" ? " nav-item-cta" : ""
+                    }`}
                   >
                     <Link
                       href={href}

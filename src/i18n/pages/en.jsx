@@ -6,12 +6,27 @@ export const home = {
     "Tek Communication acts as a strategic bridge between international organisations and the dynamic Congolese mining sector, as well as other sectors of national interest. With deep local expertise and a detailed understanding of conditions on the ground, we support our partners' growth, navigating a complex and constantly changing environment with rigour and agility.",
     "Our approach is built on a thorough understanding of the economic, regulatory and cultural issues specific to the Democratic Republic of the Congo. By offering tailored solutions and building lasting partnerships, Tek Communication actively contributes to the competitiveness, responsible growth and success of its partners.",
   ],
+  hero: {
+    eyebrow: "Tek Communication · Lubumbashi & London",
+    lead: "Consulting, mining subcontracting and digital solutions in the Democratic Republic of the Congo.",
+    primary: "Explore our services",
+    secondary: "Contact us",
+  },
+  facts: [
+    { label: "Head office", value: "Lubumbashi, Haut-Katanga" },
+    { label: "International", value: "Sister company in London" },
+    { label: "Sectors", value: "Mining · Energy · Technology" },
+  ],
+  introEyebrow: "About us",
+  introTitle: "Your strategic bridge to success",
+  servicesEyebrow: "Our services",
+  servicesTitle: "Solutions tailored to your needs",
   learnMore: "Learn more",
-  cardButton: "LEARN MORE",
+  cardButton: "Learn more",
   services: [
     {
       anchor: "numerisation",
-      title: "DIGITALISATION",
+      title: "Digitalisation",
       description:
         "Custom digital solutions designed around our clients' specific needs to improve their services.",
       image: "/images/matrix-2953869_1280.jpg",
@@ -19,7 +34,7 @@ export const home = {
     },
     {
       anchor: "conseil",
-      title: "CONSULTING",
+      title: "Consulting",
       description:
         "Expert guidance through the complexities of Congolese administration, backed by strategic local partnerships.",
       image: "/images/signature-962359_1280.jpg",
@@ -27,7 +42,7 @@ export const home = {
     },
     {
       anchor: "sous-traitance",
-      title: "SUBCONTRACTING",
+      title: "Subcontracting",
       description:
         "Subcontracting in the mining sector, and partnerships for removing waste rock from identified sites.",
       image: "/images/mining-equipments-440743_1280.jpg",
@@ -35,7 +50,10 @@ export const home = {
     },
   ],
   officeAlt: "Modern, professional office space",
-  cta: "LET'S START THE CONVERSATION",
+  ctaEyebrow: "Contact",
+  cta: "Let's start the conversation",
+  ctaText: "A mining project, or a need for consulting or digital transformation in the DRC? Let's talk.",
+  ctaButton: "Contact us",
 };
 
 export const about = {
@@ -44,28 +62,28 @@ export const about = {
     description:
       "About Tek Communication, your strategic partner in the Democratic Republic of the Congo.",
   },
-  pageTitle: "ABOUT US",
+  pageTitle: "About us",
   tagline: "Your strategic bridge to success",
   logoAlt: "Tek Communication logo",
   identity: {
-    title: "Who We Are",
+    title: "Who we are",
     paragraphs: [
       "TEK COMMUNICATION SARL is a company registered in the Democratic Republic of the Congo. Founded in the spirit of Congolese entrepreneurship, our company embodies the President's vision of fostering a new generation of businesswomen and businessmen serving the national economy.",
       "Based in Lubumbashi, Haut-Katanga, we operate mainly in the Greater Katanga region for our mining-related activities. We also provide our services nationwide in other sectors such as education, new telecommunications technologies and energy. Our international presence is strengthened by a sister company of the same name in London, registered under UK law, which supports our strategic partnerships and global expansion.",
     ],
   },
   subcontracting: {
-    title: "Strategic Subcontracting",
+    title: "Strategic subcontracting",
     text: "As a key bridge between international suppliers and major mining companies, TEK COMMUNICATION facilitates complex transactions and optimises supply chains. Our range of services, as broad as the ever-changing needs of the mining sector, makes us the ideal partner for any company, local or international, looking to operate effectively in the Democratic Republic of the Congo.",
     alt: "Strategic partnership in the mining sector",
   },
   expertise: {
-    title: "Local Expertise",
+    title: "Local expertise",
     text: "Our main strength lies in our deep understanding and command of the Congolese business environment. This local expertise is essential to successfully navigate a complex and demanding market. We offer our partners not only high-quality services, but also assurance and stability, thanks to our in-depth knowledge of the ground and our established network.",
     alt: "Local expertise and understanding of the Congolese market",
   },
-  banner: "READY TO WORK WITH US?",
-  bannerButton: "CONTACT US",
+  banner: "Ready to work with us?",
+  bannerButton: "Contact us",
 };
 
 export const services = {
@@ -74,14 +92,14 @@ export const services = {
     description:
       "Discover Tek Communication's services: digitalisation, mining solutions, subcontracting and cybersecurity.",
   },
-  pageTitle: "OUR SERVICES",
+  pageTitle: "Our services",
   tagline: "Solutions tailored to your needs",
   intro:
     "At TEK COMMUNICATION, we go beyond mining subcontracting to offer a full range of solutions tailored to your needs. Our mission is to improve the efficiency and strengthen the security of your operations, whatever the size of your business.",
   sections: [
     {
       id: "conseil",
-      title: "CONSULTING",
+      title: "Consulting",
       image: "/images/analysis-1841158_1280.jpg",
       alt: "Consulting and strategic support services",
       description:
@@ -94,7 +112,7 @@ export const services = {
     },
     {
       id: "sous-traitance",
-      title: "SUBCONTRACTING",
+      title: "Subcontracting",
       image: "/images/sous-traitance.jpg",
       alt: "Subcontracting services in the mining sector",
       description:
@@ -109,7 +127,7 @@ export const services = {
     },
     {
       id: "numerisation",
-      title: "DIGITAL TRANSFORMATION",
+      title: "Digital transformation",
       image: "/images/matrix-2953869_1280.jpg",
       alt: "Digital solutions and technology",
       description:
@@ -123,7 +141,7 @@ export const services = {
     },
     {
       id: "cybersecurite",
-      title: "CYBERSECURITY AND ACCESS CONTROL",
+      title: "Cybersecurity and access control",
       image: "/images/albert-stoynov-dyUp7WPu5q4-unsplash.jpg",
       alt: "Cybersecurity and access control",
       description:
@@ -135,8 +153,8 @@ export const services = {
       reverse: false,
     },
   ],
-  banner: "LET'S DISCUSS YOUR PROJECT",
-  bannerButton: "REQUEST A QUOTE",
+  banner: "Let's discuss your project",
+  bannerButton: "Request a quote",
 };
 
 export const contact = {
@@ -144,9 +162,9 @@ export const contact = {
     title: "Contact: Lubumbashi, Haut-Katanga",
     description: "Contact Tek Communication. We are here to help.",
   },
-  pageTitle: "CONTACT US",
+  pageTitle: "Contact us",
   tagline: "Let's start the conversation",
-  formHeading: "SEND US A MESSAGE",
+  formHeading: "Send us a message",
   infoHeading: "Our details",
   addressTitle: "Address",
   country: "Democratic Republic of the Congo",
@@ -166,7 +184,7 @@ export const contact = {
 
 export const notFound = {
   meta: { title: "Page not found" },
-  pageTitle: "PAGE NOT FOUND",
+  pageTitle: "Page not found",
   text: "Error 404: the page you are looking for does not exist or has been moved.",
   home: "Back to home page",
   contact: "Contact us",
@@ -178,7 +196,7 @@ export const legal = {
     description:
       "Legal notice and privacy policy for the Tek Communication website.",
   },
-  pageTitle: "LEGAL NOTICE",
+  pageTitle: "Legal notice",
   // Update when this page's content changes.
   updated: "Last updated: 4 December 2026",
   body: (
@@ -280,7 +298,7 @@ export const team = {
     description:
       "Meet the founding leadership of Tek Communication SARL and its strategic partners in the DRC and abroad.",
   },
-  pageTitle: "TEAM & PARTNERS",
+  pageTitle: "Team & partners",
   tagline: "Four complementary backgrounds, one shared entrepreneurial vision",
   leadership: {
     title: "Leadership team",
@@ -295,8 +313,8 @@ export const team = {
   },
   quote: "“Lasting relationships in support of international development.”",
   photoAlt: (name) => `Portrait of ${name}`,
-  banner: "READY TO WORK WITH US?",
-  bannerButton: "CONTACT US",
+  banner: "Ready to work with us?",
+  bannerButton: "Contact us",
 };
 
 // Biographies translated from the company profile (brochure, in French).
