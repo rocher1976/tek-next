@@ -396,11 +396,11 @@ a {
 }
 
 .tek-mark-arc {
-  stroke: var(--mark-arc, #c8873a);
+  fill: var(--mark-arc, #c8873a);
 }
 
 .logo-mark {
-  width: 68px;
+  width: 62px;
   --mark-fg: var(--white);
   --mark-mid: var(--sky);
   --mark-arc: var(--copper-light);
