@@ -1,8 +1,6 @@
 import ContactForm from "@/components/ContactForm";
 import PageHero from "@/components/PageHero";
 
-const heroImage = "/images/contact-us-2993000_1280.jpg";
-
 const iconProps = {
   width: 20,
   height: 20,
@@ -62,7 +60,7 @@ export default function ContactView({ lang, t }) {
         lang={lang}
         title={t.pageTitle}
         subtitle={t.tagline}
-        image={heroImage}
+        variant="contours"
       />
 
       <section className="contact-section" aria-labelledby="contact-heading">

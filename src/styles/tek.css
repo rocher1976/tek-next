@@ -870,6 +870,19 @@ a {
   background: radial-gradient(120% 120% at 100% 0%, var(--ink-2) 0%, var(--ink) 60%);
 }
 
+/* Photo-free hero: navy with faint contour lines, a nod to the
+   topographic maps of the mining sector. */
+.page-hero.page-hero-contours {
+  background:
+    url("/images/contours.svg") center / cover no-repeat,
+    radial-gradient(70% 90% at 90% 20%, rgba(26, 95, 208, 0.35) 0%, rgba(26, 95, 208, 0) 70%),
+    var(--ink);
+}
+
+.page-hero-contours::before {
+  background: linear-gradient(90deg, rgba(8, 21, 38, 0.8) 0%, rgba(8, 21, 38, 0.1) 55%, rgba(8, 21, 38, 0) 100%);
+}
+
 .page-hero-inner {
   max-width: calc(var(--container) + var(--gutter) * 2);
 }
