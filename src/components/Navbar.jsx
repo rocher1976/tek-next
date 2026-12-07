@@ -104,7 +104,7 @@ const Navbar = ({ lang = "fr" }) => {
         <div className="header-content">
           <div className="logo">
             <Link href={path("home", lang)} aria-label={t.logoLabel}>
-              <TekMark className="logo-mark" />
+              <TekMark className="logo-mark" id="tek-header" />
               <span className="logo-text">Communication</span>
             </Link>
           </div>

@@ -20,7 +20,7 @@ export default function Footer({ lang = "fr" }) {
               className="footer-logo"
               aria-label={ui[lang].logoLabel}
             >
-              <TekMark className="footer-mark" />
+              <TekMark className="footer-mark" id="tek-footer" />
               <span>Communication</span>
             </Link>
             <p className="footer-blurb">{t.blurb}</p>

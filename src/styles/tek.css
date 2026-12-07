@@ -396,21 +396,21 @@ a {
 }
 
 .tek-mark-arc {
-  fill: var(--mark-arc, #c8873a);
+  fill: var(--mark-arc, #a3adb9);
 }
 
 .logo-mark {
   width: 62px;
   --mark-fg: var(--white);
   --mark-mid: var(--sky);
-  --mark-arc: var(--copper-light);
+  --mark-arc: url(#tek-header-silver-light);
   transition: fill 0.3s var(--ease);
 }
 
 .header.scrolled .logo-mark {
   --mark-fg: var(--brand);
   --mark-mid: #4a9eff;
-  --mark-arc: #c8873a;
+  --mark-arc: url(#tek-header-silver);
 }
 
 .logo a {
@@ -669,7 +669,7 @@ a {
   .header.menu-open .logo-mark {
     --mark-fg: var(--white);
     --mark-mid: var(--sky);
-    --mark-arc: var(--copper-light);
+    --mark-arc: url(#tek-header-silver-light);
   }
 
   .header.menu-open .mobile-menu-toggle span {
@@ -1613,7 +1613,7 @@ a {
   width: 76px;
   --mark-fg: var(--white);
   --mark-mid: var(--sky);
-  --mark-arc: var(--copper-light);
+  --mark-arc: url(#tek-footer-silver-light);
 }
 
 .footer-logo span::before {
