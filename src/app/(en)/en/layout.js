@@ -24,7 +24,11 @@ export const metadata = {
     card: "summary_large_image",
   },
   icons: {
-    icon: "/tek-favicon.ico",
+    icon: [
+      { url: "/tek-favicon.ico", sizes: "any" },
+      { url: "/images/tek-icon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/apple-touch-icon.png",
   },
 };
 

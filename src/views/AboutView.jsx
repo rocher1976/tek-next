@@ -19,7 +19,7 @@ export default function AboutView({ lang, t }) {
         <div className="container">
           <div className="service-detail">
             <figure className="service-detail-image service-detail-logo">
-              <img src="/images/logo2.png" alt={t.logoAlt} loading="lazy" />
+              <img src="/images/tek-logo.svg" alt={t.logoAlt} loading="lazy" />
             </figure>
             <div className="service-detail-content">
               <h2 id="identity-heading" className="service-detail-title">

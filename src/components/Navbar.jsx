@@ -1,9 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { usePathname } from "next/navigation";
+import TekMark from "@/components/TekMark";
 import { ui } from "@/i18n/ui";
 import { counterpartPath, path } from "@/i18n/routes";
 
@@ -104,15 +104,8 @@ const Navbar = ({ lang = "fr" }) => {
         <div className="header-content">
           <div className="logo">
             <Link href={path("home", lang)} aria-label={t.logoLabel}>
-              <Image
-                src="/images/logo2.png"
-                alt={t.logoAlt}
-                width={44}
-                height={44}
-                className="logo-img"
-                priority
-              />
-              <span className="logo-text">Tek Communication</span>
+              <TekMark className="logo-mark" />
+              <span className="logo-text">Communication</span>
             </Link>
           </div>
 

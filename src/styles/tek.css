@@ -383,15 +383,49 @@ a {
   border-radius: 999px;
 }
 
-.logo-img {
+/* Refreshed TEK mark: white over the photo, brand blue once the header
+   turns white on scroll. */
+.tek-mark {
   display: block;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  object-fit: contain;
-  background: var(--white);
-  padding: 3px;
-  box-shadow: 0 0 0 1px rgba(11, 31, 51, 0.08);
+  height: auto;
+  fill: var(--mark-fg, var(--brand));
+}
+
+.tek-mark-mid {
+  fill: var(--mark-mid, #4a9eff);
+}
+
+.tek-mark-arc {
+  stroke: var(--mark-arc, #c8873a);
+}
+
+.logo-mark {
+  width: 68px;
+  --mark-fg: var(--white);
+  --mark-mid: var(--sky);
+  --mark-arc: var(--copper-light);
+  transition: fill 0.3s var(--ease);
+}
+
+.header.scrolled .logo-mark {
+  --mark-fg: var(--brand);
+  --mark-mid: #4a9eff;
+  --mark-arc: #c8873a;
+}
+
+.logo a {
+  gap: 14px;
+}
+
+.logo-text::before {
+  content: "";
+  display: inline-block;
+  width: 1px;
+  height: 22px;
+  margin-right: 14px;
+  vertical-align: -5px;
+  background: currentColor;
+  opacity: 0.3;
 }
 
 .logo-text {
@@ -630,6 +664,12 @@ a {
 
   .header.menu-open .logo-text {
     color: var(--white);
+  }
+
+  .header.menu-open .logo-mark {
+    --mark-fg: var(--white);
+    --mark-mid: var(--sky);
+    --mark-arc: var(--copper-light);
   }
 
   .header.menu-open .mobile-menu-toggle span {
@@ -1196,7 +1236,7 @@ a {
 }
 
 .service-detail-logo img {
-  width: 70%;
+  width: 62%;
   aspect-ratio: auto;
   object-fit: contain;
   box-shadow: none;
@@ -1562,20 +1602,29 @@ a {
 .footer-logo {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   color: var(--white);
   font-size: 1.125rem;
   font-weight: 700;
   text-decoration: none;
 }
 
-.footer-logo-img {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  background: var(--white);
-  padding: 3px;
-  object-fit: contain;
+.footer-mark {
+  width: 76px;
+  --mark-fg: var(--white);
+  --mark-mid: var(--sky);
+  --mark-arc: var(--copper-light);
+}
+
+.footer-logo span::before {
+  content: "";
+  display: inline-block;
+  width: 1px;
+  height: 22px;
+  margin-right: 14px;
+  vertical-align: -5px;
+  background: currentColor;
+  opacity: 0.3;
 }
 
 .footer-blurb {

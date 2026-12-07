@@ -1,4 +1,4 @@
-import Image from "next/image";
+import TekMark from "@/components/TekMark";
 import Link from "next/link";
 import { ui } from "@/i18n/ui";
 import { path } from "@/i18n/routes";
@@ -15,15 +15,13 @@ export default function Footer({ lang = "fr" }) {
       <div className="container">
         <div className="footer-grid">
           <div className="footer-brand">
-            <Link href={path("home", lang)} className="footer-logo">
-              <Image
-                src="/images/logo2.png"
-                alt=""
-                width={44}
-                height={44}
-                className="footer-logo-img"
-              />
-              <span>Tek Communication</span>
+            <Link
+              href={path("home", lang)}
+              className="footer-logo"
+              aria-label={ui[lang].logoLabel}
+            >
+              <TekMark className="footer-mark" />
+              <span>Communication</span>
             </Link>
             <p className="footer-blurb">{t.blurb}</p>
           </div>
