@@ -2752,6 +2752,10 @@ a {
   justify-content: flex-end;
 }
 
+.page-hero-story .page-hero-inner {
+  width: 100%;
+}
+
 .page-hero-story .page-title {
   font-size: var(--fs-display);
   line-height: 1.04;

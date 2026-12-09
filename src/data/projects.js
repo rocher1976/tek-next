@@ -36,7 +36,7 @@ export const projects = [
     credits: [
       { name: "ROMAN ODINTSOV", url: "https://www.pexels.com/photo/young-boys-using-laptop-in-the-classroom-11025019/" },
       { name: "Yan Krukau", url: "https://www.pexels.com/photo/a-person-in-a-blazer-pointing-at-a-map-of-the-world-8617950/" },
-      { name: "Gpop NL", url: "https://www.pexels.com/photo/a-boy-wearing-a-traditional-gown-and-cap-sitting-outside-and-using-a-smartphone-17581118/" },
+      { name: "Mukhtar Shuaib Mukhtar", url: "https://www.pexels.com/photo/close-up-shot-of-a-boy-with-woven-hat-holding-a-smartphone-6376209/" },
       { name: "Constantin Amani", url: "https://www.pexels.com/photo/african-classroom-with-engaged-students-39523813/" },
       { name: "Umar Aliyu", url: "https://www.pexels.com/photo/educational-globe-geography-class-in-nigeria-40538777/" },
       { name: "Tosin Olowoleni", url: "https://www.pexels.com/photo/african-school-students-engaged-in-classroom-activity-34211750/" },
@@ -91,7 +91,7 @@ export const projects = [
           type: "features",
           eyebrow: "Accessibilité",
           title: "Une technologie pensée pour les réalités africaines",
-          image: { src: pexels(17581118), alt: "Un jeune garçon utilise un smartphone en plein air" },
+          image: { src: pexels(6376209), alt: "Un jeune garçon avec un smartphone" },
           paragraphs: [
             "Innover ne consiste pas toujours à rendre la technologie plus sophistiquée. C’est aussi savoir la rendre accessible là où son utilisation semblait jusque-là difficile.",
             "Dès sa conception, Atlas de l’Afrique a été développé en tenant compte de la diversité des réalités technologiques et des infrastructures de connectivité sur le continent africain.",
@@ -210,7 +210,7 @@ export const projects = [
           type: "features",
           eyebrow: "Accessibility",
           title: "Technology designed for African realities",
-          image: { src: pexels(17581118), alt: "A young boy using a smartphone outdoors" },
+          image: { src: pexels(6376209), alt: "A young boy with a smartphone" },
           paragraphs: [
             "Innovation does not always mean making technology more sophisticated. It also means making it accessible where using it once seemed difficult.",
             "From the outset, Atlas of Africa was developed with the diversity of technological realities and connectivity infrastructure across the African continent in mind.",
