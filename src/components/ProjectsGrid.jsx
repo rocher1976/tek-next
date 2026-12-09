@@ -8,8 +8,8 @@ import { projectsPage as en } from "@/i18n/pages/en";
 import { ArrowIcon } from "@/components/CtaBanner";
 
 const texts = { fr, en };
-const STATUSES = ["completed", "in-progress", "upcoming"];
-const SECTORS = ["mining", "energy", "technology"];
+const STATUSES = ["live", "completed", "in-progress", "upcoming"];
+const SECTORS = ["education", "mining", "energy", "technology"];
 
 export function StatusBadge({ status, label, className = "" }) {
   return (

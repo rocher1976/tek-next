@@ -1,75 +1,287 @@
 // All project content, in both languages, lives in this one file.
-// PREVIEW: every project below is FICTIONAL sample data used to show the
-// layout. Replace with real projects (and real photos) before going live.
+// PREVIEW: apart from Atlas de l'Afrique (real), every project below is
+// FICTIONAL sample data used to show the layout. Replace with real projects (and real photos) before going live.
 //
 // To add a project, copy one entry and change it:
 //   slug      the address: /projets/<slug> and /en/projects/<slug>
-//   status    "completed" | "in-progress" | "upcoming"
-//   sector    "mining" | "energy" | "technology"
+//   status    "live" | "completed" | "in-progress" | "upcoming"
+//   sector    "education" | "mining" | "energy" | "technology"
 //   start/end "YYYY-MM" (leave end empty while the project is running)
 //   cover     main photo, used on the card and as the page's hero
 //   gallery   extra photos shown on the project page
 //   results   either { type: "metrics", items } or { type: "progress", percent, milestones }
 
 const img = (name) => `/images/${name}`;
+// Free Pexels photo, resized by Pexels' own image service.
+const pexels = (id, w = 1600) =>
+  `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w}`;
 
 export const projects = [
   {
-    slug: "numerisation-archives-geologiques",
-    status: "completed",
-    sector: "technology",
-    start: "2025-03",
-    end: "2025-09",
-    cover: img("library-7408106_1280.jpg"),
+    // REAL CONTENT (text supplied by TEK). Photos are free Pexels images,
+    // loaded from Pexels for the preview; download them into
+    // /public/images before going live.
+    slug: "atlas-de-l-afrique",
+    status: "live",
+    sector: "education",
+    cover: pexels(11025019),
+    platformUrl: "", // TODO: address of the Atlas de l'Afrique platform
     gallery: [
-      { src: img("library-7408106_1280.jpg"), alt: { fr: "Salle d'archives avant numérisation", en: "Archive room before digitisation" } },
-      { src: img("matrix-2953869_1280.jpg"), alt: { fr: "Base documentaire en ligne", en: "Online document database" } },
-      { src: img("analysis-1841158_1280.jpg"), alt: { fr: "Tableau de bord de suivi des dossiers", en: "File tracking dashboard" } },
-      { src: img("boardroom-table-5585970_1280.jpg"), alt: { fr: "Formation des équipes du client", en: "Training the client's teams" } },
+      { src: pexels(40538777), alt: { fr: "Un globe tenu pendant un cours de géographie", en: "A globe held up during a geography lesson" } },
+      { src: pexels(34211750), alt: { fr: "Élèves travaillant ensemble en classe", en: "Pupils working together in class" } },
+      { src: pexels(28646079), alt: { fr: "Une élève concentrée sur son exercice", en: "A pupil focused on her exercise" } },
+      { src: pexels(18449719), alt: { fr: "Écoliers souriants dans la cour", en: "Smiling schoolchildren in the playground" } },
+      { src: pexels(9090818), alt: { fr: "Trois élèves étudiant leur leçon", en: "Three pupils studying their lesson" } },
     ],
-    results: {
-      type: "metrics",
-      items: [
-        { value: "48 000", label: { fr: "pages numérisées et indexées", en: "pages scanned and indexed" } },
-        { value: "< 5 s", label: { fr: "pour retrouver un rapport, contre plusieurs jours", en: "to find a report, down from several days" } },
-        { value: "100 %", label: { fr: "des archives sauvegardées hors site", en: "of archives backed up off-site" } },
-      ],
-    },
+    credits: [
+      { name: "ROMAN ODINTSOV", url: "https://www.pexels.com/photo/young-boys-using-laptop-in-the-classroom-11025019/" },
+      { name: "Yan Krukau", url: "https://www.pexels.com/photo/a-person-in-a-blazer-pointing-at-a-map-of-the-world-8617950/" },
+      { name: "Gpop NL", url: "https://www.pexels.com/photo/a-boy-wearing-a-traditional-gown-and-cap-sitting-outside-and-using-a-smartphone-17581118/" },
+      { name: "Constantin Amani", url: "https://www.pexels.com/photo/african-classroom-with-engaged-students-39523813/" },
+      { name: "Umar Aliyu", url: "https://www.pexels.com/photo/educational-globe-geography-class-in-nigeria-40538777/" },
+      { name: "Tosin Olowoleni", url: "https://www.pexels.com/photo/african-school-students-engaged-in-classroom-activity-34211750/" },
+      { name: "Şeyhmus Kino", url: "https://www.pexels.com/photo/engaged-student-writing-in-classroom-setting-28646079/" },
+      { name: "Oladipupo Ajisegiri", url: "https://www.pexels.com/photo/schoolgirls-and-schoolboys-playing-together-18449719/" },
+      { name: "Lagos Food Bank Initiative", url: "https://www.pexels.com/photo/three-students-studying-their-lesson-9090818/" },
+    ],
+    results: null,
     fr: {
-      name: "Numérisation des archives géologiques",
-      client: "Nkulu Mining SARL",
-      location: "Kolwezi, Lualaba",
-      services: ["Numérisation", "Développement web"],
+      name: "Atlas de l’Afrique",
+      tagline: "Mettre le savoir à la portée de chaque enfant.",
+      pillars: ["Éducation", "Inclusion numérique", "Innovation responsable"],
+      client: "Initiative TEK Communication",
+      location: "Afrique · en ligne",
+      services: ["Plateforme éducative", "Développement web"],
       summary:
-        "Quarante ans de rapports de forage et de cartes papier numérisés, indexés et consultables en quelques secondes par les géologues du site.",
-      context:
-        "Les rapports de forage, cartes et études de faisabilité du client étaient conservés sur papier dans une salle d'archives à Kolwezi. Chaque recherche prenait plusieurs jours et certains documents se dégradaient.",
-      goal:
-        "Rendre l'ensemble des archives consultables en ligne, en toute sécurité, par les équipes techniques à Kolwezi et au siège de Lubumbashi.",
-      work: [
-        "Inventaire et tri de plus de 1 200 classeurs avec les géologues du client",
-        "Numérisation haute résolution et reconnaissance de texte (OCR) sur site",
-        "Application web de recherche par permis, zone et date",
-        "Droits d'accès par profil et sauvegarde chiffrée hors site",
+        "Une plateforme éducative interactive pour démocratiser l’accès aux connaissances géographiques et éveiller la curiosité des jeunes générations africaines.",
+      facts: [
+        { label: "Porteur", value: "Initiative TEK Communication" },
+        { label: "Public", value: "Établissements, enseignants et élèves" },
+        { label: "Langues", value: "Français · Anglais" },
+        { label: "Accès", value: "Ordinateur, tablette et smartphone" },
       ],
+      intro:
+        "Une plateforme éducative interactive développée par TEK Communication pour démocratiser l’accès aux connaissances géographiques, éveiller la curiosité et accompagner le développement des jeunes générations africaines.",
+      story: [
+        {
+          type: "conviction",
+          eyebrow: "Notre conviction",
+          title: "L’éducation : une conviction qui guide nos actions",
+          paragraphs: [
+            "Chez TEK Communication, nous considérons l’éducation comme l’un des fondements essentiels du développement humain. L’accès au savoir favorise l’autonomie des individus, renforce les communautés et contribue au progrès durable des sociétés.",
+            "Notre responsabilité en tant qu’entreprise ne se limite pas à nos activités commerciales. Nous sommes convaincus que notre expertise, nos ressources et notre capacité d’innovation peuvent également contribuer à apporter des réponses concrètes aux défis de notre continent.",
+            "C’est de cette conviction qu’est né Atlas de l’Afrique, autour d’un principe fondamental :",
+          ],
+          quote:
+            "L’accès au savoir ne devrait dépendre ni de l’appareil dont dispose un enfant, ni de la qualité de sa connexion Internet, ni de son lieu de résidence.",
+        },
+        {
+          type: "split",
+          eyebrow: "La plateforme",
+          title: "Découvrir l’Afrique pour mieux la connaître",
+          image: { src: pexels(8617950), alt: "Une enseignante montre l’Afrique sur une carte du monde" },
+          paragraphs: [
+            "Atlas de l’Afrique est une application web éducative bilingue conçue pour rendre l’apprentissage des notions fondamentales de la géographie africaine accessible, interactif et stimulant.",
+            "À travers des cartes numériques, des quiz interactifs et des activités pédagogiques, les enfants sont invités à explorer leur continent, à enrichir leurs connaissances géographiques et à consolider leurs acquis à leur propre rythme.",
+            "Disponible en français et en anglais, la plateforme encourage la curiosité, l’autonomie dans l’apprentissage et une meilleure connaissance de l’Afrique.",
+          ],
+          chips: ["Cartes numériques", "Quiz interactifs", "Activités pédagogiques", "FR · EN"],
+        },
+        {
+          type: "features",
+          eyebrow: "Accessibilité",
+          title: "Une technologie pensée pour les réalités africaines",
+          image: { src: pexels(17581118), alt: "Un jeune garçon utilise un smartphone en plein air" },
+          paragraphs: [
+            "Innover ne consiste pas toujours à rendre la technologie plus sophistiquée. C’est aussi savoir la rendre accessible là où son utilisation semblait jusque-là difficile.",
+            "Dès sa conception, Atlas de l’Afrique a été développé en tenant compte de la diversité des réalités technologiques et des infrastructures de connectivité sur le continent africain.",
+          ],
+          lead: "La plateforme associe :",
+          items: [
+            { icon: "devices", text: "Une compatibilité avec une large gamme d’appareils, des ordinateurs et tablettes les plus performants aux smartphones d’entrée de gamme." },
+            { icon: "signal", text: "Un fonctionnement optimisé pour les connexions Internet à faible débit." },
+            { icon: "data", text: "Une consommation réduite de données mobiles." },
+            { icon: "interface", text: "Une interface légère, intuitive et facile à prendre en main." },
+            { icon: "content", text: "Des contenus pédagogiques accessibles et interactifs." },
+          ],
+          outro:
+            "En plaçant l’accessibilité au cœur de ses choix technologiques, Atlas de l’Afrique entend élargir les possibilités d’apprentissage numérique au-delà des grands centres urbains, notamment dans les communautés où l’accès aux ressources éducatives demeure limité.",
+        },
+        {
+          type: "roles",
+          eyebrow: "Pour les écoles",
+          title: "Un partenaire numérique au service des établissements scolaires",
+          image: { src: pexels(39523813), alt: "Une salle de classe attentive" },
+          paragraphs: [
+            "La technologie prend tout son sens dans l’éducation lorsqu’elle vient renforcer le travail de celles et ceux qui enseignent.",
+            "Atlas de l’Afrique a été conçu comme un outil pédagogique complémentaire, permettant aux établissements scolaires d’intégrer le numérique dans leurs pratiques éducatives tout en préservant le rôle essentiel de l’enseignant.",
+          ],
+          lead: "La plateforme propose un environnement structuré autour de trois catégories d’utilisateurs.",
+          items: [
+            { icon: "school", title: "Les responsables d’établissements", text: "Des outils d’administration dédiés permettent aux établissements de gérer leurs équipes pédagogiques et de superviser l’utilisation de la plateforme au sein de leur institution." },
+            { icon: "teacher", title: "Les enseignants", text: "Grâce à des tableaux de bord dédiés, les enseignants peuvent créer et gérer leurs classes, organiser leurs groupes d’élèves, leur attribuer des activités et des évaluations, et suivre leur progression." },
+            { icon: "pupil", title: "Les élèves", text: "Les enfants disposent d’un environnement d’apprentissage interactif dans lequel ils peuvent explorer les contenus géographiques, réaliser les activités proposées par leurs enseignants et consolider leurs connaissances de manière autonome." },
+          ],
+          outro:
+            "L’ensemble de ces fonctionnalités contribue à créer un environnement pédagogique cohérent, au service de l’enseignement en classe comme de l’apprentissage individuel.",
+        },
+        {
+          type: "privacy",
+          eyebrow: "Protection des données",
+          title: "Protéger les enfants à l’ère du numérique",
+          paragraphs: [
+            "Rendre la technologie accessible, c’est aussi veiller à ce que son utilisation soit responsable.",
+            "Chez TEK Communication, nous sommes conscients de la responsabilité particulière qui accompagne le développement de solutions numériques destinées aux enfants.",
+            "La protection de la vie privée a ainsi été intégrée dès la conception d’Atlas de l’Afrique. Notre objectif est de proposer une expérience d’apprentissage enrichissante sans exposer inutilement les informations personnelles des enfants.",
+          ],
+          items: [
+            { icon: "minimal", text: "Collecte minimale de données" },
+            { icon: "mask", text: "Pseudonymes pour les élèves" },
+            { icon: "lock", text: "Droits d’accès différenciés selon les responsabilités de chacun" },
+          ],
+          quote:
+            "Nous sommes convaincus que le droit à l’éducation et le respect de la vie privée doivent aller de pair.",
+        },
+        { type: "gallery" },
+        {
+          type: "commitment",
+          eyebrow: "Notre engagement",
+          title: "Notre engagement pour un avenir numérique inclusif",
+          paragraphs: [
+            "Atlas de l’Afrique traduit concrètement l’engagement de TEK Communication en faveur de l’éducation, de l’inclusion numérique et du développement humain durable.",
+            "À travers cette initiative, nous souhaitons contribuer à la réduction de la fracture numérique et faire en sorte que les avancées technologiques profitent non seulement à ceux qui y ont déjà accès, mais également à ceux qui risquent d’en rester en marge.",
+            "À nos yeux, la valeur d’une innovation ne se mesure pas uniquement à ses performances technologiques, mais aussi aux possibilités de progrès qu’elle offre à chacun.",
+          ],
+          closing:
+            "Parce que l’Afrique de demain se construit aussi à travers ce que ses enfants ont la possibilité d’apprendre aujourd’hui.",
+        },
+      ],
+      cta: {
+        title: "Découvrez Atlas de l’Afrique",
+        text: "Un continent à explorer. Des connaissances à acquérir. Des horizons à élargir.",
+        button: "Accéder à la plateforme",
+        note: "Une initiative éducative développée par TEK Communication.",
+        image: pexels(39523812),
+      },
     },
     en: {
-      name: "Digitising geological archives",
-      client: "Nkulu Mining SARL",
-      location: "Kolwezi, Lualaba",
-      services: ["Digitalisation", "Web development"],
+      name: "Atlas of Africa",
+      tagline: "Putting knowledge within every child’s reach.",
+      pillars: ["Education", "Digital inclusion", "Responsible innovation"],
+      client: "A TEK Communication initiative",
+      location: "Africa · online",
+      services: ["Educational platform", "Web development"],
       summary:
-        "Forty years of paper drilling reports and maps scanned, indexed and searchable in seconds by the site's geologists.",
-      context:
-        "The client's drilling reports, maps and feasibility studies were kept on paper in an archive room in Kolwezi. Every search took several days and some documents were deteriorating.",
-      goal:
-        "Make the whole archive securely searchable online by technical teams in Kolwezi and at the Lubumbashi head office.",
-      work: [
-        "Inventory and sorting of over 1,200 binders with the client's geologists",
-        "High-resolution scanning and text recognition (OCR) on site",
-        "Web application to search by permit, area and date",
-        "Role-based access and encrypted off-site backup",
+        "An interactive learning platform that opens up geographical knowledge to all and sparks curiosity in Africa’s young generations.",
+      facts: [
+        { label: "Led by", value: "A TEK Communication initiative" },
+        { label: "For", value: "Schools, teachers and pupils" },
+        { label: "Languages", value: "French · English" },
+        { label: "Access", value: "Computer, tablet and smartphone" },
       ],
+      intro:
+        "An interactive learning platform developed by TEK Communication to open up access to geographical knowledge, spark curiosity and support the development of Africa’s young generations.",
+      story: [
+        {
+          type: "conviction",
+          eyebrow: "Our conviction",
+          title: "Education: a conviction that guides what we do",
+          paragraphs: [
+            "At TEK Communication, we see education as one of the essential foundations of human development. Access to knowledge builds individual independence, strengthens communities and contributes to the lasting progress of societies.",
+            "Our responsibility as a company is not limited to our commercial activities. We believe that our expertise, our resources and our capacity for innovation can also help bring practical answers to the challenges facing our continent.",
+            "Atlas of Africa was born from this conviction, around one fundamental principle:",
+          ],
+          quote:
+            "Access to knowledge should depend neither on the device a child has, nor on the quality of their Internet connection, nor on where they live.",
+        },
+        {
+          type: "split",
+          eyebrow: "The platform",
+          title: "Discovering Africa to know it better",
+          image: { src: pexels(8617950), alt: "A teacher points to Africa on a world map" },
+          paragraphs: [
+            "Atlas of Africa is a bilingual educational web application designed to make learning the fundamentals of African geography accessible, interactive and engaging.",
+            "Through digital maps, interactive quizzes and learning activities, children are invited to explore their continent, broaden their geographical knowledge and consolidate what they have learned at their own pace.",
+            "Available in French and English, the platform encourages curiosity, independent learning and a better knowledge of Africa.",
+          ],
+          chips: ["Digital maps", "Interactive quizzes", "Learning activities", "FR · EN"],
+        },
+        {
+          type: "features",
+          eyebrow: "Accessibility",
+          title: "Technology designed for African realities",
+          image: { src: pexels(17581118), alt: "A young boy using a smartphone outdoors" },
+          paragraphs: [
+            "Innovation does not always mean making technology more sophisticated. It also means making it accessible where using it once seemed difficult.",
+            "From the outset, Atlas of Africa was developed with the diversity of technological realities and connectivity infrastructure across the African continent in mind.",
+          ],
+          lead: "The platform combines:",
+          items: [
+            { icon: "devices", text: "Compatibility with a wide range of devices, from high-end computers and tablets to entry-level smartphones." },
+            { icon: "signal", text: "Performance optimised for low-bandwidth Internet connections." },
+            { icon: "data", text: "Reduced mobile data usage." },
+            { icon: "interface", text: "A light, intuitive interface that is easy to pick up." },
+            { icon: "content", text: "Accessible, interactive learning content." },
+          ],
+          outro:
+            "By putting accessibility at the heart of its technology choices, Atlas of Africa aims to extend digital learning beyond the major cities, particularly to communities where access to educational resources remains limited.",
+        },
+        {
+          type: "roles",
+          eyebrow: "For schools",
+          title: "A digital partner for schools",
+          image: { src: pexels(39523813), alt: "An attentive classroom" },
+          paragraphs: [
+            "Technology truly comes into its own in education when it strengthens the work of those who teach.",
+            "Atlas of Africa was designed as a complementary teaching tool, helping schools bring digital tools into their teaching while preserving the essential role of the teacher.",
+          ],
+          lead: "The platform offers an environment built around three types of user.",
+          items: [
+            { icon: "school", title: "School leaders", text: "Dedicated administration tools let schools manage their teaching staff and oversee how the platform is used across their institution." },
+            { icon: "teacher", title: "Teachers", text: "With dedicated dashboards, teachers can create and manage their classes, organise pupil groups, assign activities and assessments, and track progress." },
+            { icon: "pupil", title: "Pupils", text: "Children have an interactive learning environment where they can explore geographical content, complete the activities their teachers set and consolidate their knowledge independently." },
+          ],
+          outro:
+            "Together, these features create a coherent learning environment that serves both classroom teaching and individual learning.",
+        },
+        {
+          type: "privacy",
+          eyebrow: "Data protection",
+          title: "Protecting children in the digital age",
+          paragraphs: [
+            "Making technology accessible also means making sure it is used responsibly.",
+            "At TEK Communication, we are aware of the particular responsibility that comes with developing digital solutions for children.",
+            "Privacy protection was therefore built into Atlas of Africa from the start. Our goal is to offer an enriching learning experience without needlessly exposing children’s personal information.",
+          ],
+          items: [
+            { icon: "minimal", text: "Minimal data collection" },
+            { icon: "mask", text: "Pseudonyms for pupils" },
+            { icon: "lock", text: "Access rights tailored to each user’s responsibilities" },
+          ],
+          quote:
+            "We believe that the right to education and respect for privacy must go hand in hand.",
+        },
+        { type: "gallery" },
+        {
+          type: "commitment",
+          eyebrow: "Our commitment",
+          title: "Our commitment to an inclusive digital future",
+          paragraphs: [
+            "Atlas of Africa is a concrete expression of TEK Communication’s commitment to education, digital inclusion and sustainable human development.",
+            "Through this initiative, we want to help narrow the digital divide and ensure that technological progress benefits not only those who already have access to it, but also those at risk of being left behind.",
+            "In our view, the value of an innovation is measured not only by its technical performance, but also by the opportunities for progress it offers everyone.",
+          ],
+          closing:
+            "Because the Africa of tomorrow is also built on what its children have the chance to learn today.",
+        },
+      ],
+      cta: {
+        title: "Discover Atlas of Africa",
+        text: "A continent to explore. Knowledge to gain. Horizons to broaden.",
+        button: "Go to the platform",
+        note: "An educational initiative developed by TEK Communication.",
+        image: pexels(39523812),
+      },
     },
   },
   {

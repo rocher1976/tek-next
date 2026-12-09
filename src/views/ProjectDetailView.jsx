@@ -2,12 +2,14 @@ import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import CtaBanner, { ArrowIcon } from "@/components/CtaBanner";
 import ProjectGallery from "@/components/ProjectGallery";
+import ProjectStory, { StoryCta } from "@/components/ProjectStory";
 import { StatusBadge } from "@/components/ProjectsGrid";
 import { PreviewNote } from "@/views/ProjectsView";
 import { neighbours } from "@/data/projects";
 import { path, projectPath } from "@/i18n/routes";
 
 function dateRange(project, t) {
+  if (!project.start) return null;
   const start = t.monthYear(project.start);
   if (project.status === "upcoming") return `${t.facts.from} ${start}`;
   if (!project.end) return `${start} – ${t.facts.ongoing}`;
@@ -68,90 +70,117 @@ function Results({ results, lang, t }) {
 export default function ProjectDetailView({ lang, t, project }) {
   const c = project[lang];
   const { prev, next } = neighbours(project.slug);
+  const dates = dateRange(project, t);
+  const facts = c.facts || [
+    { label: t.facts.client, value: c.client },
+    { label: t.facts.location, value: c.location },
+    ...(dates ? [{ label: t.facts.dates, value: dates }] : []),
+    { label: t.facts.services, value: c.services.join(" · ") },
+  ];
 
   return (
     <main id="main-content">
       <PageHero
         lang={lang}
         title={c.name}
-        subtitle={c.summary}
+        subtitle={c.tagline || c.summary}
         image={project.cover}
         variant="project"
         trail={[{ href: path("projects", lang), label: t.pageTitle }]}
       >
         <div className="project-hero-tags">
           <StatusBadge status={project.status} label={t.status[project.status]} />
-          <span className="project-hero-sector">{t.sector[project.sector]}</span>
+          <span className="project-hero-sector">
+            {c.pillars ? c.pillars.join(" · ") : t.sector[project.sector]}
+          </span>
         </div>
       </PageHero>
 
       <section className="project-facts-band" aria-label={t.facts.title}>
         <div className="container">
           <dl className="project-facts">
-            <div>
-              <dt>{t.facts.client}</dt>
-              <dd>{c.client}</dd>
-            </div>
-            <div>
-              <dt>{t.facts.location}</dt>
-              <dd>{c.location}</dd>
-            </div>
-            <div>
-              <dt>{t.facts.dates}</dt>
-              <dd>{dateRange(project, t)}</dd>
-            </div>
-            <div>
-              <dt>{t.facts.services}</dt>
-              <dd>{c.services.join(" · ")}</dd>
-            </div>
+            {facts.map(({ label, value }) => (
+              <div key={label}>
+                <dt>{label}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
           </dl>
         </div>
       </section>
 
-      <section className="section project-overview" aria-labelledby="overview-title">
-        <div className="container">
-          <PreviewNote text={t.previewNote} />
-          <div className="project-overview-grid">
-            <div>
-              <p className="eyebrow">{t.overview.title}</p>
-              <h2 className="section-title" id="overview-title">
-                {c.name}
+      {c.story ? (
+        <>
+          <section className="section story-intro">
+            <div className="container">
+              <PreviewNote text={t.previewNote} />
+              <p className="story-intro-text">{c.intro}</p>
+            </div>
+          </section>
+          <ProjectStory project={project} lang={lang} galleryTitle={t.gallery.title} />
+          <StoryCta cta={c.cta} href={project.platformUrl} />
+          {project.credits ? (
+            <p className="container story-credits">
+              {t.credits}{" "}
+              {project.credits.map((cr, i) => (
+                <span key={cr.url}>
+                  {i ? ", " : ""}
+                  <a href={cr.url} target="_blank" rel="noopener">
+                    {cr.name}
+                  </a>
+                </span>
+              ))}
+            </p>
+          ) : null}
+        </>
+      ) : (
+        <>
+          <section className="section project-overview" aria-labelledby="overview-title">
+            <div className="container">
+              <PreviewNote text={t.previewNote} />
+              <div className="project-overview-grid">
+                <div>
+                  <p className="eyebrow">{t.overview.title}</p>
+                  <h2 className="section-title" id="overview-title">
+                    {c.name}
+                  </h2>
+                </div>
+                <div className="project-overview-body">
+                  <h3>{t.overview.context}</h3>
+                  <p>{c.context}</p>
+                  <h3>{t.overview.goal}</h3>
+                  <p>{c.goal}</p>
+                  <h3>{t.overview.work}</h3>
+                  <ul className="service-detail-list">
+                    {c.work.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section className="section project-gallery-section" aria-labelledby="gallery-title">
+            <div className="container">
+              <p className="eyebrow">{t.gallery.title}</p>
+              <h2 className="section-title visually-hidden" id="gallery-title">
+                {t.gallery.title}
               </h2>
+              <ProjectGallery lang={lang} images={project.gallery} />
             </div>
-            <div className="project-overview-body">
-              <h3>{t.overview.context}</h3>
-              <p>{c.context}</p>
-              <h3>{t.overview.goal}</h3>
-              <p>{c.goal}</p>
-              <h3>{t.overview.work}</h3>
-              <ul className="service-detail-list">
-                {c.work.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
+          </section>
 
-      <section className="section project-gallery-section" aria-labelledby="gallery-title">
-        <div className="container">
-          <p className="eyebrow">{t.gallery.title}</p>
-          <h2 className="section-title visually-hidden" id="gallery-title">
-            {t.gallery.title}
-          </h2>
-          <ProjectGallery lang={lang} images={project.gallery} />
-        </div>
-      </section>
+          <Results results={project.results} lang={lang} t={t} />
 
-      <Results results={project.results} lang={lang} t={t} />
-
-      <CtaBanner
-        lang={lang}
-        title={t.banner}
-        text={t.bannerText}
-        button={t.bannerButton}
-      />
+          <CtaBanner
+            lang={lang}
+            title={t.banner}
+            text={t.bannerText}
+            button={t.bannerButton}
+          />
+        </>
+      )}
 
       <nav className="project-pager" aria-label={t.backToList}>
         <div className="container project-pager-inner">

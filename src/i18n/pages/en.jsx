@@ -400,11 +400,13 @@ export const projectsPage = {
     reset: "Reset",
   },
   status: {
+    live: "Live",
     completed: "Completed",
     "in-progress": "In progress",
     upcoming: "Upcoming",
   },
   sector: {
+    education: "Education",
     mining: "Mining",
     energy: "Energy",
     technology: "Technology",
@@ -439,6 +441,7 @@ export const projectsPage = {
     progress: "Progress",
     percent: (n) => `${n}% complete`,
   },
+  credits: "Photo credits (Pexels):",
   viewProject: "View project",
   backToList: "All projects",
   prev: "Previous project",

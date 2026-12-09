@@ -407,11 +407,13 @@ export const projectsPage = {
     reset: "Réinitialiser",
   },
   status: {
+    live: "En ligne",
     completed: "Terminé",
     "in-progress": "En cours",
     upcoming: "À venir",
   },
   sector: {
+    education: "Éducation",
     mining: "Mines",
     energy: "Énergie",
     technology: "Technologies",
@@ -446,6 +448,7 @@ export const projectsPage = {
     progress: "Avancement",
     percent: (n) => `${n} % réalisé`,
   },
+  credits: "Crédits photos (Pexels) :",
   viewProject: "Voir le projet",
   backToList: "Tous les projets",
   prev: "Projet précédent",
