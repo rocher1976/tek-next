@@ -85,7 +85,7 @@ export default function ProjectDetailView({ lang, t, project }) {
         title={c.name}
         subtitle={c.tagline || c.summary}
         image={project.cover}
-        variant="project"
+        variant={c.story ? "project page-hero-story" : "project"}
         trail={[{ href: path("projects", lang), label: t.pageTitle }]}
       >
         <div className="project-hero-tags">
@@ -113,7 +113,6 @@ export default function ProjectDetailView({ lang, t, project }) {
         <>
           <section className="section story-intro">
             <div className="container">
-              <PreviewNote text={t.previewNote} />
               <p className="story-intro-text">{c.intro}</p>
             </div>
           </section>

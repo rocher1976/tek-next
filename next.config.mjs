@@ -6,7 +6,9 @@ const contentSecurityPolicy = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com",
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob:",
+  // images.pexels.com: free photos on the Atlas de l'Afrique project page
+  // (preview only; remove once those photos are saved in /public/images).
+  "img-src 'self' data: blob: https://images.pexels.com",
   "font-src 'self'",
   "connect-src 'self' https://cloudflareinsights.com",
   "frame-ancestors 'none'",
