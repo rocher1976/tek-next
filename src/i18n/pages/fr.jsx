@@ -396,7 +396,7 @@ export const projectsPage = {
   pageTitle: "Nos projets",
   tagline:
     "Des réalisations concrètes sur le terrain, du Haut-Katanga au Lualaba.",
-  previewNote: "Aperçu : projets fictifs, à remplacer par vos vrais projets.",
+  previewNote: "Aperçu : seul Atlas de l’Afrique est un vrai projet, les autres sont fictifs.",
   filters: {
     label: "Filtrer les projets",
     status: "Statut",
