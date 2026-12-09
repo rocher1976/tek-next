@@ -385,3 +385,79 @@ export const teamPartners = [
     ],
   },
 ];
+
+// Projets (APERÇU : les projets eux-mêmes sont dans src/data/projects.js)
+export const projectsPage = {
+  meta: {
+    title: "Nos projets en RDC",
+    description:
+      "Découvrez les projets de Tek Communication : numérisation, sous-traitance minière, conseil et cybersécurité en République Démocratique du Congo.",
+  },
+  pageTitle: "Nos projets",
+  tagline:
+    "Des réalisations concrètes sur le terrain, du Haut-Katanga au Lualaba.",
+  previewNote: "Aperçu : projets fictifs, à remplacer par vos vrais projets.",
+  filters: {
+    label: "Filtrer les projets",
+    status: "Statut",
+    sector: "Secteur",
+    all: "Tous",
+    count: (n) => `${n} projet${n > 1 ? "s" : ""}`,
+    empty: "Aucun projet ne correspond à ces filtres.",
+    reset: "Réinitialiser",
+  },
+  status: {
+    completed: "Terminé",
+    "in-progress": "En cours",
+    upcoming: "À venir",
+  },
+  sector: {
+    mining: "Mines",
+    energy: "Énergie",
+    technology: "Technologies",
+  },
+  facts: {
+    title: "Fiche du projet",
+    client: "Client",
+    location: "Lieu",
+    dates: "Période",
+    services: "Services",
+    status: "Statut",
+    ongoing: "en cours",
+    from: "À partir de",
+  },
+  overview: {
+    title: "Le projet",
+    context: "Contexte",
+    goal: "Objectif",
+    work: "Ce que TEK a réalisé",
+  },
+  gallery: {
+    title: "Galerie",
+    open: (n) => `Agrandir la photo ${n}`,
+    close: "Fermer",
+    prev: "Photo précédente",
+    next: "Photo suivante",
+    fullscreen: "Plein écran",
+    counter: (i, n) => `${i} / ${n}`,
+  },
+  results: {
+    metrics: "Résultats",
+    progress: "Avancement",
+    percent: (n) => `${n} % réalisé`,
+  },
+  viewProject: "Voir le projet",
+  backToList: "Tous les projets",
+  prev: "Projet précédent",
+  next: "Projet suivant",
+  banner: "Un projet similaire en tête ?",
+  bannerText:
+    "Parlons de vos besoins. Nous vous répondons sous 48 heures.",
+  bannerButton: "Nous contacter",
+  monthYear: (ym) =>
+    new Date(`${ym}-01T00:00:00Z`).toLocaleDateString("fr-FR", {
+      month: "long",
+      year: "numeric",
+      timeZone: "UTC",
+    }),
+};

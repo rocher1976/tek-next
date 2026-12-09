@@ -379,3 +379,77 @@ export const teamPartners = [
     ],
   },
 ];
+
+// Projects (PREVIEW: the projects themselves are in src/data/projects.js)
+export const projectsPage = {
+  meta: {
+    title: "Our projects in the DRC",
+    description:
+      "Explore Tek Communication's projects: digitalisation, mining subcontracting, consulting and cybersecurity in the Democratic Republic of the Congo.",
+  },
+  pageTitle: "Our projects",
+  tagline: "Real work on the ground, from Haut-Katanga to Lualaba.",
+  previewNote: "Preview: sample projects, to be replaced with your real ones.",
+  filters: {
+    label: "Filter projects",
+    status: "Status",
+    sector: "Sector",
+    all: "All",
+    count: (n) => `${n} project${n === 1 ? "" : "s"}`,
+    empty: "No project matches these filters.",
+    reset: "Reset",
+  },
+  status: {
+    completed: "Completed",
+    "in-progress": "In progress",
+    upcoming: "Upcoming",
+  },
+  sector: {
+    mining: "Mining",
+    energy: "Energy",
+    technology: "Technology",
+  },
+  facts: {
+    title: "Project facts",
+    client: "Client",
+    location: "Location",
+    dates: "Dates",
+    services: "Services",
+    status: "Status",
+    ongoing: "ongoing",
+    from: "From",
+  },
+  overview: {
+    title: "The project",
+    context: "Context",
+    goal: "Goal",
+    work: "What TEK did",
+  },
+  gallery: {
+    title: "Gallery",
+    open: (n) => `Enlarge photo ${n}`,
+    close: "Close",
+    prev: "Previous photo",
+    next: "Next photo",
+    fullscreen: "Full screen",
+    counter: (i, n) => `${i} / ${n}`,
+  },
+  results: {
+    metrics: "Results",
+    progress: "Progress",
+    percent: (n) => `${n}% complete`,
+  },
+  viewProject: "View project",
+  backToList: "All projects",
+  prev: "Previous project",
+  next: "Next project",
+  banner: "Have a similar project in mind?",
+  bannerText: "Tell us what you need. We reply within 48 hours.",
+  bannerButton: "Contact us",
+  monthYear: (ym) =>
+    new Date(`${ym}-01T00:00:00Z`).toLocaleDateString("en-GB", {
+      month: "long",
+      year: "numeric",
+      timeZone: "UTC",
+    }),
+};

@@ -7,7 +7,7 @@ import TekMark from "@/components/TekMark";
 import { ui } from "@/i18n/ui";
 import { counterpartPath, path } from "@/i18n/routes";
 
-const navKeys = ["home", "about", "team", "services", "contact"];
+const navKeys = ["home", "about", "team", "services", "projects", "contact"];
 
 const normalizePath = (path) => {
   if (!path) return "/";
@@ -134,7 +134,9 @@ const Navbar = ({ lang = "fr" }) => {
             <ul className="nav-list">
               {navLinks.map(({ key, href, label }) => {
                 const normalizedHref = normalizePath(href);
-                const isActive = normalizedHref === currentPath;
+                const isActive =
+                  normalizedHref === currentPath ||
+                  (key === "projects" && currentPath.startsWith(`${normalizedHref}/`));
                 return (
                   <li
                     key={href}
