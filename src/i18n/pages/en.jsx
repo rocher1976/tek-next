@@ -389,7 +389,7 @@ export const projectsPage = {
   },
   pageTitle: "Our projects",
   tagline: "Real work on the ground, from Haut-Katanga to Lualaba.",
-  previewNote: "Preview: Atlas of Africa and Mabanga 2 are real projects; the others are samples.",
+  previewNote: "Preview: Atlas of Africa, Mabanga 2 and Mutembwe 2 are real projects; the others are samples.",
   filters: {
     label: "Filter projects",
     status: "Status",
@@ -403,7 +403,7 @@ export const projectsPage = {
     live: "Live",
     completed: "Completed",
     "in-progress": "In progress",
-    upcoming: "Upcoming",
+    upcoming: "Starting soon",
   },
   sector: {
     education: "Education",

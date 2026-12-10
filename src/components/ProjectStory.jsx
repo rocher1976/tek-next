@@ -114,6 +114,25 @@ function Scope({ block, id }) {
   );
 }
 
+function Roadmap({ block, id }) {
+  return (
+    <section className="section section-alt" aria-labelledby={id}>
+      <div className="container">
+        <Heading block={block} id={id} />
+        <ol className="milestones story-roadmap">
+          {block.items.map((item) => (
+            <li key={item.label} className={item.current ? "is-current" : undefined}>
+              <span className="milestone-dot" aria-hidden="true" />
+              <span className="story-roadmap-tag">{item.tag}</span>
+              {item.label}
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  );
+}
+
 function Split({ block, id, reverse }) {
   return (
     <section className="section section-alt" aria-labelledby={id}>
@@ -282,6 +301,8 @@ export default function ProjectStory({ project, lang, galleryTitle }) {
         return <Split key={id} block={block} id={id} reverse={splitCount % 2 === 0} />;
       case "features":
         return <Features key={id} block={block} id={id} />;
+      case "roadmap":
+        return <Roadmap key={id} block={block} id={id} />;
       case "scope":
         return <Scope key={id} block={block} id={id} />;
       case "roles":

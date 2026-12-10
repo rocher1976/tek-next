@@ -3190,3 +3190,34 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+.story-roadmap {
+  margin-top: 40px;
+}
+
+.story-roadmap li {
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.story-roadmap li.is-current {
+  border-top-color: var(--copper-light);
+}
+
+.story-roadmap li.is-current .milestone-dot {
+  border-color: var(--copper-light);
+  background: var(--copper-light);
+  box-shadow: 0 0 0 6px rgba(217, 160, 102, 0.22);
+}
+
+.story-roadmap-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.is-current .story-roadmap-tag {
+  color: var(--copper);
+}

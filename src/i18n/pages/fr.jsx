@@ -396,7 +396,7 @@ export const projectsPage = {
   pageTitle: "Nos projets",
   tagline:
     "Des réalisations concrètes sur le terrain, du Haut-Katanga au Lualaba.",
-  previewNote: "Aperçu : Atlas de l’Afrique et Mabanga 2 sont de vrais projets, les autres sont fictifs.",
+  previewNote: "Aperçu : Atlas de l’Afrique, Mabanga 2 et Mutembwe 2 sont de vrais projets, les autres sont fictifs.",
   filters: {
     label: "Filtrer les projets",
     status: "Statut",
@@ -410,7 +410,7 @@ export const projectsPage = {
     live: "En ligne",
     completed: "Terminé",
     "in-progress": "En cours",
-    upcoming: "À venir",
+    upcoming: "Démarrage prochain",
   },
   sector: {
     education: "Éducation",

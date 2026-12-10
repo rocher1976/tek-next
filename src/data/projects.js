@@ -1,5 +1,5 @@
 // All project content, in both languages, lives in this one file.
-// PREVIEW: apart from Atlas de l'Afrique and Mabanga 2 (real), every project below is
+// PREVIEW: apart from Atlas de l'Afrique, Mabanga 2 and Mutembwe 2 (real), every project below is
 // FICTIONAL sample data used to show the layout. Replace with real projects (and real photos) before going live.
 //
 // To add a project, copy one entry and change it:
@@ -502,6 +502,244 @@ export const projects = [
     },
   },
   {
+    // REAL PROJECT (same TEK role as Mabanga 2; text adapted from the
+    // Mabanga 2 content for an earlier stage, French by Claude).
+    // Photos: free Pexels images, see credits.
+    slug: "mutembwe-2",
+    status: "upcoming",
+    sector: "mining",
+    cover: pexels(7910062),
+    platformUrl: null, // the closing button goes to the contact page
+    gallery: [
+      { src: pexels(14840752), alt: { fr: "Forage de prélèvement dans le sol", en: "Drilling to collect soil samples" } },
+      { src: pexels(8851254), alt: { fr: "Échantillons préparés pour l’analyse", en: "Samples prepared for analysis" } },
+      { src: pexels(8851400), alt: { fr: "Analyse en laboratoire", en: "Laboratory analysis" } },
+      { src: pexels(29560008), alt: { fr: "Relevé topographique sur le terrain", en: "Topographic survey in the field" } },
+      { src: pexels(31137170), alt: { fr: "Un mineur artisanal sur le terrain", en: "An artisanal miner in the field" } },
+    ],
+    credits: [
+      { name: "Павел Хлыстунов", url: "https://www.pexels.com/photo/heavy-machinery-power-shovel-on-a-site-7910062/" },
+      { name: "Miguel Santos", url: "https://www.pexels.com/photo/natural-pumice-pebbles-on-the-palm-20258496/" },
+      { name: "Mark Stebnicki", url: "https://www.pexels.com/photo/man-holding-rock-17146230/" },
+      { name: "IslandHopper X", url: "https://www.pexels.com/photo/drilling-machine-on-soil-14840752/" },
+      { name: "Mikhail Nilov", url: "https://www.pexels.com/photo/hands-in-gloves-holding-petri-dish-8851254/" },
+      { name: "Ferhat Kocakaya", url: "https://www.pexels.com/photo/surveyor-with-theodolite-in-mountainous-terrain-29560008/" },
+      { name: "Chris wade NTEZICIMPA", url: "https://www.pexels.com/photo/a-miner-working-in-a-rocky-outdoor-setting-31137170/" },
+      { name: "Margarita", url: "https://www.pexels.com/photo/rich-vibrant-textured-red-clay-surface-40701182/" },
+    ],
+    results: null,
+    fr: {
+      name: "Mutembwe 2",
+      tagline:
+        "Développement minier artisanal : les travaux d’échantillonnage démarrent prochainement pour mieux connaître le potentiel du site.",
+      pillars: ["Mines", "Cuivre et cobalt", "Échantillonnage"],
+      client: "Coopérative minière",
+      location: "Haut-Katanga, RDC",
+      services: ["Échantillonnage", "Études géologiques", "Logistique"],
+      summary:
+        "Partenariat de services avec une coopérative minière : les travaux d’échantillonnage et les études géologiques démarrent prochainement.",
+      facts: [
+        { label: "Site", value: "Mutembwe 2" },
+        { label: "Lieu", value: "Haut-Katanga, RDC" },
+        { label: "Étape", value: "Échantillonnage : démarrage prochain" },
+        { label: "Engagement", value: "Partenariat de services miniers" },
+      ],
+      intro:
+        "Sur le site de Mutembwe 2, TEK Communication accompagne une coopérative minière dans le développement de ses activités artisanales de cuivre et de cobalt.",
+      introMore:
+        "Le projet entre dans sa première phase : les travaux d’échantillonnage commenceront prochainement. Comme à Mabanga 2, TEK Communication intervient en tant que partenaire de services miniers intégré.",
+      story: [
+        {
+          type: "split",
+          eyebrow: "Première étape",
+          title: "Connaître le gisement avant d’investir",
+          image: { src: pexels(20258496), alt: "Échantillons de minerai dans la paume d’une main" },
+          paragraphs: [
+            "Les coopératives minières artisanales jouent un rôle important dans l’économie minière congolaise, mais leur développement est souvent freiné par un accès limité au capital, à l’expertise technique, aux équipements et aux réseaux commerciaux.",
+            "Avant toute décision d’équipement ou d’investissement, il faut une connaissance fiable du site. L’échantillonnage et les analyses minéralogiques permettent d’évaluer le potentiel de Mutembwe 2 et de bâtir un projet viable, efficace et responsable.",
+          ],
+          chips: ["Échantillonnage", "Études géologiques", "Analyses minéralogiques"],
+        },
+        {
+          type: "split",
+          eyebrow: "Notre rôle",
+          title: "Un partenaire de services miniers intégré",
+          image: { src: pexels(17146230), alt: "Un géologue examine un échantillon de roche" },
+          paragraphs: [
+            "TEK Communication accompagne la coopérative à chaque étape, du démarrage des travaux d’échantillonnage jusqu’à l’activité opérationnelle.",
+            "Notre approche associe coordination technique, achats, logistique, mobilisation des ressources et appui commercial, dans un cadre structuré et adapté aux besoins du client.",
+            "Grâce à son réseau de partenaires spécialisés et à sa connaissance du contexte minier local, TEK Communication donne accès à des capacités que la coopérative aurait du mal à mobiliser seule.",
+          ],
+        },
+        {
+          type: "scope",
+          eyebrow: "Phase en préparation",
+          title: "Échantillonnage et études géologiques",
+          lead: "Pour cette première phase, TEK Communication coordonne :",
+          items: [
+            { icon: "survey", text: "L’évaluation technique du site et la préparation de la campagne d’échantillonnage" },
+            { icon: "sample", text: "Les études géologiques et le prélèvement des échantillons" },
+            { icon: "content", text: "Les analyses minéralogiques et l’interprétation des résultats" },
+            { icon: "truck", text: "La mobilisation des équipements, des consommables et de la logistique" },
+            { icon: "shield", text: "La sécurité des opérations, la traçabilité des échantillons et la conformité réglementaire" },
+          ],
+          summary: "Les résultats orienteront les prochaines étapes du projet.",
+        },
+        {
+          type: "roadmap",
+          eyebrow: "Feuille de route",
+          title: "Les étapes du projet",
+          items: [
+            { current: true, tag: "Prochainement", label: "Échantillonnage et études géologiques" },
+            { tag: "Ensuite", label: "Analyse des résultats et évaluation technique" },
+            { tag: "Ensuite", label: "Planification opérationnelle, équipements et logistique" },
+            { tag: "À terme", label: "Financement, développement commercial et accès aux circuits d’achat agréés" },
+          ],
+        },
+        {
+          type: "privacy",
+          eyebrow: "Notre approche",
+          title: "Un partenariat fondé sur les capacités locales",
+          paragraphs: [
+            "La coopérative conserve son identité institutionnelle et ses responsabilités. TEK Communication apporte des services et une expertise complémentaires, conçus pour renforcer ses capacités opérationnelles.",
+            "Ce modèle collaboratif repose sur la participation locale, le transfert de connaissances et la professionnalisation progressive de l’activité minière artisanale.",
+          ],
+          items: [
+            { icon: "pupil", text: "Participation locale" },
+            { icon: "content", text: "Transfert de connaissances" },
+            { icon: "signal", text: "Professionnalisation progressive" },
+          ],
+          quote:
+            "Notre approche consiste à renforcer les structures locales existantes, pas à les remplacer.",
+        },
+        { type: "gallery" },
+        {
+          type: "commitment",
+          eyebrow: "Impact",
+          title: "Préparer une valeur durable",
+          paragraphs: [
+            "En posant dès le départ des bases techniques solides, le partenariat vise à contribuer à un écosystème minier artisanal plus structuré, plus productif et commercialement durable.",
+            "Par un accompagnement intégré et des pratiques commerciales responsables, TEK Communication veut aider à transformer le potentiel minier local en opportunités économiques durables.",
+          ],
+          closing:
+            "Des opportunités durables pour les coopératives, leurs membres et les communautés où elles opèrent.",
+        },
+      ],
+      cta: {
+        title: "Vous préparez un projet minier ?",
+        text: "Échantillonnage, études géologiques, logistique, financement : parlons de vos besoins.",
+        button: "Nous contacter",
+        note: "Un partenariat de services miniers de TEK Communication.",
+        image: pexels(40701182),
+      },
+    },
+    en: {
+      name: "Mutembwe 2",
+      tagline:
+        "Artisanal mining development: sampling work starts shortly to establish the site’s potential.",
+      pillars: ["Mining", "Copper & cobalt", "Sampling"],
+      client: "Mining cooperative",
+      location: "Haut-Katanga, DRC",
+      services: ["Sampling", "Geological studies", "Logistics"],
+      summary:
+        "A services partnership with a mining cooperative: sampling work and geological studies start shortly.",
+      facts: [
+        { label: "Site", value: "Mutembwe 2" },
+        { label: "Location", value: "Haut-Katanga, DRC" },
+        { label: "Stage", value: "Sampling: starting shortly" },
+        { label: "Engagement", value: "Mining support services partnership" },
+      ],
+      intro:
+        "At the Mutembwe 2 site, TEK Communication supports a mining cooperative in developing its artisanal copper and cobalt mining activities.",
+      introMore:
+        "The project is entering its first phase: sampling work will begin shortly. As at Mabanga 2, TEK Communication acts as an integrated mining services partner.",
+      story: [
+        {
+          type: "split",
+          eyebrow: "First step",
+          title: "Knowing the deposit before investing",
+          image: { src: pexels(20258496), alt: "Ore samples in the palm of a hand" },
+          paragraphs: [
+            "Artisanal mining cooperatives play an important role in the Congolese mining economy, but their development is often held back by limited access to capital, technical expertise, equipment and commercial networks.",
+            "Before any decision on equipment or investment, the site has to be properly understood. Sampling and mineral analysis establish the potential of Mutembwe 2 and lay the ground for a viable, efficient and responsible operation.",
+          ],
+          chips: ["Sampling", "Geological studies", "Mineral analysis"],
+        },
+        {
+          type: "split",
+          eyebrow: "Our role",
+          title: "An integrated mining services partner",
+          image: { src: pexels(17146230), alt: "A geologist examining a rock sample" },
+          paragraphs: [
+            "TEK Communication supports the cooperative at every stage, from the start of sampling through to operational activity.",
+            "Our approach combines technical coordination, procurement, logistics, resource mobilisation and commercial support within a structured framework tailored to the client’s needs.",
+            "Drawing on its network of specialised partners and its understanding of the local mining environment, TEK Communication opens up capabilities that the cooperative would find hard to mobilise on its own.",
+          ],
+        },
+        {
+          type: "scope",
+          eyebrow: "Phase in preparation",
+          title: "Sampling and geological studies",
+          lead: "For this first phase, TEK Communication coordinates:",
+          items: [
+            { icon: "survey", text: "Technical assessment of the site and preparation of the sampling campaign" },
+            { icon: "sample", text: "Geological investigations and sample collection" },
+            { icon: "content", text: "Mineral analysis and interpretation of the results" },
+            { icon: "truck", text: "Mobilisation of equipment, consumables and logistics" },
+            { icon: "shield", text: "Operational safety, sample traceability and regulatory compliance" },
+          ],
+          summary: "The results will shape the next stages of the project.",
+        },
+        {
+          type: "roadmap",
+          eyebrow: "Roadmap",
+          title: "Project stages",
+          items: [
+            { current: true, tag: "Starting shortly", label: "Sampling and geological studies" },
+            { tag: "Next", label: "Analysis of results and technical assessment" },
+            { tag: "Next", label: "Operational planning, equipment and logistics" },
+            { tag: "Later", label: "Financing, commercial development and access to authorised buying channels" },
+          ],
+        },
+        {
+          type: "privacy",
+          eyebrow: "Our approach",
+          title: "A partnership built around local capabilities",
+          paragraphs: [
+            "The cooperative retains its institutional identity and responsibilities, while TEK Communication provides complementary services and expertise designed to enhance its operational capabilities.",
+            "This collaborative model rests on local participation, knowledge transfer and the progressive professionalisation of artisanal mining.",
+          ],
+          items: [
+            { icon: "pupil", text: "Local participation" },
+            { icon: "content", text: "Knowledge transfer" },
+            { icon: "signal", text: "Progressive professionalisation" },
+          ],
+          quote:
+            "Our approach is to strengthen existing local structures, not to replace them.",
+        },
+        { type: "gallery" },
+        {
+          type: "commitment",
+          eyebrow: "Impact",
+          title: "Laying the ground for lasting value",
+          paragraphs: [
+            "By building solid technical foundations from the outset, the partnership aims to contribute to a more structured, productive and commercially sustainable artisanal mining ecosystem.",
+            "Through integrated support and responsible business practices, TEK Communication seeks to help turn local mining potential into lasting economic opportunities.",
+          ],
+          closing:
+            "Lasting opportunities for cooperatives, their members and the communities in which they operate.",
+        },
+      ],
+      cta: {
+        title: "Preparing a mining project?",
+        text: "Sampling, geological studies, logistics, financing: tell us what you need.",
+        button: "Contact us",
+        note: "A mining support services partnership by TEK Communication.",
+        image: pexels(40701182),
+      },
+    },
+  },
+  {
     slug: "controle-acces-site-minier",
     status: "completed",
     sector: "mining",
@@ -671,56 +909,6 @@ export const projects = [
         "Hosted SaaS portal, in French and English",
         "Document checks and invoice approval workflow",
         "Onboarding support for the first 50 suppliers",
-      ],
-    },
-  },
-  {
-    slug: "terrassement-kipushi",
-    status: "upcoming",
-    sector: "mining",
-    start: "2027-03",
-    end: "",
-    cover: img("dragline-195440_1280.jpg"),
-    gallery: [
-      { src: img("dragline-195440_1280.jpg"), alt: { fr: "Site avant les travaux", en: "Site before works" } },
-      { src: img("excavator-5069835_1280.jpg"), alt: { fr: "Engins de terrassement", en: "Earthmoving equipment" } },
-      { src: img("mining-equipments-440743_1280.jpg"), alt: { fr: "Parc d'engins", en: "Equipment fleet" } },
-    ],
-    results: null,
-    fr: {
-      name: "Terrassement d'une plateforme de traitement",
-      client: "Mwanza Copper SARL",
-      location: "Kipushi, Haut-Katanga",
-      services: ["Sous-traitance", "Terrassement"],
-      summary:
-        "Préparation d'une plateforme de 12 hectares pour une future usine de traitement de minerai, à partir de mars 2027.",
-      context:
-        "Le client prévoit une nouvelle usine de traitement près de Kipushi et doit préparer le terrain avant l'arrivée des équipements.",
-      goal:
-        "Livrer une plateforme nivelée et drainée, prête pour les fondations, dans un délai de six mois.",
-      work: [
-        "Étude topographique et plan de terrassement",
-        "Défrichage, déblais et remblais compactés",
-        "Réseau de drainage des eaux de pluie",
-        "Contrôle qualité des couches avec un laboratoire agréé",
-      ],
-    },
-    en: {
-      name: "Earthworks for a processing platform",
-      client: "Mwanza Copper SARL",
-      location: "Kipushi, Haut-Katanga",
-      services: ["Subcontracting", "Earthworks"],
-      summary:
-        "Preparing a 12-hectare platform for a future ore processing plant, starting in March 2027.",
-      context:
-        "The client is planning a new processing plant near Kipushi and needs the ground prepared before the equipment arrives.",
-      goal:
-        "Deliver a levelled, drained platform ready for foundations within six months.",
-      work: [
-        "Topographic survey and earthworks plan",
-        "Clearing, cut and compacted fill",
-        "Rainwater drainage network",
-        "Layer quality checks with an accredited laboratory",
       ],
     },
   },
