@@ -395,7 +395,7 @@ export const projectsPage = {
   },
   pageTitle: "Nos projets",
   tagline:
-    "Des réalisations concrètes sur le terrain, du Haut-Katanga au Lualaba.",
+    "Des réalisations concrètes, de l’éducation numérique aux mines du Haut-Katanga.",
   previewNote: "Aperçu : Atlas de l’Afrique, Mabanga 2 et Mutembwe 2 sont de vrais projets, les autres sont fictifs.",
   filters: {
     label: "Filtrer les projets",
