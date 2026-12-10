@@ -7,14 +7,14 @@ export const home = {
     "Our approach is built on a thorough understanding of the economic, regulatory and cultural issues specific to the Democratic Republic of the Congo. By offering tailored solutions and building lasting partnerships, Tek Communication actively contributes to the competitiveness, responsible growth and success of its partners.",
   ],
   hero: {
-    eyebrow: "Tek Communication · Lubumbashi & London",
+    eyebrow: "Tek Communication · Lubumbashi · UK · Netherlands",
     lead: "Consulting, mining subcontracting and digital solutions in the Democratic Republic of the Congo.",
     primary: "Explore our services",
     secondary: "Contact us",
   },
   facts: [
     { label: "Head office", value: "Lubumbashi, Haut-Katanga" },
-    { label: "International", value: "Sister company in London" },
+    { label: "International", value: "Commercial representation in the UK and the Netherlands" },
     { label: "Sectors", value: "Mining · Energy · Technology" },
   ],
   introEyebrow: "About us",
@@ -69,7 +69,7 @@ export const about = {
     title: "Who we are",
     paragraphs: [
       "TEK COMMUNICATION SARL is a company registered in the Democratic Republic of the Congo. Founded in the spirit of Congolese entrepreneurship, our company embodies the President's vision of fostering a new generation of businesswomen and businessmen serving the national economy.",
-      "Based in Lubumbashi, Haut-Katanga, we operate mainly in the Greater Katanga region for our mining-related activities. We also provide our services nationwide in other sectors such as education, new telecommunications technologies and energy. Our international presence is strengthened by a sister company of the same name in London, registered under UK law, which supports our strategic partnerships and global expansion.",
+      "Based in Lubumbashi, Haut-Katanga, we operate mainly in the Greater Katanga region for our mining-related activities. We also provide our services nationwide in other sectors such as education, new telecommunications technologies and energy. Our international presence is strengthened by commercial representation in the United Kingdom and the Netherlands, which supports our strategic partnerships and global expansion.",
     ],
   },
   subcontracting: {
