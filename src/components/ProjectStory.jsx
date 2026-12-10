@@ -87,7 +87,7 @@ function Conviction({ block, id }) {
 
 function Scope({ block, id }) {
   return (
-    <section className="section section-alt" aria-labelledby={id}>
+    <section className="section" aria-labelledby={id}>
       <div className="container">
         <div className="story-scope-head">
           <Heading block={block} id={id} />
