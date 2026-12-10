@@ -26,7 +26,7 @@ export const projects = [
     status: "live",
     sector: "education",
     cover: pexels(11025019),
-    platformUrl: "https://www.atlas.kabeyainternational.co.uk", // temporary address
+    platformUrl: "https://atlas.kabeyainternational.co.uk", // temporary address
     gallery: [
       { src: pexels(40538777), alt: { fr: "Un globe tenu pendant un cours de géographie", en: "A globe held up during a geography lesson" } },
       { src: pexels(34211750), alt: { fr: "Élèves travaillant ensemble en classe", en: "Pupils working together in class" } },
