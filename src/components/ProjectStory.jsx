@@ -93,7 +93,14 @@ function Scope({ block, id }) {
           <Heading block={block} id={id} />
           <p className="story-lead">{block.lead}</p>
         </div>
-        <ol className="story-scope">
+        <ol
+          className={`story-scope${
+            (block.items.length + (block.summary ? 1 : 0)) % 4 !== 0 &&
+            (block.items.length + (block.summary ? 1 : 0)) % 3 === 0
+              ? " story-scope-3"
+              : ""
+          }`}
+        >
           {block.items.map((item, i) => (
             <li key={item.text}>
               <div className="story-role-head">
