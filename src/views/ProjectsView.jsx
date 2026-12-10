@@ -25,7 +25,6 @@ export default function ProjectsView({ lang, t }) {
 
       <section className="section projects-section">
         <div className="container">
-          <PreviewNote text={t.previewNote} />
           <ProjectsGrid lang={lang} projects={projects} />
         </div>
       </section>

@@ -46,6 +46,10 @@ export default function ProjectsGrid({ lang, projects }) {
   const [status, setStatus] = useState("");
   const [sector, setSector] = useState("");
 
+  // Only offer filter values that at least one project uses.
+  const statuses = STATUSES.filter((v) => projects.some((p) => p.status === v));
+  const sectors = SECTORS.filter((v) => projects.some((p) => p.sector === v));
+
   const visible = useMemo(
     () =>
       projects.filter(
@@ -59,7 +63,7 @@ export default function ProjectsGrid({ lang, projects }) {
       <div className="projects-toolbar" role="group" aria-label={t.filters.label}>
         <FilterGroup
           legend={t.filters.status}
-          options={STATUSES}
+          options={statuses}
           value={status}
           onChange={setStatus}
           allLabel={t.filters.all}
@@ -67,7 +71,7 @@ export default function ProjectsGrid({ lang, projects }) {
         />
         <FilterGroup
           legend={t.filters.sector}
-          options={SECTORS}
+          options={sectors}
           value={sector}
           onChange={setSector}
           allLabel={t.filters.all}
