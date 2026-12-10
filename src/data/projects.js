@@ -25,7 +25,7 @@ export const projects = [
     status: "live",
     sector: "education",
     cover: pexels(11025019),
-    platformUrl: "", // TODO: address of the Atlas de l'Afrique platform
+    platformUrl: "https://www.atlas.kabeyainternational.co.uk", // temporary address
     gallery: [
       { src: pexels(40538777), alt: { fr: "Un globe tenu pendant un cours de géographie", en: "A globe held up during a geography lesson" } },
       { src: pexels(34211750), alt: { fr: "Élèves travaillant ensemble en classe", en: "Pupils working together in class" } },
@@ -319,15 +319,15 @@ export const projects = [
       summary:
         "Partenariat de services avec une coopérative minière pour développer et structurer ses activités artisanales de cuivre et de cobalt.",
       facts: [
-        { label: "Site", value: "Mabanga 2, territoire de Kambove" },
-        { label: "Lieu", value: "Haut-Katanga, RDC" },
+        { label: "Site", value: "Mabanga 2, territoire de Kambove, Haut-Katanga" },
+        { label: "Évaluations techniques", value: "Approuvées par le ministère des Mines" },
         { label: "Secteur", value: "Mines · cuivre et cobalt" },
         { label: "Engagement", value: "Partenariat de services miniers" },
       ],
       intro:
         "TEK Communication accompagne une coopérative minière congolaise dans le développement et l’organisation opérationnelle de ses activités artisanales de cuivre et de cobalt.",
       introMore:
-        "Ce projet illustre notre engagement à renforcer les capacités des acteurs miniers locaux, en leur facilitant l’accès à l’expertise technique, aux ressources opérationnelles et aux débouchés commerciaux.",
+        "Ce projet illustre notre engagement à renforcer les capacités des acteurs miniers locaux, en leur facilitant l’accès à l’expertise technique, aux ressources opérationnelles et aux débouchés commerciaux. Les évaluations techniques du site ont été réalisées et approuvées par le ministère des Mines.",
       story: [
         {
           type: "conviction",
@@ -357,7 +357,7 @@ export const projects = [
           title: "Nos domaines d’intervention",
           lead: "Le partenariat couvre plusieurs domaines complémentaires :",
           items: [
-            { icon: "survey", text: "Évaluations techniques et accompagnement du développement du projet" },
+            { icon: "survey", text: "Évaluations techniques (réalisées et approuvées par le ministère des Mines) et accompagnement du développement du projet" },
             { icon: "sample", text: "Coordination des études géologiques, de l’échantillonnage et des analyses minéralogiques" },
             { icon: "truck", text: "Achat et mobilisation d’équipements et de consommables miniers" },
             { icon: "plan", text: "Planification opérationnelle et appui logistique" },
@@ -415,15 +415,15 @@ export const projects = [
       summary:
         "A services partnership with a mining cooperative to develop and organise its artisanal copper and cobalt mining.",
       facts: [
-        { label: "Site", value: "Mabanga 2, Kambove territory" },
-        { label: "Location", value: "Haut-Katanga, DRC" },
+        { label: "Site", value: "Mabanga 2, Kambove territory, Haut-Katanga" },
+        { label: "Technical assessments", value: "Approved by the Ministry of Mines" },
         { label: "Sector", value: "Mining · copper & cobalt" },
         { label: "Engagement", value: "Mining support services partnership" },
       ],
       intro:
         "TEK Communication supports a Congolese mining cooperative in developing and organising its artisanal copper and cobalt mining activities.",
       introMore:
-        "The project reflects our commitment to strengthening local mining stakeholders by opening up access to technical expertise, operational resources and commercial opportunities.",
+        "The project reflects our commitment to strengthening local mining stakeholders by opening up access to technical expertise, operational resources and commercial opportunities. Technical assessments of the site have been completed and approved by the Ministry of Mines.",
       story: [
         {
           type: "conviction",
@@ -453,7 +453,7 @@ export const projects = [
           title: "Scope of services",
           lead: "The partnership covers several complementary areas:",
           items: [
-            { icon: "survey", text: "Technical assessments and project development support" },
+            { icon: "survey", text: "Technical assessments (completed and approved by the Ministry of Mines) and project development support" },
             { icon: "sample", text: "Coordination of geological investigations, sampling and mineral analysis" },
             { icon: "truck", text: "Procurement and mobilisation of equipment and mining consumables" },
             { icon: "plan", text: "Operational planning and logistical support" },
@@ -539,15 +539,15 @@ export const projects = [
       summary:
         "Partenariat de services avec une coopérative minière : les travaux d’échantillonnage et les études géologiques démarrent prochainement.",
       facts: [
-        { label: "Site", value: "Mutembwe 2" },
-        { label: "Lieu", value: "Haut-Katanga, RDC" },
+        { label: "Site", value: "Mutembwe 2, Haut-Katanga, RDC" },
+        { label: "Évaluations techniques", value: "Approuvées par le ministère des Mines" },
         { label: "Étape", value: "Échantillonnage : démarrage prochain" },
         { label: "Engagement", value: "Partenariat de services miniers" },
       ],
       intro:
         "Sur le site de Mutembwe 2, TEK Communication accompagne une coopérative minière dans le développement de ses activités artisanales de cuivre et de cobalt.",
       introMore:
-        "Le projet entre dans sa première phase : les travaux d’échantillonnage commenceront prochainement. Comme à Mabanga 2, TEK Communication intervient en tant que partenaire de services miniers intégré.",
+        "Les évaluations techniques du site ont été réalisées et approuvées par le ministère des Mines : les travaux d’échantillonnage commenceront prochainement. Comme à Mabanga 2, TEK Communication intervient en tant que partenaire de services miniers intégré.",
       story: [
         {
           type: "split",
@@ -556,7 +556,7 @@ export const projects = [
           image: { src: pexels(20258496), alt: "Échantillons de minerai dans la paume d’une main" },
           paragraphs: [
             "Les coopératives minières artisanales jouent un rôle important dans l’économie minière congolaise, mais leur développement est souvent freiné par un accès limité au capital, à l’expertise technique, aux équipements et aux réseaux commerciaux.",
-            "Avant toute décision d’équipement ou d’investissement, il faut une connaissance fiable du site. L’échantillonnage et les analyses minéralogiques permettent d’évaluer le potentiel de Mutembwe 2 et de bâtir un projet viable, efficace et responsable.",
+            "Avant toute décision d’équipement ou d’investissement, il faut une connaissance fiable du site. Les évaluations techniques, déjà approuvées par le ministère des Mines, ont posé les bases ; l’échantillonnage et les analyses minéralogiques permettent d’évaluer le potentiel de Mutembwe 2 et de bâtir un projet viable, efficace et responsable.",
           ],
           chips: ["Échantillonnage", "Études géologiques", "Analyses minéralogiques"],
         },
@@ -577,7 +577,7 @@ export const projects = [
           title: "Échantillonnage et études géologiques",
           lead: "Pour cette première phase, TEK Communication coordonne :",
           items: [
-            { icon: "survey", text: "L’évaluation technique du site et la préparation de la campagne d’échantillonnage" },
+            { icon: "survey", text: "La préparation de la campagne d’échantillonnage, sur la base des évaluations techniques approuvées" },
             { icon: "sample", text: "Les études géologiques et le prélèvement des échantillons" },
             { icon: "content", text: "Les analyses minéralogiques et l’interprétation des résultats" },
             { icon: "truck", text: "La mobilisation des équipements, des consommables et de la logistique" },
@@ -590,10 +590,10 @@ export const projects = [
           eyebrow: "Feuille de route",
           title: "Les étapes du projet",
           items: [
+            { done: true, tag: "Réalisé", label: "Évaluations techniques, approuvées par le ministère des Mines" },
             { current: true, tag: "Prochainement", label: "Échantillonnage et études géologiques" },
-            { tag: "Ensuite", label: "Analyse des résultats et évaluation technique" },
-            { tag: "Ensuite", label: "Planification opérationnelle, équipements et logistique" },
-            { tag: "À terme", label: "Financement, développement commercial et accès aux circuits d’achat agréés" },
+            { tag: "Ensuite", label: "Analyse des résultats et planification opérationnelle" },
+            { tag: "À terme", label: "Équipements, financement, développement commercial et accès aux circuits d’achat agréés" },
           ],
         },
         {
@@ -644,15 +644,15 @@ export const projects = [
       summary:
         "A services partnership with a mining cooperative: sampling work and geological studies start shortly.",
       facts: [
-        { label: "Site", value: "Mutembwe 2" },
-        { label: "Location", value: "Haut-Katanga, DRC" },
+        { label: "Site", value: "Mutembwe 2, Haut-Katanga, DRC" },
+        { label: "Technical assessments", value: "Approved by the Ministry of Mines" },
         { label: "Stage", value: "Sampling: starting shortly" },
         { label: "Engagement", value: "Mining support services partnership" },
       ],
       intro:
         "At the Mutembwe 2 site, TEK Communication supports a mining cooperative in developing its artisanal copper and cobalt mining activities.",
       introMore:
-        "The project is entering its first phase: sampling work will begin shortly. As at Mabanga 2, TEK Communication acts as an integrated mining services partner.",
+        "Technical assessments of the site have been completed and approved by the Ministry of Mines, and sampling work will begin shortly. As at Mabanga 2, TEK Communication acts as an integrated mining services partner.",
       story: [
         {
           type: "split",
@@ -661,7 +661,7 @@ export const projects = [
           image: { src: pexels(20258496), alt: "Ore samples in the palm of a hand" },
           paragraphs: [
             "Artisanal mining cooperatives play an important role in the Congolese mining economy, but their development is often held back by limited access to capital, technical expertise, equipment and commercial networks.",
-            "Before any decision on equipment or investment, the site has to be properly understood. Sampling and mineral analysis establish the potential of Mutembwe 2 and lay the ground for a viable, efficient and responsible operation.",
+            "Before any decision on equipment or investment, the site has to be properly understood. The technical assessments, already approved by the Ministry of Mines, have laid the groundwork; sampling and mineral analysis establish the potential of Mutembwe 2 and lay the ground for a viable, efficient and responsible operation.",
           ],
           chips: ["Sampling", "Geological studies", "Mineral analysis"],
         },
@@ -682,7 +682,7 @@ export const projects = [
           title: "Sampling and geological studies",
           lead: "For this first phase, TEK Communication coordinates:",
           items: [
-            { icon: "survey", text: "Technical assessment of the site and preparation of the sampling campaign" },
+            { icon: "survey", text: "Preparation of the sampling campaign, building on the approved technical assessments" },
             { icon: "sample", text: "Geological investigations and sample collection" },
             { icon: "content", text: "Mineral analysis and interpretation of the results" },
             { icon: "truck", text: "Mobilisation of equipment, consumables and logistics" },
@@ -695,10 +695,10 @@ export const projects = [
           eyebrow: "Roadmap",
           title: "Project stages",
           items: [
+            { done: true, tag: "Completed", label: "Technical assessments, approved by the Ministry of Mines" },
             { current: true, tag: "Starting shortly", label: "Sampling and geological studies" },
-            { tag: "Next", label: "Analysis of results and technical assessment" },
-            { tag: "Next", label: "Operational planning, equipment and logistics" },
-            { tag: "Later", label: "Financing, commercial development and access to authorised buying channels" },
+            { tag: "Next", label: "Analysis of results and operational planning" },
+            { tag: "Later", label: "Equipment, financing, commercial development and access to authorised buying channels" },
           ],
         },
         {

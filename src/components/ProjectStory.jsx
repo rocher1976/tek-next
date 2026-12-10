@@ -128,7 +128,10 @@ function Roadmap({ block, id }) {
         <Heading block={block} id={id} />
         <ol className="milestones story-roadmap">
           {block.items.map((item) => (
-            <li key={item.label} className={item.current ? "is-current" : undefined}>
+            <li
+              key={item.label}
+              className={item.current ? "is-current" : item.done ? "is-done" : undefined}
+            >
               <span className="milestone-dot" aria-hidden="true" />
               <span className="story-roadmap-tag">{item.tag}</span>
               {item.label}
