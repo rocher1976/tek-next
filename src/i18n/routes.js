@@ -10,11 +10,15 @@ export const routes = {
   about: { fr: "/a-propos", en: "/en/about" },
   team: { fr: "/equipe", en: "/en/team" },
   services: { fr: "/services", en: "/en/services" },
+  projects: { fr: "/projets", en: "/en/projects" },
   contact: { fr: "/contact", en: "/en/contact" },
   legal: { fr: "/mentions-legales", en: "/en/legal" },
 };
 
 export const path = (key, lang) => routes[key][lang];
+
+// Address of one project's page; the slug is the same in both languages.
+export const projectPath = (slug, lang) => `${routes.projects[lang]}/${slug}`;
 
 // Lang of a URL path: anything under /en is English, the rest is French.
 export const langFromPath = (pathname = "/") =>
@@ -27,6 +31,13 @@ export const counterpartPath = (pathname, targetLang) => {
     pathname.length > 1 && pathname.endsWith("/")
       ? pathname.slice(0, -1)
       : pathname;
+  // Project pages: /projets/<slug> <-> /en/projects/<slug>
+  for (const l of LANGS) {
+    const prefix = `${routes.projects[l]}/`;
+    if (clean.startsWith(prefix)) {
+      return projectPath(clean.slice(prefix.length), targetLang);
+    }
+  }
   for (const entry of Object.values(routes)) {
     if (LANGS.some((l) => entry[l] === clean)) return entry[targetLang];
   }

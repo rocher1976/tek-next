@@ -4,7 +4,17 @@ import { path } from "@/i18n/routes";
 
 // Hero band at the top of every inner page: breadcrumb, title and the
 // page's tagline over a darkened photo (the photo drifts slowly on scroll).
-export default function PageHero({ lang, title, subtitle, image, variant }) {
+// `trail` adds intermediate breadcrumb links ([{ href, label }]); `children`
+// is shown under the subtitle.
+export default function PageHero({
+  lang,
+  title,
+  subtitle,
+  image,
+  variant,
+  trail = [],
+  children,
+}) {
   const t = ui[lang];
   return (
     <section
@@ -22,12 +32,19 @@ export default function PageHero({ lang, title, subtitle, image, variant }) {
         <nav className="breadcrumb" aria-label={t.breadcrumbLabel}>
           <Link href={path("home", lang)}>{t.nav.home}</Link>
           <span aria-hidden="true">/</span>
+          {trail.map(({ href, label }) => (
+            <span key={href} className="breadcrumb-step">
+              <Link href={href}>{label}</Link>
+              <span aria-hidden="true">/</span>
+            </span>
+          ))}
           <span aria-current="page">{title}</span>
         </nav>
         <h1 className="page-title" id="page-title">
           {title}
         </h1>
         {subtitle ? <p className="page-subtitle">{subtitle}</p> : null}
+        {children}
       </div>
     </section>
   );

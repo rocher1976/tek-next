@@ -5,6 +5,7 @@ const priorities = {
   about: 0.8,
   team: 0.7,
   services: 0.8,
+  projects: 0.7,
   contact: 0.7,
   legal: 0.2,
 };

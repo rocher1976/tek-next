@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ui } from "@/i18n/ui";
 import { path } from "@/i18n/routes";
 
-const navKeys = ["home", "about", "team", "services", "contact"];
+const navKeys = ["home", "about", "team", "services", "projects", "contact"];
 
 export default function Footer({ lang = "fr" }) {
   const currentYear = new Date().getFullYear();
