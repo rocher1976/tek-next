@@ -27,7 +27,7 @@ export const ui = {
       blurb: "Connecter les marchés mondiaux aux opportunités locales en République Démocratique du Congo, dans le secteur minier et les nouvelles technologies.",
       navTitle: "Navigation",
       contactTitle: "Coordonnées",
-      sister: "Société sœur à Londres, Royaume-Uni",
+      sister: "Représentation commerciale au Royaume-Uni et aux Pays-Bas",
     },
     form: {
       ariaLabel: "Formulaire de contact",
@@ -83,7 +83,7 @@ export const ui = {
       blurb: "Connecting global markets to local opportunities in the Democratic Republic of the Congo, in mining and new technologies.",
       navTitle: "Navigation",
       contactTitle: "Get in touch",
-      sister: "Sister company in London, United Kingdom",
+      sister: "Commercial representation in the UK and the Netherlands",
     },
     form: {
       ariaLabel: "Contact form",

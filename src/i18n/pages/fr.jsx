@@ -8,14 +8,14 @@ export const home = {
     "Notre approche repose sur une compréhension globale des enjeux économiques, réglementaires et culturels propres à la République Démocratique du Congo. En proposant des solutions sur mesure et en favorisant des partenariats durables, Tek Communication contribue activement à la compétitivité, à la croissance responsable et à la réussite de ses partenaires.",
   ],
   hero: {
-    eyebrow: "Tek Communication · Lubumbashi & Londres",
+    eyebrow: "Tek Communication · Lubumbashi · Royaume-Uni · Pays-Bas",
     lead: "Conseil, sous-traitance minière et solutions numériques en République Démocratique du Congo.",
     primary: "Découvrir nos services",
     secondary: "Nous contacter",
   },
   facts: [
     { label: "Siège", value: "Lubumbashi, Haut-Katanga" },
-    { label: "International", value: "Société sœur à Londres" },
+    { label: "International", value: "Représentation commerciale au Royaume-Uni et aux Pays-Bas" },
     { label: "Secteurs", value: "Mines · Énergie · Technologies" },
   ],
   introEyebrow: "À propos",
@@ -70,7 +70,7 @@ export const about = {
     title: "Notre identité",
     paragraphs: [
       "TEK COMMUNICATION SARL est une société enregistrée en République Démocratique du Congo. Fondée dans l'esprit de l'entrepreneuriat congolais, notre entreprise incarne la vision présidentielle de favoriser l'émergence d'une nouvelle génération de femmes et d'hommes d'affaires au service de l'économie nationale.",
-      "Basée à Lubumbashi, dans le Haut-Katanga, nous opérons principalement dans la région du Grand Katanga pour nos activités liées au secteur minier. Nous déployons aussi nos services à l'échelle nationale dans d'autres secteurs tels que l'éducation, les nouvelles technologies de télécommunications, et l'énergie. Notre présence internationale est renforcée par une société soeur du même nom à Londres, enregistré conformément à la loi britannique, qui facilite nos partenariats stratégiques et notre expansion globale.",
+      "Basée à Lubumbashi, dans le Haut-Katanga, nous opérons principalement dans la région du Grand Katanga pour nos activités liées au secteur minier. Nous déployons aussi nos services à l'échelle nationale dans d'autres secteurs tels que l'éducation, les nouvelles technologies de télécommunications, et l'énergie. Notre présence internationale est renforcée par une représentation commerciale au Royaume-Uni et aux Pays-Bas, qui facilite nos partenariats stratégiques et notre expansion globale.",
     ],
   },
   subcontracting: {
