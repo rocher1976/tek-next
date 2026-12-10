@@ -114,10 +114,14 @@ export default function ProjectDetailView({ lang, t, project }) {
           <section className="section story-intro">
             <div className="container">
               <p className="story-intro-text">{c.intro}</p>
+              {c.introMore ? <p className="story-intro-more">{c.introMore}</p> : null}
             </div>
           </section>
           <ProjectStory project={project} lang={lang} galleryTitle={t.gallery.title} />
-          <StoryCta cta={c.cta} href={project.platformUrl} />
+          <StoryCta
+            cta={c.cta}
+            href={project.platformUrl === null ? path("contact", lang) : project.platformUrl}
+          />
           {project.credits ? (
             <p className="container story-credits">
               {t.credits}{" "}

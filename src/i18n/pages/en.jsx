@@ -389,7 +389,7 @@ export const projectsPage = {
   },
   pageTitle: "Our projects",
   tagline: "Real work on the ground, from Haut-Katanga to Lualaba.",
-  previewNote: "Preview: only Atlas of Africa is a real project; the others are samples.",
+  previewNote: "Preview: Atlas of Africa and Mabanga 2 are real projects; the others are samples.",
   filters: {
     label: "Filter projects",
     status: "Status",

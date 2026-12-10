@@ -1,5 +1,5 @@
 // All project content, in both languages, lives in this one file.
-// PREVIEW: apart from Atlas de l'Afrique (real), every project below is
+// PREVIEW: apart from Atlas de l'Afrique and Mabanga 2 (real), every project below is
 // FICTIONAL sample data used to show the layout. Replace with real projects (and real photos) before going live.
 //
 // To add a project, copy one entry and change it:
@@ -285,63 +285,220 @@ export const projects = [
     },
   },
   {
-    slug: "evacuation-steriles-likasi",
+    // REAL CONTENT (text supplied by TEK, adapted for the web; French
+    // translation by Claude). Photos: free Pexels images, see credits.
+    slug: "mabanga-2",
     status: "in-progress",
     sector: "mining",
-    start: "2026-02",
-    end: "",
-    cover: img("excavator-7703097_1280.jpg"),
+    cover: pexels(36224103),
+    platformUrl: null, // the closing button goes to the contact page
     gallery: [
-      { src: img("excavator-7703097_1280.jpg"), alt: { fr: "Pelle hydraulique sur le site", en: "Hydraulic excavator on site" } },
-      { src: img("dragline-195440_1280.jpg"), alt: { fr: "Zone de stockage des stériles", en: "Waste rock storage area" } },
-      { src: img("mining-equipments-440743_1280.jpg"), alt: { fr: "Engins de transport", en: "Haulage equipment" } },
-      { src: img("excavator-5069835_1280.jpg"), alt: { fr: "Chargement des camions", en: "Loading the trucks" } },
+      { src: pexels(31137163), alt: { fr: "Un mineur artisanal au travail", en: "An artisanal miner at work" } },
+      { src: pexels(37924965), alt: { fr: "Malachite, un minerai de cuivre", en: "Malachite, a copper ore" } },
+      { src: pexels(31137172), alt: { fr: "Concassage manuel du minerai", en: "Breaking ore by hand" } },
+      { src: pexels(33357663), alt: { fr: "Échantillon de terre entre deux mains", en: "A soil sample held in two hands" } },
+      { src: pexels(4579061), alt: { fr: "Minerai trié dans un panier", en: "Sorted ore in a basket" } },
     ],
-    results: {
-      type: "progress",
-      percent: 62,
-      milestones: [
-        { done: true, label: { fr: "Mobilisation des engins et des équipes", en: "Equipment and crews mobilised" } },
-        { done: true, label: { fr: "Évacuation de la zone nord (180 000 t)", en: "North area cleared (180,000 t)" } },
-        { done: false, label: { fr: "Évacuation de la zone sud", en: "South area clearance" } },
-        { done: false, label: { fr: "Remise en état et réception", en: "Site restoration and handover" } },
-      ],
-    },
+    credits: [
+      { name: "LekePOV", url: "https://www.pexels.com/photo/aerial-view-of-quarry-in-kaduna-nigeria-36224103/" },
+      { name: "Ganshyam Ramchandanni", url: "https://www.pexels.com/photo/a-construction-truck-in-a-barren-landscape-5125104/" },
+      { name: "Chris wade NTEZICIMPA", url: "https://www.pexels.com/photo/african-miner-working-in-quarry-31137163/" },
+      { name: "Mr. Pugo", url: "https://www.pexels.com/photo/vibrant-green-malachite-mineral-on-white-background-37924965/" },
+      { name: "Garba Bakura", url: "https://www.pexels.com/photo/close-up-of-hands-holding-wet-soil-in-calabar-33357663/" },
+      { name: "ArtHouse Studio", url: "https://www.pexels.com/photo/stones-on-ground-and-in-basket-4579061/" },
+    ],
+    results: null,
     fr: {
-      name: "Évacuation des stériles miniers",
-      client: "Malachite Resources SA",
-      location: "Likasi, Haut-Katanga",
-      services: ["Sous-traitance", "Location d'engins", "Logistique"],
+      name: "Mabanga 2",
+      tagline:
+        "Développement minier artisanal et appui opérationnel : renforcer les capacités minières locales grâce à des solutions techniques, logistiques et commerciales intégrées.",
+      pillars: ["Mines", "Cuivre et cobalt"],
+      client: "Coopérative minière",
+      location: "Kambove, Haut-Katanga",
+      services: ["Appui technique", "Logistique", "Appui commercial"],
       summary:
-        "Évacuation de 300 000 tonnes de stériles pour libérer une nouvelle zone d'extraction, avec nos engins et nos équipes sur place.",
-      context:
-        "Le client préparait l'ouverture d'une nouvelle fosse, mais d'anciens dépôts de stériles occupaient la zone et bloquaient l'accès.",
-      goal:
-        "Libérer la zone en moins de douze mois, sans interrompre la production des fosses voisines et dans le respect des normes de sécurité.",
-      work: [
-        "Plan de terrassement et de circulation validé avec le client",
-        "Mise à disposition de pelles, chargeuses et camions bennes",
-        "Équipes de conduite et de maintenance basées sur le site",
-        "Suivi hebdomadaire des volumes et rapport de sécurité",
+        "Partenariat de services avec une coopérative minière pour développer et structurer ses activités artisanales de cuivre et de cobalt.",
+      facts: [
+        { label: "Site", value: "Mabanga 2, territoire de Kambove" },
+        { label: "Lieu", value: "Haut-Katanga, RDC" },
+        { label: "Secteur", value: "Mines · cuivre et cobalt" },
+        { label: "Engagement", value: "Partenariat de services miniers" },
       ],
+      intro:
+        "TEK Communication accompagne une coopérative minière congolaise dans le développement et l’organisation opérationnelle de ses activités artisanales de cuivre et de cobalt.",
+      introMore:
+        "Ce projet illustre notre engagement à renforcer les capacités des acteurs miniers locaux, en leur facilitant l’accès à l’expertise technique, aux ressources opérationnelles et aux débouchés commerciaux.",
+      story: [
+        {
+          type: "conviction",
+          eyebrow: "Les enjeux",
+          title: "Comprendre les défis",
+          paragraphs: [
+            "Les coopératives minières artisanales occupent une place importante dans l’économie minière congolaise. Leur potentiel de développement reste pourtant souvent limité par un accès restreint au capital, à l’expertise technique, aux équipements, aux infrastructures et à des réseaux commerciaux structurés.",
+          ],
+          quote:
+            "Relever ces défis exige plus que la fourniture d’équipements ou de consommables : il faut une approche coordonnée, qui réunit toutes les ressources nécessaires à une exploitation viable, efficace et responsable.",
+        },
+        {
+          type: "split",
+          eyebrow: "Notre rôle",
+          title: "Un partenaire de services miniers intégré",
+          image: { src: pexels(5125104), alt: "Un camion de transport sur un site minier" },
+          paragraphs: [
+            "TEK Communication accompagne la coopérative à chaque étape du développement du projet et de l’activité opérationnelle.",
+            "Notre approche associe coordination technique, achats, logistique, mobilisation des ressources et appui commercial, dans un cadre structuré et adapté aux besoins du client.",
+            "Grâce à son réseau de partenaires spécialisés et à sa connaissance du contexte minier local, TEK Communication donne accès à des capacités que la coopérative aurait du mal à mobiliser seule.",
+          ],
+          chips: ["Coordination technique", "Achats", "Logistique", "Ressources", "Appui commercial"],
+        },
+        {
+          type: "scope",
+          eyebrow: "Périmètre",
+          title: "Nos domaines d’intervention",
+          lead: "Le partenariat couvre plusieurs domaines complémentaires :",
+          items: [
+            { icon: "survey", text: "Évaluations techniques et accompagnement du développement du projet" },
+            { icon: "sample", text: "Coordination des études géologiques, de l’échantillonnage et des analyses minéralogiques" },
+            { icon: "truck", text: "Achat et mobilisation d’équipements et de consommables miniers" },
+            { icon: "plan", text: "Planification opérationnelle et appui logistique" },
+            { icon: "finance", text: "Facilitation du financement du projet et mobilisation des ressources" },
+            { icon: "trade", text: "Développement commercial et accès aux circuits d’achat de minerais agréés" },
+            { icon: "shield", text: "Appui à la sécurité des opérations, à la traçabilité et à la conformité réglementaire" },
+          ],
+          summary: "Un cadre structuré, adapté aux besoins de la coopérative.",
+        },
+        {
+          type: "privacy",
+          eyebrow: "Notre approche",
+          title: "Un partenariat fondé sur les capacités locales",
+          paragraphs: [
+            "La coopérative conserve son identité institutionnelle et ses responsabilités. TEK Communication apporte des services et une expertise complémentaires, conçus pour renforcer ses capacités opérationnelles.",
+            "Ce modèle collaboratif reconnaît l’importance de la participation locale, du transfert de connaissances et de la professionnalisation progressive de l’activité minière artisanale.",
+          ],
+          items: [
+            { icon: "pupil", text: "Participation locale" },
+            { icon: "content", text: "Transfert de connaissances" },
+            { icon: "signal", text: "Professionnalisation progressive" },
+          ],
+          quote:
+            "Notre approche consiste à renforcer les structures locales existantes, pas à les remplacer.",
+        },
+        { type: "gallery" },
+        {
+          type: "commitment",
+          eyebrow: "Impact",
+          title: "Créer une valeur durable",
+          paragraphs: [
+            "Au-delà des besoins opérationnels immédiats, le partenariat vise à contribuer à un écosystème minier artisanal plus structuré, plus productif et commercialement durable.",
+            "Par un accompagnement intégré et des pratiques commerciales responsables, TEK Communication veut aider à transformer le potentiel minier local en opportunités économiques durables.",
+          ],
+          closing:
+            "Des opportunités durables pour les coopératives, leurs membres et les communautés où elles opèrent.",
+        },
+      ],
+      cta: {
+        title: "Vous développez un projet minier ?",
+        text: "Expertise technique, logistique, financement, débouchés commerciaux : parlons de vos besoins.",
+        button: "Nous contacter",
+        note: "Un partenariat de services miniers de TEK Communication.",
+        image: pexels(31137175),
+      },
     },
     en: {
-      name: "Mining waste rock removal",
-      client: "Malachite Resources SA",
-      location: "Likasi, Haut-Katanga",
-      services: ["Subcontracting", "Equipment rental", "Logistics"],
+      name: "Mabanga 2",
+      tagline:
+        "Artisanal mining development and operational support: strengthening local mining capabilities through integrated technical, logistical and commercial solutions.",
+      pillars: ["Mining", "Copper & cobalt"],
+      client: "Mining cooperative",
+      location: "Kambove, Haut-Katanga",
+      services: ["Technical support", "Logistics", "Commercial support"],
       summary:
-        "Removing 300,000 tonnes of waste rock to open up a new extraction area, with our own equipment and crews on site.",
-      context:
-        "The client was preparing to open a new pit, but old waste rock dumps covered the area and blocked access.",
-      goal:
-        "Clear the area in under twelve months, without stopping production at the neighbouring pits and to full safety standards.",
-      work: [
-        "Earthworks and traffic plan agreed with the client",
-        "Excavators, loaders and dump trucks provided",
-        "Operating and maintenance crews based on site",
-        "Weekly volume tracking and safety reporting",
+        "A services partnership with a mining cooperative to develop and organise its artisanal copper and cobalt mining.",
+      facts: [
+        { label: "Site", value: "Mabanga 2, Kambove territory" },
+        { label: "Location", value: "Haut-Katanga, DRC" },
+        { label: "Sector", value: "Mining · copper & cobalt" },
+        { label: "Engagement", value: "Mining support services partnership" },
       ],
+      intro:
+        "TEK Communication supports a Congolese mining cooperative in developing and organising its artisanal copper and cobalt mining activities.",
+      introMore:
+        "The project reflects our commitment to strengthening local mining stakeholders by opening up access to technical expertise, operational resources and commercial opportunities.",
+      story: [
+        {
+          type: "conviction",
+          eyebrow: "The challenge",
+          title: "Understanding the challenges",
+          paragraphs: [
+            "Artisanal mining cooperatives play an important role in the Congolese mining economy. However, their development potential is often constrained by limited access to capital, technical expertise, equipment, infrastructure and structured commercial networks.",
+          ],
+          quote:
+            "Addressing these challenges takes more than supplying equipment or consumables. It takes a coordinated approach that brings together everything needed for a viable, efficient and responsible mining operation.",
+        },
+        {
+          type: "split",
+          eyebrow: "Our role",
+          title: "An integrated mining services partner",
+          image: { src: pexels(5125104), alt: "A haul truck on a mining site" },
+          paragraphs: [
+            "TEK Communication supports the cooperative through every stage of project development and operational activity.",
+            "Our approach combines technical coordination, procurement, logistics, resource mobilisation and commercial support within a structured framework tailored to the client’s needs.",
+            "Drawing on its network of specialised partners and its understanding of the local mining environment, TEK Communication opens up capabilities that the cooperative would find hard to mobilise on its own.",
+          ],
+          chips: ["Technical coordination", "Procurement", "Logistics", "Resources", "Commercial support"],
+        },
+        {
+          type: "scope",
+          eyebrow: "Scope",
+          title: "Scope of services",
+          lead: "The partnership covers several complementary areas:",
+          items: [
+            { icon: "survey", text: "Technical assessments and project development support" },
+            { icon: "sample", text: "Coordination of geological investigations, sampling and mineral analysis" },
+            { icon: "truck", text: "Procurement and mobilisation of equipment and mining consumables" },
+            { icon: "plan", text: "Operational planning and logistical support" },
+            { icon: "finance", text: "Facilitation of project financing and resource mobilisation" },
+            { icon: "trade", text: "Commercial development and access to authorised mineral purchasing channels" },
+            { icon: "shield", text: "Support for operational safety, traceability and regulatory compliance" },
+          ],
+          summary: "A structured framework, tailored to the cooperative’s needs.",
+        },
+        {
+          type: "privacy",
+          eyebrow: "Our approach",
+          title: "A partnership built around local capabilities",
+          paragraphs: [
+            "The cooperative retains its institutional identity and responsibilities, while TEK Communication provides complementary services and expertise designed to enhance its operational capabilities.",
+            "This collaborative model recognises the importance of local participation, knowledge transfer and the progressive professionalisation of artisanal mining.",
+          ],
+          items: [
+            { icon: "pupil", text: "Local participation" },
+            { icon: "content", text: "Knowledge transfer" },
+            { icon: "signal", text: "Progressive professionalisation" },
+          ],
+          quote:
+            "Our approach is to strengthen existing local structures, not to replace them.",
+        },
+        { type: "gallery" },
+        {
+          type: "commitment",
+          eyebrow: "Impact",
+          title: "Creating sustainable value",
+          paragraphs: [
+            "Beyond immediate operational needs, the partnership aims to contribute to a more structured, productive and commercially sustainable artisanal mining ecosystem.",
+            "Through integrated support and responsible business practices, TEK Communication seeks to help turn local mining potential into lasting economic opportunities.",
+          ],
+          closing:
+            "Lasting opportunities for cooperatives, their members and the communities in which they operate.",
+        },
+      ],
+      cta: {
+        title: "Developing a mining project?",
+        text: "Technical expertise, logistics, financing, market access: tell us what you need.",
+        button: "Contact us",
+        note: "A mining support services partnership by TEK Communication.",
+        image: pexels(31137175),
+      },
     },
   },
   {

@@ -16,6 +16,13 @@ const ICONS = {
   minimal: "M4 7h16M7 12h10M10 17h4",
   mask: "M3 9c3-3 15-3 18 0-1 6-4 9-9 9s-8-3-9-9zM8 11h2M14 11h2",
   lock: "M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4",
+  survey: "M10 17a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM15 15l6 6M7 10h6M10 7v6",
+  sample: "M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7 15h10",
+  truck: "M2 6h12v10H2zM14 10h4l3 3v3h-7M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z",
+  plan: "M4 5h16v15H4zM4 10h16M9 3v4M15 3v4M8 14h3M8 17h6",
+  finance: "M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 21h18",
+  trade: "M4 8h13l-3-3M20 16H7l3 3",
+  shield: "M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4",
 };
 
 function Icon({ name }) {
@@ -67,10 +74,41 @@ function Conviction({ block, id }) {
         </div>
         <div>
           <Paragraphs items={block.paragraphs} />
-          <blockquote className="story-quote">
-            <p>{block.quote}</p>
-          </blockquote>
+          {block.quote ? (
+            <blockquote className="story-quote">
+              <p>{block.quote}</p>
+            </blockquote>
+          ) : null}
         </div>
+      </div>
+    </section>
+  );
+}
+
+function Scope({ block, id }) {
+  return (
+    <section className="section section-alt" aria-labelledby={id}>
+      <div className="container">
+        <div className="story-scope-head">
+          <Heading block={block} id={id} />
+          <p className="story-lead">{block.lead}</p>
+        </div>
+        <ol className="story-scope">
+          {block.items.map((item, i) => (
+            <li key={item.text}>
+              <div className="story-role-head">
+                <Icon name={item.icon} />
+                <span className="story-role-index">{String(i + 1).padStart(2, "0")}</span>
+              </div>
+              <p>{item.text}</p>
+            </li>
+          ))}
+          {block.summary ? (
+            <li className="story-scope-summary" aria-hidden="true">
+              <p>{block.summary}</p>
+            </li>
+          ) : null}
+        </ol>
       </div>
     </section>
   );
@@ -204,6 +242,7 @@ function Commitment({ block, id }) {
 }
 
 export function StoryCta({ cta, href }) {
+  const external = /^https?:/.test(href || "");
   return (
     <section className="story-cta" aria-labelledby="story-cta-title">
       <div
@@ -219,7 +258,7 @@ export function StoryCta({ cta, href }) {
         <a
           href={href || "#"}
           className="btn btn-light"
-          {...(href ? { target: "_blank", rel: "noopener" } : {})}
+          {...(external ? { target: "_blank", rel: "noopener" } : {})}
         >
           {cta.button}
           <ArrowIcon />
@@ -243,6 +282,8 @@ export default function ProjectStory({ project, lang, galleryTitle }) {
         return <Split key={id} block={block} id={id} reverse={splitCount % 2 === 0} />;
       case "features":
         return <Features key={id} block={block} id={id} />;
+      case "scope":
+        return <Scope key={id} block={block} id={id} />;
       case "roles":
         return <Roles key={id} block={block} id={id} />;
       case "privacy":
