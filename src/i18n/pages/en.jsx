@@ -29,7 +29,7 @@ export const home = {
       title: "Digitalisation",
       description:
         "Custom digital solutions designed around our clients' specific needs to improve their services.",
-      image: "https://images.unsplash.com/photo-1606778303039-9fc1488b1d8a?auto=format&fit=crop&w=1280&q=80",
+      image: "https://cdn.pixabay.com/photo/2018/10/14/17/13/transformation-3746922_1280.jpg",
       alt: "Digital solutions and technology",
     },
     {
@@ -128,7 +128,7 @@ export const services = {
     {
       id: "numerisation",
       title: "Digital transformation",
-      image: "https://images.unsplash.com/photo-1606778303039-9fc1488b1d8a?auto=format&fit=crop&w=1280&q=80",
+      image: "https://cdn.pixabay.com/photo/2018/10/14/17/13/transformation-3746922_1280.jpg",
       alt: "Digital solutions and technology",
       description:
         "We guide your business into the future by modernising your processes with innovative technologies.",
@@ -243,7 +243,7 @@ export const legal = {
         <a href="https://pixabay.com/photos/library-7408106/" target="_blank" rel="noopener">wal_172619</a> (Pixabay),
         <a href="https://unsplash.com/photos/dyUp7WPu5q4" target="_blank" rel="noopener">Albert Stoynov</a> (Unsplash),
         <a href="https://unsplash.com/photos/MPnn435Dr9w" target="_blank" rel="noopener">Peggy Anke</a> (Unsplash),
-        <a href="https://unsplash.com/photos/9HGPvHThNME" target="_blank" rel="noopener">Compare Fibre</a> (Unsplash). Project photos are credited on each project page.
+        <a href="https://pixabay.com/photos/transformation-digital-visualization-3746922/" target="_blank" rel="noopener">geralt</a> (Pixabay). Project photos are credited on each project page.
       </p>
 
       <h2 id="confidentialite">Privacy policy</h2>

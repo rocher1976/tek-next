@@ -30,7 +30,7 @@ export const home = {
       title: "Numérisation",
       description:
         "Solutions numériques taillées sur mesure pour répondre aux besoins spécifiques de nos clients et améliorer leurs services.",
-      image: "https://images.unsplash.com/photo-1606778303039-9fc1488b1d8a?auto=format&fit=crop&w=1280&q=80",
+      image: "https://cdn.pixabay.com/photo/2018/10/14/17/13/transformation-3746922_1280.jpg",
       alt: "Solutions numériques et technologies",
     },
     {
@@ -129,7 +129,7 @@ export const services = {
     {
       id: "numerisation",
       title: "Transformation numérique",
-      image: "https://images.unsplash.com/photo-1606778303039-9fc1488b1d8a?auto=format&fit=crop&w=1280&q=80",
+      image: "https://cdn.pixabay.com/photo/2018/10/14/17/13/transformation-3746922_1280.jpg",
       alt: "Solutions numériques et technologies",
       description:
         "Nous guidons votre entreprise vers l'avenir en modernisant vos processus grâce à des technologies innovantes.",
@@ -244,7 +244,7 @@ export const legal = {
         <a href="https://pixabay.com/photos/library-7408106/" target="_blank" rel="noopener">wal_172619</a> (Pixabay),
         <a href="https://unsplash.com/photos/dyUp7WPu5q4" target="_blank" rel="noopener">Albert Stoynov</a> (Unsplash),
         <a href="https://unsplash.com/photos/MPnn435Dr9w" target="_blank" rel="noopener">Peggy Anke</a> (Unsplash),
-        <a href="https://unsplash.com/photos/9HGPvHThNME" target="_blank" rel="noopener">Compare Fibre</a> (Unsplash). Les photos des projets sont créditées sur chaque page de projet.
+        <a href="https://pixabay.com/photos/transformation-digital-visualization-3746922/" target="_blank" rel="noopener">geralt</a> (Pixabay). Les photos des projets sont créditées sur chaque page de projet.
       </p>
 
       <h2 id="confidentialite">Politique de confidentialité</h2>

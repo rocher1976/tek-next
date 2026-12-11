@@ -6,11 +6,10 @@ const contentSecurityPolicy = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com",
   "style-src 'self' 'unsafe-inline'",
-  // images.unsplash.com, cdn.pixabay.com: digitalisation photo candidates
-  // (preview only, see /apercu-photos).
+  // cdn.pixabay.com: digitalisation photo (remove once saved in /public/images).
   // images.pexels.com: free photos on the Atlas de l'Afrique project page
   // (preview only; remove once those photos are saved in /public/images).
-  "img-src 'self' data: blob: https://images.pexels.com https://images.unsplash.com https://cdn.pixabay.com",
+  "img-src 'self' data: blob: https://images.pexels.com https://cdn.pixabay.com",
   "font-src 'self'",
   "connect-src 'self' https://cloudflareinsights.com",
   "frame-ancestors 'none'",
