@@ -39,6 +39,7 @@ export const projects = [
       { name: "Yan Krukau", url: "https://www.pexels.com/photo/a-person-in-a-blazer-pointing-at-a-map-of-the-world-8617950/" },
       { name: "Mukhtar Shuaib Mukhtar", url: "https://www.pexels.com/photo/close-up-shot-of-a-boy-with-woven-hat-holding-a-smartphone-6376209/" },
       { name: "Constantin Amani", url: "https://www.pexels.com/photo/african-classroom-with-engaged-students-39523813/" },
+      { name: "Constantin Amani", url: "https://www.pexels.com/photo/39523812/" }, // closing image; name inferred from the same upload batch, check
       { name: "Umar Aliyu", url: "https://www.pexels.com/photo/educational-globe-geography-class-in-nigeria-40538777/" },
       { name: "Tosin Olowoleni", url: "https://www.pexels.com/photo/african-school-students-engaged-in-classroom-activity-34211750/" },
       { name: "Şeyhmus Kino", url: "https://www.pexels.com/photo/engaged-student-writing-in-classroom-setting-28646079/" },
@@ -303,6 +304,8 @@ export const projects = [
     credits: [
       { name: "LekePOV", url: "https://www.pexels.com/photo/aerial-view-of-quarry-in-kaduna-nigeria-36224103/" },
       { name: "Ganshyam Ramchandanni", url: "https://www.pexels.com/photo/a-construction-truck-in-a-barren-landscape-5125104/" },
+      { name: "Chris wade NTEZICIMPA", url: "https://www.pexels.com/photo/31137172/" }, // gallery; name inferred from the same upload batch, check
+      { name: "Chris wade NTEZICIMPA", url: "https://www.pexels.com/photo/31137175/" }, // closing image; name inferred, check
       { name: "Chris wade NTEZICIMPA", url: "https://www.pexels.com/photo/african-miner-working-in-quarry-31137163/" },
       { name: "Mr. Pugo", url: "https://www.pexels.com/photo/vibrant-green-malachite-mineral-on-white-background-37924965/" },
       { name: "Garba Bakura", url: "https://www.pexels.com/photo/close-up-of-hands-holding-wet-soil-in-calabar-33357663/" },
@@ -524,6 +527,7 @@ export const projects = [
       { name: "Mark Stebnicki", url: "https://www.pexels.com/photo/man-holding-rock-17146230/" },
       { name: "IslandHopper X", url: "https://www.pexels.com/photo/drilling-machine-on-soil-14840752/" },
       { name: "Mikhail Nilov", url: "https://www.pexels.com/photo/hands-in-gloves-holding-petri-dish-8851254/" },
+      { name: "Mikhail Nilov", url: "https://www.pexels.com/photo/8851400/" }, // gallery; name inferred from the neighbouring photo, check
       { name: "Ferhat Kocakaya", url: "https://www.pexels.com/photo/surveyor-with-theodolite-in-mountainous-terrain-29560008/" },
       { name: "Chris wade NTEZICIMPA", url: "https://www.pexels.com/photo/a-miner-working-in-a-rocky-outdoor-setting-31137170/" },
       { name: "Margarita", url: "https://www.pexels.com/photo/rich-vibrant-textured-red-clay-surface-40701182/" },

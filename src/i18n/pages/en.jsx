@@ -29,7 +29,7 @@ export const home = {
       title: "Digitalisation",
       description:
         "Custom digital solutions designed around our clients' specific needs to improve their services.",
-      image: "/images/matrix-2953869_1280.jpg",
+      image: "/images/transformation-3746922_1600.jpg",
       alt: "Digital solutions and technology",
     },
     {
@@ -128,7 +128,7 @@ export const services = {
     {
       id: "numerisation",
       title: "Digital transformation",
-      image: "/images/matrix-2953869_1280.jpg",
+      image: "/images/transformation-3746922_1600.jpg",
       alt: "Digital solutions and technology",
       description:
         "We guide your business into the future by modernising your processes with innovative technologies.",
@@ -231,9 +231,19 @@ export const legal = {
       <p>
         The text, logo and design of this website are the property of Tek
         Communication Sarl. Any reproduction, even partial, without prior
-        written permission is prohibited. The photographs come from the
-        Pixabay and Unsplash image libraries and are used in accordance with
-        their licences.
+        written permission is prohibited. The photographs come from the Pixabay, Unsplash and Pexels image libraries and are used in accordance with their licences. Photo credits:{" "}
+        <a href="https://pixabay.com/photos/dragline-195440/" target="_blank" rel="noopener">keesstes</a> (Pixabay),
+        <a href="https://pixabay.com/photos/signature-962359/" target="_blank" rel="noopener">Edar</a> (Pixabay),
+        <a href="https://pixabay.com/photos/mining-equipments-440743/" target="_blank" rel="noopener">AlexBanner</a> (Pixabay),
+        <a href="https://pixabay.com/photos/analysis-1841158/" target="_blank" rel="noopener">Pexels</a> (Pixabay),
+        <a href="https://pixabay.com/photos/boardroom-table-5585970/" target="_blank" rel="noopener">Mediamodifier</a> (Pixabay),
+        <a href="https://pixabay.com/photos/business-handshake-7768170/" target="_blank" rel="noopener">PixTreats</a> (Pixabay),
+        <a href="https://pixabay.com/photos/excavator-5069835/" target="_blank" rel="noopener">lewickistudio</a> (Pixabay),
+        <a href="https://pixabay.com/photos/excavator-7703097/" target="_blank" rel="noopener">ELG21</a> (Pixabay),
+        <a href="https://pixabay.com/photos/library-7408106/" target="_blank" rel="noopener">wal_172619</a> (Pixabay),
+        <a href="https://unsplash.com/photos/dyUp7WPu5q4" target="_blank" rel="noopener">Albert Stoynov</a> (Unsplash),
+        <a href="https://unsplash.com/photos/MPnn435Dr9w" target="_blank" rel="noopener">Peggy Anke</a> (Unsplash),
+        <a href="https://pixabay.com/photos/transformation-digital-visualization-3746922/" target="_blank" rel="noopener">geralt</a> (Pixabay). Project photos are credited on each project page.
       </p>
 
       <h2 id="confidentialite">Privacy policy</h2>
