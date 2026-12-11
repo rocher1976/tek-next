@@ -29,6 +29,34 @@ const options = [
     credit: "Gloire Bingana",
     page: "https://unsplash.com/photos/x3o9Fj1B2AU",
   },
+  {
+    label: "Option 4 : main sur interface numérique",
+    image: "https://cdn.pixabay.com/photo/2019/12/02/10/34/digitization-4667376_1280.jpg",
+    credit: "geralt",
+    source: "Pixabay",
+    page: "https://pixabay.com/photos/digitization-transformation-hand-4667376/",
+  },
+  {
+    label: "Option 5 : transformation numérique (engrenages, tablette)",
+    image: "https://cdn.pixabay.com/photo/2018/10/14/17/13/transformation-3746922_1280.jpg",
+    credit: "geralt",
+    source: "Pixabay",
+    page: "https://pixabay.com/photos/transformation-digital-visualization-3746922/",
+  },
+  {
+    label: "Option 6 : ordinateur portable et code, tons bleus",
+    image: "https://cdn.pixabay.com/photo/2020/01/26/20/14/computer-4795762_1280.jpg",
+    credit: "yeiferr",
+    source: "Pixabay",
+    page: "https://pixabay.com/photos/computer-laptop-tech-blue-computer-4795762/",
+  },
+  {
+    label: "Option 7 : équipe au bureau avec ordinateurs",
+    image: "https://cdn.pixabay.com/photo/2020/07/08/04/12/work-5382501_1280.jpg",
+    credit: "RonaldCandonga",
+    source: "Pixabay",
+    page: "https://pixabay.com/photos/job-office-team-business-internet-5382501/",
+  },
 ];
 
 export default function PhotoPreview() {
@@ -40,7 +68,7 @@ export default function PhotoPreview() {
             <p className="eyebrow">Aperçu</p>
             <h1 className="section-title">Photo de la carte « Numérisation »</h1>
             <p className="lead-text">
-              Trois photos gratuites (licence Unsplash) à comparer. La page
+              Photos gratuites à comparer : options 1 à 3 sur Unsplash, 4 à 7 sur Pixabay. La page
               d&apos;accueil de cet aperçu utilise l&apos;option 1.
             </p>
           </div>
@@ -61,7 +89,7 @@ export default function PhotoPreview() {
                     services.
                   </p>
                   <a href={o.page} className="text-link" target="_blank" rel="noopener">
-                    Photo : {o.credit} (Unsplash)
+                    Photo : {o.credit} ({o.source || "Unsplash"})
                   </a>
                 </div>
               </li>
