@@ -29,7 +29,7 @@ export const home = {
       title: "Digitalisation",
       description:
         "Custom digital solutions designed around our clients' specific needs to improve their services.",
-      image: "https://cdn.pixabay.com/photo/2018/10/14/17/13/transformation-3746922_1280.jpg",
+      image: "/images/transformation-3746922_1600.jpg",
       alt: "Digital solutions and technology",
     },
     {
@@ -128,7 +128,7 @@ export const services = {
     {
       id: "numerisation",
       title: "Digital transformation",
-      image: "https://cdn.pixabay.com/photo/2018/10/14/17/13/transformation-3746922_1280.jpg",
+      image: "/images/transformation-3746922_1600.jpg",
       alt: "Digital solutions and technology",
       description:
         "We guide your business into the future by modernising your processes with innovative technologies.",

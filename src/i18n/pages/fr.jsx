@@ -30,7 +30,7 @@ export const home = {
       title: "Numérisation",
       description:
         "Solutions numériques taillées sur mesure pour répondre aux besoins spécifiques de nos clients et améliorer leurs services.",
-      image: "https://cdn.pixabay.com/photo/2018/10/14/17/13/transformation-3746922_1280.jpg",
+      image: "/images/transformation-3746922_1600.jpg",
       alt: "Solutions numériques et technologies",
     },
     {
@@ -129,7 +129,7 @@ export const services = {
     {
       id: "numerisation",
       title: "Transformation numérique",
-      image: "https://cdn.pixabay.com/photo/2018/10/14/17/13/transformation-3746922_1280.jpg",
+      image: "/images/transformation-3746922_1600.jpg",
       alt: "Solutions numériques et technologies",
       description:
         "Nous guidons votre entreprise vers l'avenir en modernisant vos processus grâce à des technologies innovantes.",
