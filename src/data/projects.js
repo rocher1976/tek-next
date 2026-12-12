@@ -9,6 +9,9 @@
 //   sector    "education" | "mining" | "energy" | "technology"
 //   start/end "YYYY-MM" (leave end empty while the project is running)
 //   cover     main photo, used on the card and as the page's hero
+//   logo      optional product logo: { mark, hero: { fr, en }, heroMobile: { fr, en } }
+//             mark sits beside the name on the card; hero replaces the page
+//             title (heroMobile is used on narrow screens)
 //   gallery   extra photos shown on the project page
 //   results   either { type: "metrics", items } or { type: "progress", percent, milestones }
 
@@ -22,8 +25,21 @@ export const projects = [
     // REAL CONTENT (text supplied by TEK). Photos are free Pexels images,
     // loaded from Pexels for the preview; download them into
     // /public/images before going live.
-    slug: "atlas-de-l-afrique",
+    slug: "atlas-ace",
     status: "live",
+    // Atlas ACE logo pack v2.1: "dark" variants are made for dark backgrounds
+    // such as the hero photo; the light mark suits the white card.
+    logo: {
+      mark: "/images/atlas-ace/mark-light.svg",
+      hero: {
+        fr: "/images/atlas-ace/horizontal-tagline-fr-dark.svg",
+        en: "/images/atlas-ace/horizontal-tagline-en-dark.svg",
+      },
+      heroMobile: {
+        fr: "/images/atlas-ace/stacked-tagline-fr-dark.svg",
+        en: "/images/atlas-ace/stacked-tagline-en-dark.svg",
+      },
+    },
     sector: "education",
     cover: pexels(11025019),
     platformUrl: "https://atlas.kabeyainternational.co.uk", // temporary address
@@ -48,7 +64,7 @@ export const projects = [
     ],
     results: null,
     fr: {
-      name: "Atlas de l’Afrique",
+      name: "Atlas ACE",
       tagline: "Mettre le savoir à la portée de chaque enfant.",
       pillars: ["Éducation", "Inclusion numérique", "Innovation responsable"],
       client: "Initiative TEK Communication",
@@ -72,7 +88,7 @@ export const projects = [
           paragraphs: [
             "Chez TEK Communication, nous considérons l’éducation comme l’un des fondements essentiels du développement humain. L’accès au savoir favorise l’autonomie des individus, renforce les communautés et contribue au progrès durable des sociétés.",
             "Notre responsabilité en tant qu’entreprise ne se limite pas à nos activités commerciales. Nous sommes convaincus que notre expertise, nos ressources et notre capacité d’innovation peuvent également contribuer à apporter des réponses concrètes aux défis de notre continent.",
-            "C’est de cette conviction qu’est né Atlas de l’Afrique, autour d’un principe fondamental :",
+            "C’est de cette conviction qu’est né Atlas ACE, autour d’un principe fondamental :",
           ],
           quote:
             "L’accès au savoir ne devrait dépendre ni de l’appareil dont dispose un enfant, ni de la qualité de sa connexion Internet, ni de son lieu de résidence.",
@@ -83,7 +99,7 @@ export const projects = [
           title: "Découvrir l’Afrique pour mieux la connaître",
           image: { src: pexels(8617950), alt: "Une enseignante montre l’Afrique sur une carte du monde" },
           paragraphs: [
-            "Atlas de l’Afrique est une application web éducative bilingue conçue pour rendre l’apprentissage des notions fondamentales de la géographie africaine accessible, interactif et stimulant.",
+            "Atlas ACE est une application web éducative bilingue conçue pour rendre l’apprentissage des notions fondamentales de la géographie africaine accessible, interactif et stimulant.",
             "À travers des cartes numériques, des quiz interactifs et des activités pédagogiques, les enfants sont invités à explorer leur continent, à enrichir leurs connaissances géographiques et à consolider leurs acquis à leur propre rythme.",
             "Disponible en français et en anglais, la plateforme encourage la curiosité, l’autonomie dans l’apprentissage et une meilleure connaissance de l’Afrique.",
           ],
@@ -96,7 +112,7 @@ export const projects = [
           image: { src: pexels(6376209), alt: "Un jeune garçon avec un smartphone" },
           paragraphs: [
             "Innover ne consiste pas toujours à rendre la technologie plus sophistiquée. C’est aussi savoir la rendre accessible là où son utilisation semblait jusque-là difficile.",
-            "Dès sa conception, Atlas de l’Afrique a été développé en tenant compte de la diversité des réalités technologiques et des infrastructures de connectivité sur le continent africain.",
+            "Dès sa conception, Atlas ACE a été développé en tenant compte de la diversité des réalités technologiques et des infrastructures de connectivité sur le continent africain.",
           ],
           lead: "La plateforme associe :",
           items: [
@@ -107,7 +123,7 @@ export const projects = [
             { icon: "content", text: "Des contenus pédagogiques accessibles et interactifs." },
           ],
           outro:
-            "En plaçant l’accessibilité au cœur de ses choix technologiques, Atlas de l’Afrique entend élargir les possibilités d’apprentissage numérique au-delà des grands centres urbains, notamment dans les communautés où l’accès aux ressources éducatives demeure limité.",
+            "En plaçant l’accessibilité au cœur de ses choix technologiques, Atlas ACE entend élargir les possibilités d’apprentissage numérique au-delà des grands centres urbains, notamment dans les communautés où l’accès aux ressources éducatives demeure limité.",
         },
         {
           type: "roles",
@@ -116,7 +132,7 @@ export const projects = [
           image: { src: pexels(39523813), alt: "Une salle de classe attentive" },
           paragraphs: [
             "La technologie prend tout son sens dans l’éducation lorsqu’elle vient renforcer le travail de celles et ceux qui enseignent.",
-            "Atlas de l’Afrique a été conçu comme un outil pédagogique complémentaire, permettant aux établissements scolaires d’intégrer le numérique dans leurs pratiques éducatives tout en préservant le rôle essentiel de l’enseignant.",
+            "Atlas ACE a été conçu comme un outil pédagogique complémentaire, permettant aux établissements scolaires d’intégrer le numérique dans leurs pratiques éducatives tout en préservant le rôle essentiel de l’enseignant.",
           ],
           lead: "La plateforme propose un environnement structuré autour de trois catégories d’utilisateurs.",
           items: [
@@ -134,7 +150,7 @@ export const projects = [
           paragraphs: [
             "Rendre la technologie accessible, c’est aussi veiller à ce que son utilisation soit responsable.",
             "Chez TEK Communication, nous sommes conscients de la responsabilité particulière qui accompagne le développement de solutions numériques destinées aux enfants.",
-            "La protection de la vie privée a ainsi été intégrée dès la conception d’Atlas de l’Afrique. Notre objectif est de proposer une expérience d’apprentissage enrichissante sans exposer inutilement les informations personnelles des enfants.",
+            "La protection de la vie privée a ainsi été intégrée dès la conception d’Atlas ACE. Notre objectif est de proposer une expérience d’apprentissage enrichissante sans exposer inutilement les informations personnelles des enfants.",
           ],
           items: [
             { icon: "minimal", text: "Collecte minimale de données" },
@@ -150,7 +166,7 @@ export const projects = [
           eyebrow: "Notre engagement",
           title: "Notre engagement pour un avenir numérique inclusif",
           paragraphs: [
-            "Atlas de l’Afrique traduit concrètement l’engagement de TEK Communication en faveur de l’éducation, de l’inclusion numérique et du développement humain durable.",
+            "Atlas ACE traduit concrètement l’engagement de TEK Communication en faveur de l’éducation, de l’inclusion numérique et du développement humain durable.",
             "À travers cette initiative, nous souhaitons contribuer à la réduction de la fracture numérique et faire en sorte que les avancées technologiques profitent non seulement à ceux qui y ont déjà accès, mais également à ceux qui risquent d’en rester en marge.",
             "À nos yeux, la valeur d’une innovation ne se mesure pas uniquement à ses performances technologiques, mais aussi aux possibilités de progrès qu’elle offre à chacun.",
           ],
@@ -159,7 +175,7 @@ export const projects = [
         },
       ],
       cta: {
-        title: "Découvrez Atlas de l’Afrique",
+        title: "Découvrez Atlas ACE",
         text: "Un continent à explorer. Des connaissances à acquérir. Des horizons à élargir.",
         button: "Accéder à la plateforme",
         note: "Une initiative éducative développée par TEK Communication.",
@@ -167,7 +183,7 @@ export const projects = [
       },
     },
     en: {
-      name: "Atlas of Africa",
+      name: "Atlas ACE",
       tagline: "Putting knowledge within every child’s reach.",
       pillars: ["Education", "Digital inclusion", "Responsible innovation"],
       client: "A TEK Communication initiative",
@@ -191,7 +207,7 @@ export const projects = [
           paragraphs: [
             "At TEK Communication, we see education as one of the essential foundations of human development. Access to knowledge builds individual independence, strengthens communities and contributes to the lasting progress of societies.",
             "Our responsibility as a company is not limited to our commercial activities. We believe that our expertise, our resources and our capacity for innovation can also help bring practical answers to the challenges facing our continent.",
-            "Atlas of Africa was born from this conviction, around one fundamental principle:",
+            "Atlas ACE was born from this conviction, around one fundamental principle:",
           ],
           quote:
             "Access to knowledge should depend neither on the device a child has, nor on the quality of their Internet connection, nor on where they live.",
@@ -202,7 +218,7 @@ export const projects = [
           title: "Discovering Africa to know it better",
           image: { src: pexels(8617950), alt: "A teacher points to Africa on a world map" },
           paragraphs: [
-            "Atlas of Africa is a bilingual educational web application designed to make learning the fundamentals of African geography accessible, interactive and engaging.",
+            "Atlas ACE is a bilingual educational web application designed to make learning the fundamentals of African geography accessible, interactive and engaging.",
             "Through digital maps, interactive quizzes and learning activities, children are invited to explore their continent, broaden their geographical knowledge and consolidate what they have learned at their own pace.",
             "Available in French and English, the platform encourages curiosity, independent learning and a better knowledge of Africa.",
           ],
@@ -215,7 +231,7 @@ export const projects = [
           image: { src: pexels(6376209), alt: "A young boy with a smartphone" },
           paragraphs: [
             "Innovation does not always mean making technology more sophisticated. It also means making it accessible where using it once seemed difficult.",
-            "From the outset, Atlas of Africa was developed with the diversity of technological realities and connectivity infrastructure across the African continent in mind.",
+            "From the outset, Atlas ACE was developed with the diversity of technological realities and connectivity infrastructure across the African continent in mind.",
           ],
           lead: "The platform combines:",
           items: [
@@ -226,7 +242,7 @@ export const projects = [
             { icon: "content", text: "Accessible, interactive learning content." },
           ],
           outro:
-            "By putting accessibility at the heart of its technology choices, Atlas of Africa aims to extend digital learning beyond the major cities, particularly to communities where access to educational resources remains limited.",
+            "By putting accessibility at the heart of its technology choices, Atlas ACE aims to extend digital learning beyond the major cities, particularly to communities where access to educational resources remains limited.",
         },
         {
           type: "roles",
@@ -235,7 +251,7 @@ export const projects = [
           image: { src: pexels(39523813), alt: "An attentive classroom" },
           paragraphs: [
             "Technology truly comes into its own in education when it strengthens the work of those who teach.",
-            "Atlas of Africa was designed as a complementary teaching tool, helping schools bring digital tools into their teaching while preserving the essential role of the teacher.",
+            "Atlas ACE was designed as a complementary teaching tool, helping schools bring digital tools into their teaching while preserving the essential role of the teacher.",
           ],
           lead: "The platform offers an environment built around three types of user.",
           items: [
@@ -253,7 +269,7 @@ export const projects = [
           paragraphs: [
             "Making technology accessible also means making sure it is used responsibly.",
             "At TEK Communication, we are aware of the particular responsibility that comes with developing digital solutions for children.",
-            "Privacy protection was therefore built into Atlas of Africa from the start. Our goal is to offer an enriching learning experience without needlessly exposing children’s personal information.",
+            "Privacy protection was therefore built into Atlas ACE from the start. Our goal is to offer an enriching learning experience without needlessly exposing children’s personal information.",
           ],
           items: [
             { icon: "minimal", text: "Minimal data collection" },
@@ -269,7 +285,7 @@ export const projects = [
           eyebrow: "Our commitment",
           title: "Our commitment to an inclusive digital future",
           paragraphs: [
-            "Atlas of Africa is a concrete expression of TEK Communication’s commitment to education, digital inclusion and sustainable human development.",
+            "Atlas ACE is a concrete expression of TEK Communication’s commitment to education, digital inclusion and sustainable human development.",
             "Through this initiative, we want to help narrow the digital divide and ensure that technological progress benefits not only those who already have access to it, but also those at risk of being left behind.",
             "In our view, the value of an innovation is measured not only by its technical performance, but also by the opportunities for progress it offers everyone.",
           ],
@@ -278,7 +294,7 @@ export const projects = [
         },
       ],
       cta: {
-        title: "Discover Atlas of Africa",
+        title: "Discover Atlas ACE",
         text: "A continent to explore. Knowledge to gain. Horizons to broaden.",
         button: "Go to the platform",
         note: "An educational initiative developed by TEK Communication.",

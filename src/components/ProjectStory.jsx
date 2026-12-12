@@ -1,7 +1,7 @@
 import ProjectGallery from "@/components/ProjectGallery";
 import { ArrowIcon } from "@/components/CtaBanner";
 
-// Long-form project pages (such as Atlas de l'Afrique): each block of the
+// Long-form project pages (such as Atlas ACE): each block of the
 // project's `story` list in src/data/projects.js becomes one section.
 
 const ICONS = {

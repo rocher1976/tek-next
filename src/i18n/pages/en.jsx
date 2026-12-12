@@ -399,7 +399,7 @@ export const projectsPage = {
   },
   pageTitle: "Our projects",
   tagline: "Real work on the ground, from digital education to mining in Haut-Katanga.",
-  previewNote: "Preview: Atlas of Africa, Mabanga 2 and Mutembwe 2 are real projects; the others are samples.",
+  previewNote: "Preview: Atlas ACE, Mabanga 2 and Mutembwe 2 are real projects; the others are samples.",
   filters: {
     label: "Filter projects",
     status: "Status",
