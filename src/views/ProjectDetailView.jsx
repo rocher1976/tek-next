@@ -87,6 +87,11 @@ export default function ProjectDetailView({ lang, t, project }) {
         image={project.cover}
         variant={c.story ? "project page-hero-story" : "project"}
         trail={[{ href: path("projects", lang), label: t.pageTitle }]}
+        logo={
+          project.logo
+            ? { src: project.logo.hero[lang], mobileSrc: project.logo.heroMobile?.[lang] }
+            : undefined
+        }
       >
         <div className="project-hero-tags">
           <StatusBadge status={project.status} label={t.status[project.status]} />

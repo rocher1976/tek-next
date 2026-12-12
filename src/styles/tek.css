@@ -2136,6 +2136,18 @@ a {
   margin-bottom: 6px;
 }
 
+.project-card-title.has-mark {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.project-card-mark {
+  flex: none;
+  width: 40px;
+  height: 40px;
+}
+
 .project-card-client {
   font-size: 0.9rem;
   font-weight: 500;
@@ -2760,6 +2772,20 @@ a {
   font-size: var(--fs-display);
   line-height: 1.04;
   letter-spacing: -0.035em;
+}
+
+/* Product logo in place of the title text (such as Atlas ACE) */
+.page-title-logo img {
+  display: block;
+  width: auto;
+  height: clamp(84px, 6vw + 40px, 128px);
+  max-width: 100%;
+}
+
+@media (max-width: 560px) {
+  .page-title-logo img {
+    height: 150px;
+  }
 }
 
 .page-hero-story .page-subtitle {

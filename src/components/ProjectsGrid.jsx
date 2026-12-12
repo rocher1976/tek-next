@@ -107,7 +107,16 @@ export default function ProjectsGrid({ lang, projects }) {
                   <p className="project-card-meta">
                     {t.sector[p.sector]} · {c.location}
                   </p>
-                  <h2 className="project-card-title">
+                  <h2 className={`project-card-title${p.logo ? " has-mark" : ""}`}>
+                    {p.logo ? (
+                      <img
+                        src={p.logo.mark}
+                        alt=""
+                        width="40"
+                        height="40"
+                        className="project-card-mark"
+                      />
+                    ) : null}
                     <Link
                       href={projectPath(p.slug, lang)}
                       className="stretched-link"

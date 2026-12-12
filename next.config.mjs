@@ -6,7 +6,7 @@ const contentSecurityPolicy = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com",
   "style-src 'self' 'unsafe-inline'",
-  // images.pexels.com: free photos on the Atlas de l'Afrique project page
+  // images.pexels.com: free photos on the Atlas ACE project page
   // (preview only; remove once those photos are saved in /public/images).
   "img-src 'self' data: blob: https://images.pexels.com",
   "font-src 'self'",
@@ -39,6 +39,13 @@ const nextConfig = {
   // each have their own layout, so there is no single layout to build it from).
   experimental: {
     globalNotFound: true,
+  },
+  // Atlas de l'Afrique was renamed Atlas ACE; keep the old addresses working.
+  async redirects() {
+    return [
+      { source: "/projets/atlas-de-l-afrique", destination: "/projets/atlas-ace", permanent: true },
+      { source: "/en/projects/atlas-de-l-afrique", destination: "/en/projects/atlas-ace", permanent: true },
+    ];
   },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
