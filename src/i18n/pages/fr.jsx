@@ -354,11 +354,11 @@ export const teamMembers = [
     ],
   },
   {
-    name: "Alain Mbiola Kabeya",
+    name: "Alain Mbiola",
     role: "Directeur du Développement Commercial",
     photo: "/images/team/alain-mbiola.webp",
     bio: [
-      "Entrepreneur et investisseur, Alain Mbiola Kabeya possède une solide expérience dans les télécommunications et le développement commercial international. Son parcours, notamment auprès de Vodacom et d'Altech, ainsi que la création d'une entreprise de solutions de télécommunications à Londres, témoigne de son esprit d'initiative et de sa capacité à identifier et développer de nouvelles opportunités d'affaires.",
+      "Entrepreneur et investisseur, Alain Mbiola possède une solide expérience dans les télécommunications et le développement commercial international. Son parcours, notamment auprès de Vodacom et d'Altech, ainsi que la création d'une entreprise de solutions de télécommunications à Londres, témoigne de son esprit d'initiative et de sa capacité à identifier et développer de nouvelles opportunités d'affaires.",
       "Membre de la London Chamber of Commerce, il associe vision stratégique et réseau d'affaires international pour contribuer au développement des partenariats et à la croissance de TEK Communication SARL.",
     ],
   },
