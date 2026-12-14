@@ -348,11 +348,11 @@ export const teamMembers = [
     ],
   },
   {
-    name: "Alain Mbiola Kabeya",
+    name: "Alain Mbiola",
     role: "Business Development Director",
     photo: "/images/team/alain-mbiola.webp",
     bio: [
-      "An entrepreneur and investor, Alain Mbiola Kabeya has solid experience in telecommunications and international business development. His career, including roles with Vodacom and Altech, and the telecommunications solutions company he founded in London, reflect his initiative and his ability to spot and develop new business opportunities.",
+      "An entrepreneur and investor, Alain Mbiola has solid experience in telecommunications and international business development. His career, including roles with Vodacom and Altech, and the telecommunications solutions company he founded in London, reflect his initiative and his ability to spot and develop new business opportunities.",
       "A member of the London Chamber of Commerce, he combines strategic vision with an international business network to help build partnerships and grow TEK Communication SARL.",
     ],
   },
