@@ -364,7 +364,7 @@ export const teamMembers = [
   },
   {
     name: "Rocky Mbaya Kabeya",
-    role: "Directeur Technologique",
+    role: "Directeur des Technologies",
     photo: "/images/team/rocky-kabeya.webp",
     bio: [
       "Rocky a développé son expérience professionnelle en Afrique du Sud, notamment dans les fonctions commerciales, la communication d'entreprise et les technologies de l'information. Il a collaboré avec Cape Media, éditeur de Leadership Magazine, puis avec Ikapa Media dans l'organisation de rencontres internationales consacrées aux TIC, réunissant des représentants institutionnels et des dirigeants du secteur technologique.",
